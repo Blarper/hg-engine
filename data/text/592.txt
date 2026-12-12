@@ -1,0 +1,14 @@
+Welcome to the Goldenrod\nDepartment Store.
+The department store has a\ndecent selection.\rBut some items are only available\nas Game Corner prizes.
+What kind of business would a\nTeam Rocket member have here?\rWe aren’t selling sanity here.
+I’m raring to shop again today!
+Be it Team Rocket, “Team Pocket,” or\nwhatever...leave me alone!\rI’m busy shopping and have no time\nto waste!
+Mom’s good at bargain hunting.\rShe always buys stuff at lower prices.
+Mom told me to stay away from\npeople in black suits.
+1F Service Counter\n2F Trainer’s Market\f3F Battle Collection\f4F Medicine Box\f5F TM Corner\f6F Rooftop Atrium
+I’m an Ace Trainer.\rI know every move that Pokémon learn\nwhile they’re leveling up, and I can\fmake Pokémon remember those moves.\rI can make a Pokémon of yours remember\na move if you’d like.\r
+Which Pokémon needs tutoring?\r
+If any of your Pokémon needs to learn a\nmove, please come back.
+Which move should I make it remember?\r
+Hunh?\rDon’t you think it’d be tough for\nan Egg to remember a move?\rIt’s not even hatched.
+Sorry...\rThere isn’t any move I can make\nthat Pokémon remember.

@@ -742,31 +742,31 @@ const PokedexArchiveMember sPokedexAreaBaseMembers[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_None[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DRAGONS_DEN,
-    DEX_DARK_CAVE,
-    DEX_MT_MOON,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CLIFF_CAVE,
-    DEX_OLIVINE_CITY_SPECIAL,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_DIGLETTS_CAVE,
-    DEX_VIRIDIAN_FOREST,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1167,17 +1167,17 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Blastoise[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Caterpie[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Caterpie[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1188,19 +1188,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Caterpie[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Caterpie[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Caterpie[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1211,7 +1211,7 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Caterpie[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Caterpie[] =
 {
-    DEX_ILEX_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1222,17 +1222,17 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Caterpie[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Metapod[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Metapod[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1243,18 +1243,18 @@ static const u32 sPokedexAreaSpecialAreasNight_Metapod[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Metapod[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Metapod[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_2,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1265,19 +1265,19 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Metapod[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Metapod[] =
 {
-    DEX_ILEX_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Metapod[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasMorning_Butterfree[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1293,14 +1293,14 @@ static const u32 sPokedexAreaSpecialAreasNight_Butterfree[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Butterfree[] =
 {
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Butterfree[] =
 {
-    DEX_ROUTE_2_2,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1311,13 +1311,13 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Butterfree[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Butterfree[] =
 {
-    DEX_ILEX_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Butterfree[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1443,15 +1443,15 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Beedrill[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Pidgey[] =
 {
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Pidgey[] =
 {
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1462,35 +1462,35 @@ static const u32 sPokedexAreaSpecialAreasNight_Pidgey[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Pidgey[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_25,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Pidgey[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_25,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1511,13 +1511,13 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Pidgey[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Pidgeotto[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Pidgeotto[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1528,28 +1528,28 @@ static const u32 sPokedexAreaSpecialAreasNight_Pidgeotto[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Pidgeotto[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_2,
-    DEX_ROUTE_8,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_25,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Pidgeotto[] =
 {
-    DEX_ROUTE_37,
-    DEX_ROUTE_43,
-    DEX_ROUTE_2,
-    DEX_ROUTE_8,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_25,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1610,93 +1610,93 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Pidgeot[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Rattata[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_UNION_CAVE,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
-    DEX_MT_MORTAR,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Rattata[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_UNION_CAVE,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
-    DEX_MT_MORTAR,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Rattata[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_UNION_CAVE,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
-    DEX_MT_MORTAR,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Rattata[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
-    DEX_ROUTE_34,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_46,
-    DEX_ROUTE_1,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_11,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Rattata[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
-    DEX_ROUTE_34,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_46,
-    DEX_ROUTE_1,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_11,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Rattata[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
-    DEX_ROUTE_34,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_46,
-    DEX_ROUTE_1,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_11,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1712,67 +1712,67 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Rattata[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Raticate[] =
 {
-    DEX_UNION_CAVE,
-    DEX_BURNED_TOWER,
-    DEX_MT_MORTAR,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Raticate[] =
 {
-    DEX_UNION_CAVE,
-    DEX_BURNED_TOWER,
-    DEX_MT_MORTAR,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Raticate[] =
 {
-    DEX_UNION_CAVE,
-    DEX_BURNED_TOWER,
-    DEX_MT_MORTAR,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Raticate[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Raticate[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Raticate[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1803,38 +1803,38 @@ static const u32 sPokedexAreaSpecialAreasNight_Spearow[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Spearow[] =
 {
-    DEX_ROUTE_33,
-    DEX_ROUTE_42,
-    DEX_ROUTE_46,
-    DEX_ROUTE_47,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Spearow[] =
 {
-    DEX_ROUTE_33,
-    DEX_ROUTE_42,
-    DEX_ROUTE_46,
-    DEX_ROUTE_47,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_7,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Spearow[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_4,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1845,18 +1845,18 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Spearow[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Spearow[] =
 {
-    DEX_ROUTE_33,
-    DEX_ROUTE_42,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_46,
-    DEX_VERMILION_CITY,
-    DEX_CELADON_CITY,
-    DEX_ROUTE_7,
-    DEX_ROUTE_11,
-    DEX_ROUTE_16,
-    DEX_AZALEA_TOWN,
-    DEX_ROUTE_16_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -1877,34 +1877,34 @@ static const u32 sPokedexAreaSpecialAreasNight_Fearow[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Fearow[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Fearow[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Fearow[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2000,19 +2000,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Arbok[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Pikachu[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Pikachu[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Pikachu[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2083,22 +2083,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Raichu[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Sandshrew[] =
 {
-    DEX_UNION_CAVE,
-    DEX_MT_MOON,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Sandshrew[] =
 {
-    DEX_UNION_CAVE,
-    DEX_MT_MOON,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Sandshrew[] =
 {
-    DEX_UNION_CAVE,
-    DEX_MT_MOON,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2129,40 +2129,40 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Sandshrew[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Sandslash[] =
 {
-    DEX_MT_MOON,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Sandslash[] =
 {
-    DEX_MT_MOON,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Sandslash[] =
 {
-    DEX_MT_MOON,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Sandslash[] =
 {
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Sandslash[] =
 {
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Sandslash[] =
 {
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2193,22 +2193,22 @@ static const u32 sPokedexAreaSpecialAreasNight_NidoranF[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_NidoranF[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_NidoranF[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_NidoranF[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2239,25 +2239,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Nidorina[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Nidorina[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Nidorina[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Nidorina[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2328,22 +2328,22 @@ static const u32 sPokedexAreaSpecialAreasNight_NidoranM[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_NidoranM[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_NidoranM[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_NidoranM[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2374,25 +2374,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Nidorino[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Nidorino[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Nidorino[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Nidorino[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2448,19 +2448,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Nidoking[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Clefairy[] =
 {
-    DEX_MT_MOON,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Clefairy[] =
 {
-    DEX_MT_MOON,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Clefairy[] =
 {
-    DEX_MT_MOON,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2626,22 +2626,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Jigglypuff[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Jigglypuff[] =
 {
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Jigglypuff[] =
 {
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Jigglypuff[] =
 {
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2697,60 +2697,60 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Wigglytuff[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Zubat[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_BURNED_TOWER,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Zubat[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_BURNED_TOWER,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Zubat[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_BURNED_TOWER,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Zubat[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2761,11 +2761,11 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Zubat[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Zubat[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
-    DEX_ROUTE_42,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2781,52 +2781,52 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Zubat[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Golbat[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Golbat[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Golbat[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2867,7 +2867,7 @@ static const u32 sPokedexAreaSpecialAreasDay_Oddish[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Oddish[] =
 {
-    DEX_ILEX_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2883,10 +2883,10 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Oddish[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Oddish[] =
 {
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2917,23 +2917,23 @@ static const u32 sPokedexAreaSpecialAreasNight_Gloom[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Gloom[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Gloom[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Gloom[] =
 {
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
-    DEX_ROUTE_5,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -2989,22 +2989,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Vileplume[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Paras[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_MT_MOON,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Paras[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_MT_MOON,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Paras[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_MT_MOON,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3035,19 +3035,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Paras[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Parasect[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Parasect[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Parasect[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3093,9 +3093,9 @@ static const u32 sPokedexAreaSpecialAreasNight_Venonat[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Venonat[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3106,9 +3106,9 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Venonat[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Venonat[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3119,8 +3119,8 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Venonat[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Venonat[] =
 {
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3151,8 +3151,8 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Venomoth[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Venomoth[] =
 {
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3168,40 +3168,40 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Venomoth[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Diglett[] =
 {
-    DEX_DIGLETTS_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Diglett[] =
 {
-    DEX_DIGLETTS_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Diglett[] =
 {
-    DEX_DIGLETTS_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Diglett[] =
 {
-    DEX_VERMILION_CITY,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Diglett[] =
 {
-    DEX_VERMILION_CITY,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Diglett[] =
 {
-    DEX_VERMILION_CITY,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3217,19 +3217,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Diglett[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Dugtrio[] =
 {
-    DEX_DIGLETTS_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Dugtrio[] =
 {
-    DEX_DIGLETTS_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Dugtrio[] =
 {
-    DEX_DIGLETTS_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3340,46 +3340,46 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Persian[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Psyduck[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Psyduck[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Psyduck[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Psyduck[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_6,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Psyduck[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_6,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Psyduck[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_6,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3395,49 +3395,49 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Psyduck[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Golduck[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Golduck[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Golduck[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Golduck[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_6,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Golduck[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_6,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Golduck[] =
 {
-    DEX_ROUTE_35,
-    DEX_ROUTE_6,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3468,22 +3468,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Mankey[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Mankey[] =
 {
-    DEX_ROUTE_42,
-    DEX_ROUTE_9,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Mankey[] =
 {
-    DEX_ROUTE_42,
-    DEX_ROUTE_9,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Mankey[] =
 {
-    DEX_ROUTE_42,
-    DEX_ROUTE_9,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3499,37 +3499,37 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Mankey[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Primeape[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Primeape[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Primeape[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Primeape[] =
 {
-    DEX_ROUTE_9,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Primeape[] =
 {
-    DEX_ROUTE_9,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Primeape[] =
 {
-    DEX_ROUTE_9,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3560,31 +3560,31 @@ static const u32 sPokedexAreaSpecialAreasNight_Growlithe[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Growlithe[] =
 {
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_48,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Growlithe[] =
 {
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_48,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Growlithe[] =
 {
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_48,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3640,88 +3640,88 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Arcanine[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Poliwag[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_ILEX_FOREST,
-    DEX_MT_MOON,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Poliwag[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_ILEX_FOREST,
-    DEX_MT_MOON,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Poliwag[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_ILEX_FOREST,
-    DEX_MT_MOON,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Poliwag[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_35,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_BLACKTHORN_CITY,
-    DEX_ROUTE_45,
-    DEX_MT_SILVER,
-    DEX_VIRIDIAN_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_6,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Poliwag[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_35,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_BLACKTHORN_CITY,
-    DEX_ROUTE_45,
-    DEX_MT_SILVER,
-    DEX_VIRIDIAN_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_6,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Poliwag[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_35,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_BLACKTHORN_CITY,
-    DEX_ROUTE_45,
-    DEX_MT_SILVER,
-    DEX_VIRIDIAN_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_6,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3737,13 +3737,13 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Poliwag[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Poliwhirl[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Poliwhirl[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3754,43 +3754,43 @@ static const u32 sPokedexAreaSpecialAreasNight_Poliwhirl[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Poliwhirl[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_44,
-    DEX_MT_SILVER,
-    DEX_VIRIDIAN_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Poliwhirl[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_44,
-    DEX_MT_SILVER,
-    DEX_VIRIDIAN_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Poliwhirl[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_44,
-    DEX_MT_SILVER,
-    DEX_VIRIDIAN_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3861,37 +3861,37 @@ static const u32 sPokedexAreaSpecialAreasNight_Abra[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Abra[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_8,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Abra[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_8,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Abra[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_8,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3907,37 +3907,37 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Abra[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Kadabra[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Kadabra[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Kadabra[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Kadabra[] =
 {
-    DEX_ROUTE_8,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Kadabra[] =
 {
-    DEX_ROUTE_8,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Kadabra[] =
 {
-    DEX_ROUTE_8,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -3993,25 +3993,25 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Alakazam[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Machop[] =
 {
-    DEX_MT_MORTAR,
-    DEX_CLIFF_CAVE,
-    DEX_ROCK_TUNNEL,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Machop[] =
 {
-    DEX_MT_MORTAR,
-    DEX_CLIFF_CAVE,
-    DEX_ROCK_TUNNEL,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Machop[] =
 {
-    DEX_MT_MORTAR,
-    DEX_CLIFF_CAVE,
-    DEX_ROCK_TUNNEL,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4042,28 +4042,28 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Machop[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Machoke[] =
 {
-    DEX_MT_MORTAR,
-    DEX_CLIFF_CAVE,
-    DEX_ROCK_TUNNEL,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Machoke[] =
 {
-    DEX_MT_MORTAR,
-    DEX_CLIFF_CAVE,
-    DEX_ROCK_TUNNEL,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Machoke[] =
 {
-    DEX_MT_MORTAR,
-    DEX_CLIFF_CAVE,
-    DEX_ROCK_TUNNEL,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4149,37 +4149,37 @@ static const u32 sPokedexAreaSpecialAreasNight_Bellsprout[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Bellsprout[] =
 {
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_44,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Bellsprout[] =
 {
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_44,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Bellsprout[] =
 {
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_44,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4210,25 +4210,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Weepinbell[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Weepinbell[] =
 {
-    DEX_ROUTE_44,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Weepinbell[] =
 {
-    DEX_ROUTE_44,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Weepinbell[] =
 {
-    DEX_ROUTE_44,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4284,94 +4284,94 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Victreebel[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Tentacool[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Tentacool[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Tentacool[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Tentacool[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Tentacool[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Tentacool[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4387,94 +4387,94 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Tentacool[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Tentacruel[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Tentacruel[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Tentacruel[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Tentacruel[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Tentacruel[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Tentacruel[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4490,64 +4490,64 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Tentacruel[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Geodude[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Geodude[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Geodude[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Geodude[] =
 {
-    DEX_ROUTE_45,
-    DEX_ROUTE_46,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Geodude[] =
 {
-    DEX_ROUTE_45,
-    DEX_ROUTE_46,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Geodude[] =
 {
-    DEX_ROUTE_45,
-    DEX_ROUTE_46,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4563,51 +4563,51 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Geodude[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Graveler[] =
 {
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_VICTORY_ROAD,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Graveler[] =
 {
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_VICTORY_ROAD,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Graveler[] =
 {
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_VICTORY_ROAD,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Graveler[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Graveler[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Graveler[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4678,31 +4678,31 @@ static const u32 sPokedexAreaSpecialAreasNight_Ponyta[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Ponyta[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Ponyta[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Ponyta[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4733,22 +4733,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Rapidash[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Rapidash[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Rapidash[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Rapidash[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4764,22 +4764,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Rapidash[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Slowpoke[] =
 {
-    DEX_SLOWPOKE_WELL,
-    DEX_TOHJO_FALLS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Slowpoke[] =
 {
-    DEX_SLOWPOKE_WELL,
-    DEX_TOHJO_FALLS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Slowpoke[] =
 {
-    DEX_SLOWPOKE_WELL,
-    DEX_TOHJO_FALLS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4810,22 +4810,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Slowpoke[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Slowbro[] =
 {
-    DEX_SLOWPOKE_WELL,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Slowbro[] =
 {
-    DEX_SLOWPOKE_WELL,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Slowbro[] =
 {
-    DEX_SLOWPOKE_WELL,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4871,28 +4871,28 @@ static const u32 sPokedexAreaSpecialAreasNight_Magnemite[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Magnemite[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_6,
-    DEX_ROUTE_11,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Magnemite[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_6,
-    DEX_ROUTE_11,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Magnemite[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_6,
-    DEX_ROUTE_11,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4908,19 +4908,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Magnemite[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Magneton[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Magneton[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Magneton[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -4966,19 +4966,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Farfetchd[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Farfetchd[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Farfetchd[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5014,21 +5014,21 @@ static const u32 sPokedexAreaSpecialAreasNight_Doduo[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Doduo[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Doduo[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_22,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5064,17 +5064,17 @@ static const u32 sPokedexAreaSpecialAreasNight_Dodrio[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Dodrio[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_28,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Dodrio[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_28,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5095,40 +5095,40 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Dodrio[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Seel[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Seel[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Seel[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Seel[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Seel[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Seel[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5144,19 +5144,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Seel[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Dewgong[] =
 {
-    DEX_SEAFOAM_ISLANDS,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Dewgong[] =
 {
-    DEX_SEAFOAM_ISLANDS,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Dewgong[] =
 {
-    DEX_SEAFOAM_ISLANDS,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5202,28 +5202,28 @@ static const u32 sPokedexAreaSpecialAreasNight_Grimer[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Grimer[] =
 {
-    DEX_CELADON_CITY,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Grimer[] =
 {
-    DEX_CELADON_CITY,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Grimer[] =
 {
-    DEX_CELADON_CITY,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5254,28 +5254,28 @@ static const u32 sPokedexAreaSpecialAreasNight_Muk[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Muk[] =
 {
-    DEX_CELADON_CITY,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Muk[] =
 {
-    DEX_CELADON_CITY,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Muk[] =
 {
-    DEX_CELADON_CITY,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5306,46 +5306,46 @@ static const u32 sPokedexAreaSpecialAreasNight_Shellder[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Shellder[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Shellder[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Shellder[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5411,8 +5411,8 @@ static const u32 sPokedexAreaSpecialAreasDay_Gastly[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Gastly[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_BELL_TOWER,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5468,7 +5468,7 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Haunter[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Haunter[] =
 {
-    DEX_ROUTE_8,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5524,31 +5524,31 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Gengar[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Onix[] =
 {
-    DEX_UNION_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Onix[] =
 {
-    DEX_UNION_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Onix[] =
 {
-    DEX_UNION_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5594,25 +5594,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Drowzee[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Drowzee[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_11,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Drowzee[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_11,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Drowzee[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_11,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5643,19 +5643,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Hypno[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Hypno[] =
 {
-    DEX_ROUTE_11,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Hypno[] =
 {
-    DEX_ROUTE_11,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Hypno[] =
 {
-    DEX_ROUTE_11,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5671,61 +5671,61 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Hypno[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Krabby[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Krabby[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Krabby[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Krabby[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Krabby[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Krabby[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5741,61 +5741,61 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Krabby[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Kingler[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Kingler[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Kingler[] =
 {
-    DEX_UNION_CAVE,
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Kingler[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Kingler[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Kingler[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5826,19 +5826,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Voltorb[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Voltorb[] =
 {
-    DEX_ROUTE_10,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Voltorb[] =
 {
-    DEX_ROUTE_10,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Voltorb[] =
 {
-    DEX_ROUTE_10,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5854,19 +5854,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Voltorb[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Electrode[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Electrode[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Electrode[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5927,33 +5927,33 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Exeggcute[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Exeggcute[] =
 {
-    DEX_NATIONAL_PARK,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Exeggcute[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_29,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
-    DEX_ROUTE_47,
-    DEX_ROUTE_48,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_SAFARI_ZONE_GATE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -5999,19 +5999,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Exeggutor[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Cubone[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Cubone[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Cubone[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6042,19 +6042,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Cubone[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Marowak[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Marowak[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Marowak[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6180,19 +6180,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Lickitung[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Lickitung[] =
 {
-    DEX_ROUTE_44,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Lickitung[] =
 {
-    DEX_ROUTE_44,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Lickitung[] =
 {
-    DEX_ROUTE_44,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6208,19 +6208,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Lickitung[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Koffing[] =
 {
-    DEX_BURNED_TOWER,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Koffing[] =
 {
-    DEX_BURNED_TOWER,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Koffing[] =
 {
-    DEX_BURNED_TOWER,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6291,19 +6291,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Weezing[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Rhyhorn[] =
 {
-    DEX_VICTORY_ROAD,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Rhyhorn[] =
 {
-    DEX_VICTORY_ROAD,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Rhyhorn[] =
 {
-    DEX_VICTORY_ROAD,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6389,25 +6389,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Chansey[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Chansey[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Chansey[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Chansey[] =
 {
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6438,28 +6438,28 @@ static const u32 sPokedexAreaSpecialAreasNight_Tangela[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Tangela[] =
 {
-    DEX_ROUTE_44,
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
-    DEX_ROUTE_21,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Tangela[] =
 {
-    DEX_ROUTE_44,
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
-    DEX_ROUTE_21,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Tangela[] =
 {
-    DEX_ROUTE_44,
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
-    DEX_ROUTE_21,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6470,31 +6470,31 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Tangela[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Tangela[] =
 {
-    DEX_ROUTE_12,
-    DEX_FUCHSIA_CITY,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_18,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasMorning_Kangaskhan[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Kangaskhan[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Kangaskhan[] =
 {
-    DEX_ROCK_TUNNEL,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6525,22 +6525,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Kangaskhan[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Horsea[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Horsea[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Horsea[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6571,22 +6571,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Horsea[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Seadra[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Seadra[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Seadra[] =
 {
-    DEX_WHIRL_ISLANDS,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6617,73 +6617,73 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Seadra[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Goldeen[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Goldeen[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Goldeen[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Goldeen[] =
 {
-    DEX_ROUTE_42,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_4,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Goldeen[] =
 {
-    DEX_ROUTE_42,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_4,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Goldeen[] =
 {
-    DEX_ROUTE_42,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_4,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6699,70 +6699,70 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Goldeen[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Seaking[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Seaking[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Seaking[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_MT_MORTAR,
-    DEX_DARK_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_TOHJO_FALLS,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Seaking[] =
 {
-    DEX_ROUTE_42,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_4,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Seaking[] =
 {
-    DEX_ROUTE_42,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_4,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Seaking[] =
 {
-    DEX_ROUTE_42,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_4,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6788,31 +6788,31 @@ static const u32 sPokedexAreaSpecialAreasDay_Staryu[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Staryu[] =
 {
-    DEX_UNION_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Staryu[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Staryu[] =
 {
-    DEX_ROUTE_47,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Staryu[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_47,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6883,19 +6883,19 @@ static const u32 sPokedexAreaSpecialAreasNight_MrMime[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_MrMime[] =
 {
-    DEX_ROUTE_21,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_MrMime[] =
 {
-    DEX_ROUTE_21,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_MrMime[] =
 {
-    DEX_ROUTE_21,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -6951,22 +6951,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Scyther[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Jynx[] =
 {
-    DEX_ICE_PATH,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Jynx[] =
 {
-    DEX_ICE_PATH,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Jynx[] =
 {
-    DEX_ICE_PATH,
-    DEX_SEAFOAM_ISLANDS,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -7012,19 +7012,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Electabuzz[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Electabuzz[] =
 {
-    DEX_ROUTE_10,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Electabuzz[] =
 {
-    DEX_ROUTE_10,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Electabuzz[] =
 {
-    DEX_ROUTE_10,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -7040,19 +7040,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Electabuzz[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Magmar[] =
 {
-    DEX_BURNED_TOWER,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Magmar[] =
 {
-    DEX_BURNED_TOWER,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Magmar[] =
 {
-    DEX_BURNED_TOWER,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -7138,25 +7138,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Tauros[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Tauros[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_48,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Tauros[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_48,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Tauros[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_48,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -7172,199 +7172,199 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Tauros[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Magikarp[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_DRAGONS_DEN,
-    DEX_DARK_CAVE,
-    DEX_MT_MOON,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Magikarp[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_DRAGONS_DEN,
-    DEX_DARK_CAVE,
-    DEX_MT_MOON,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Magikarp[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_ILEX_FOREST,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_DRAGONS_DEN,
-    DEX_DARK_CAVE,
-    DEX_MT_MOON,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_TOHJO_FALLS,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Magikarp[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ECRUTEAK_CITY,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
-    DEX_ROUTE_44,
-    DEX_BLACKTHORN_CITY,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_CERULEAN_CITY,
-    DEX_VERMILION_CITY,
-    DEX_FUCHSIA_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Magikarp[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ECRUTEAK_CITY,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
-    DEX_ROUTE_44,
-    DEX_BLACKTHORN_CITY,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_CERULEAN_CITY,
-    DEX_VERMILION_CITY,
-    DEX_FUCHSIA_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Magikarp[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ECRUTEAK_CITY,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_ROUTE_41,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
-    DEX_ROUTE_44,
-    DEX_BLACKTHORN_CITY,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_12,
-    DEX_ROUTE_19,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_CERULEAN_CITY,
-    DEX_VERMILION_CITY,
-    DEX_FUCHSIA_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -7380,46 +7380,46 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Magikarp[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Gyarados[] =
 {
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Gyarados[] =
 {
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Gyarados[] =
 {
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Gyarados[] =
 {
-    DEX_LAKE_OF_RAGE,
-    DEX_FUCHSIA_CITY,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Gyarados[] =
 {
-    DEX_LAKE_OF_RAGE,
-    DEX_FUCHSIA_CITY,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Gyarados[] =
 {
-    DEX_LAKE_OF_RAGE,
-    DEX_FUCHSIA_CITY,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -7475,43 +7475,43 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Lapras[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Ditto[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Ditto[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Ditto[] =
 {
-    DEX_CERULEAN_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Ditto[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_47,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Ditto[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_47,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Ditto[] =
 {
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_47,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8087,19 +8087,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Moltres[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Dratini[] =
 {
-    DEX_DRAGONS_DEN,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Dratini[] =
 {
-    DEX_DRAGONS_DEN,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Dratini[] =
 {
-    DEX_DRAGONS_DEN,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8130,19 +8130,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Dratini[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Dragonair[] =
 {
-    DEX_DRAGONS_DEN,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Dragonair[] =
 {
-    DEX_DRAGONS_DEN,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Dragonair[] =
 {
-    DEX_DRAGONS_DEN,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8668,15 +8668,15 @@ static const u32 sPokedexAreaSpecialAreasNight_Sentret[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Sentret[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_1,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Sentret[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_1,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8712,13 +8712,13 @@ static const u32 sPokedexAreaSpecialAreasNight_Furret[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Furret[] =
 {
-    DEX_ROUTE_1,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Furret[] =
 {
-    DEX_ROUTE_1,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8749,8 +8749,8 @@ static const u32 sPokedexAreaSpecialAreasDay_Hoothoot[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Hoothoot[] =
 {
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8766,70 +8766,70 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Hoothoot[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Hoothoot[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Hoothoot[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Hoothoot[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_29,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_CERULEAN_CITY,
-    DEX_FUCHSIA_CITY,
-    DEX_ROUTE_48,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_8,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_18,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_25,
-    DEX_ROUTE_2_2,
-    DEX_PEWTER_CITY,
-    DEX_SAFARI_ZONE_GATE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8845,7 +8845,7 @@ static const u32 sPokedexAreaSpecialAreasDay_Noctowl[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Noctowl[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8861,21 +8861,21 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Noctowl[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Noctowl[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_47,
-    DEX_ROUTE_2,
-    DEX_ROUTE_8,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Noctowl[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8981,8 +8981,8 @@ static const u32 sPokedexAreaSpecialAreasNight_Spinarak[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Spinarak[] =
 {
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -8993,53 +8993,53 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Spinarak[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Spinarak[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_37,
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Spinarak[] =
 {
-    DEX_NATIONAL_PARK,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Spinarak[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_29,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
-    DEX_ROUTE_12,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_FUCHSIA_CITY,
-    DEX_ROUTE_48,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_18,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_2_2,
-    DEX_SAFARI_ZONE_GATE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9070,14 +9070,14 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Ariados[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Ariados[] =
 {
-    DEX_ROUTE_2,
-    DEX_ROUTE_2_2,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Ariados[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9143,46 +9143,46 @@ static const u32 sPokedexAreaSpecialAreasNight_Chinchou[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Chinchou[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Chinchou[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Chinchou[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9213,46 +9213,46 @@ static const u32 sPokedexAreaSpecialAreasNight_Lanturn[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Lanturn[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Lanturn[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Lanturn[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_41,
-    DEX_ROUTE_47,
-    DEX_ROUTE_20,
-    DEX_PALLET_TOWN,
-    DEX_VERMILION_CITY,
-    DEX_CINNABAR_CITY,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_21,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9468,19 +9468,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Togetic[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Natu[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Natu[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Natu[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9501,14 +9501,14 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Natu[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Natu[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Natu[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9569,25 +9569,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Mareep[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Mareep[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Mareep[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Mareep[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9618,22 +9618,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Flaaffy[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Flaaffy[] =
 {
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Flaaffy[] =
 {
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Flaaffy[] =
 {
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9729,19 +9729,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Bellossom[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Marill[] =
 {
-    DEX_MT_MORTAR,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Marill[] =
 {
-    DEX_MT_MORTAR,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Marill[] =
 {
-    DEX_MT_MORTAR,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9907,29 +9907,29 @@ static const u32 sPokedexAreaSpecialAreasNight_Hoppip[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Hoppip[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
-    DEX_ROUTE_48,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Hoppip[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_33,
-    DEX_ROUTE_48,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Hoppip[] =
 {
-    DEX_ROUTE_48,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -9960,13 +9960,13 @@ static const u32 sPokedexAreaSpecialAreasNight_Skiploom[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Skiploom[] =
 {
-    DEX_ROUTE_14,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Skiploom[] =
 {
-    DEX_ROUTE_14,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10057,20 +10057,20 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Aipom[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Aipom[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Aipom[] =
 {
-    DEX_ROUTE_33,
-    DEX_ROUTE_42,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_46,
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
-    DEX_AZALEA_TOWN,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10081,7 +10081,7 @@ static const u32 sPokedexAreaSpecialAreasMorning_Sunkern[] =
 
 static const u32 sPokedexAreaSpecialAreasDay_Sunkern[] =
 {
-    DEX_NATIONAL_PARK,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10097,7 +10097,7 @@ static const u32 sPokedexAreaRoutesAndCitiesMorning_Sunkern[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Sunkern[] =
 {
-    DEX_ROUTE_24,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10173,19 +10173,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Yanma[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Yanma[] =
 {
-    DEX_ROUTE_35,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Yanma[] =
 {
-    DEX_ROUTE_35,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Yanma[] =
 {
-    DEX_ROUTE_35,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10201,27 +10201,27 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Yanma[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Wooper[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Wooper[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Wooper[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_CLIFF_EDGE_GATE,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10237,7 +10237,7 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Wooper[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Wooper[] =
 {
-    DEX_ROUTE_32,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10253,59 +10253,59 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Wooper[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Quagsire[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Quagsire[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
-    DEX_CLIFF_CAVE,
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Quagsire[] =
 {
-    DEX_RUINS_OF_ALPH,
-    DEX_UNION_CAVE,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_EDGE_GATE,
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Quagsire[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_12,
-    DEX_ROUTE_13,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Quagsire[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_12,
-    DEX_ROUTE_13,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Quagsire[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_12,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10426,8 +10426,8 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Murkrow[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Murkrow[] =
 {
-    DEX_ROUTE_7,
-    DEX_ROUTE_16,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10493,8 +10493,8 @@ static const u32 sPokedexAreaSpecialAreasDay_Misdreavus[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Misdreavus[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10525,19 +10525,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Misdreavus[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Unown[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Unown[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Unown[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10568,22 +10568,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Unown[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Wobbuffet[] =
 {
-    DEX_DARK_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Wobbuffet[] =
 {
-    DEX_DARK_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Wobbuffet[] =
 {
-    DEX_DARK_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10629,22 +10629,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Girafarig[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Girafarig[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Girafarig[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Girafarig[] =
 {
-    DEX_ROUTE_43,
-    DEX_ROUTE_48,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10690,48 +10690,48 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Pineco[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Pineco[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_NATIONAL_PARK,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Pineco[] =
 {
-    DEX_NEW_BARK_TOWN,
-    DEX_ROUTE_29,
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_VIOLET_CITY,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ECRUTEAK_CITY,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_43,
-    DEX_LAKE_OF_RAGE,
-    DEX_ROUTE_47,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_CERULEAN_CITY,
-    DEX_ROUTE_48,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_8,
-    DEX_ROUTE_22,
-    DEX_ROUTE_25,
-    DEX_ROUTE_2_2,
-    DEX_PEWTER_CITY,
-    DEX_SAFARI_ZONE_GATE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10777,19 +10777,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Forretress[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Dunsparce[] =
 {
-    DEX_DARK_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Dunsparce[] =
 {
-    DEX_DARK_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Dunsparce[] =
 {
-    DEX_DARK_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10835,19 +10835,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Gligar[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Gligar[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Gligar[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Gligar[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10863,22 +10863,22 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Gligar[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Steelix[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Steelix[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Steelix[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -10924,19 +10924,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Snubbull[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Snubbull[] =
 {
-    DEX_ROUTE_38,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Snubbull[] =
 {
-    DEX_ROUTE_38,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Snubbull[] =
 {
-    DEX_ROUTE_38,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11007,25 +11007,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Qwilfish[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Qwilfish[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_12,
-    DEX_ROUTE_13,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Qwilfish[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_12,
-    DEX_ROUTE_13,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Qwilfish[] =
 {
-    DEX_ROUTE_32,
-    DEX_ROUTE_12,
-    DEX_ROUTE_13,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11096,22 +11096,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Shuckle[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Shuckle[] =
 {
-    DEX_CIANWOOD_CITY,
-    DEX_VERMILION_CITY,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Shuckle[] =
 {
-    DEX_CIANWOOD_CITY,
-    DEX_VERMILION_CITY,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Shuckle[] =
 {
-    DEX_CIANWOOD_CITY,
-    DEX_VERMILION_CITY,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11157,45 +11157,45 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Heracross[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Heracross[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Heracross[] =
 {
-    DEX_ROUTE_33,
-    DEX_ROUTE_42,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_46,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_VERMILION_CITY,
-    DEX_CELADON_CITY,
-    DEX_ROUTE_28,
-    DEX_ROUTE_7,
-    DEX_ROUTE_11,
-    DEX_ROUTE_16,
-    DEX_AZALEA_TOWN,
-    DEX_ROUTE_16_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasMorning_Sneasel[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Sneasel[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Sneasel[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11211,8 +11211,8 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Sneasel[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Sneasel[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11323,25 +11323,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Slugma[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Slugma[] =
 {
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Slugma[] =
 {
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Slugma[] =
 {
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11397,19 +11397,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Magcargo[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Swinub[] =
 {
-    DEX_ICE_PATH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Swinub[] =
 {
-    DEX_ICE_PATH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Swinub[] =
 {
-    DEX_ICE_PATH,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11480,13 +11480,13 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Piloswine[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Corsola[] =
 {
-    DEX_UNION_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Corsola[] =
 {
-    DEX_UNION_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11497,23 +11497,23 @@ static const u32 sPokedexAreaSpecialAreasNight_Corsola[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Corsola[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Corsola[] =
 {
-    DEX_CHERRYGROVE_CITY,
-    DEX_ROUTE_34,
-    DEX_OLIVINE_CITY,
-    DEX_ROUTE_40,
-    DEX_CIANWOOD_CITY,
-    DEX_ROUTE_19,
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11549,19 +11549,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Remoraid[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Remoraid[] =
 {
-    DEX_ROUTE_44,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Remoraid[] =
 {
-    DEX_ROUTE_44,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Remoraid[] =
 {
-    DEX_ROUTE_44,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11672,19 +11672,19 @@ static const u32 sPokedexAreaSpecialAreasNight_Mantine[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Mantine[] =
 {
-    DEX_ROUTE_41,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Mantine[] =
 {
-    DEX_ROUTE_41,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Mantine[] =
 {
-    DEX_ROUTE_41,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11765,7 +11765,7 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Houndour[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Houndour[] =
 {
-    DEX_ROUTE_7,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11861,37 +11861,37 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Kingdra[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Phanpy[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Phanpy[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Phanpy[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Phanpy[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Phanpy[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Phanpy[] =
 {
-    DEX_ROUTE_45,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -11907,43 +11907,43 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Phanpy[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Donphan[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_VICTORY_ROAD,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Donphan[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_VICTORY_ROAD,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Donphan[] =
 {
-    DEX_MT_SILVER_CAVE,
-    DEX_VICTORY_ROAD,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Donphan[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Donphan[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Donphan[] =
 {
-    DEX_MT_SILVER,
-    DEX_ROUTE_28,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -12014,22 +12014,22 @@ static const u32 sPokedexAreaSpecialAreasNight_Stantler[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Stantler[] =
 {
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Stantler[] =
 {
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Stantler[] =
 {
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -12045,19 +12045,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Stantler[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Smeargle[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Smeargle[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Smeargle[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -12303,25 +12303,25 @@ static const u32 sPokedexAreaSpecialAreasNight_Miltank[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Miltank[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Miltank[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Miltank[] =
 {
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_47,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -12497,19 +12497,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Suicune[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Larvitar[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Larvitar[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Larvitar[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -12540,19 +12540,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Larvitar[] =
 
 static const u32 sPokedexAreaSpecialAreasMorning_Pupitar[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Pupitar[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Pupitar[] =
 {
-    DEX_MT_SILVER_CAVE,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -13213,9 +13213,9 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Zigzagoon[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Zigzagoon[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -13256,35 +13256,35 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Linoone[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Linoone[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Linoone[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -13325,22 +13325,22 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Wurmple[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Wurmple[] =
 {
-    DEX_ROUTE_12,
-    DEX_PALLET_TOWN,
-    DEX_VIRIDIAN_CITY,
-    DEX_FUCHSIA_CITY,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_3,
-    DEX_ROUTE_4,
-    DEX_ROUTE_13,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_18,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_2_2,
-    DEX_PEWTER_CITY,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -13656,7 +13656,7 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Seedot[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Seedot[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -13782,7 +13782,7 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Taillow[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Taillow[] =
 {
-    DEX_CHERRYGROVE_CITY,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -14138,7 +14138,7 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Shroomish[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Shroomish[] =
 {
-    DEX_VIRIDIAN_FOREST,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -14224,7 +14224,7 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Slakoth[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Slakoth[] =
 {
-    DEX_ROUTE_25,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -14460,35 +14460,35 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Whismur[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Whismur[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Whismur[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -14604,21 +14604,21 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Makuhita[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Makuhita[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_DIGLETTS_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -15059,9 +15059,9 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Meditite[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Meditite[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -15222,33 +15222,33 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Plusle[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Plusle[] =
 {
-    DEX_NATIONAL_PARK,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Plusle[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_33,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_46,
-    DEX_ROUTE_48,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_3,
-    DEX_ROUTE_5,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
-    DEX_ROUTE_11,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -15284,33 +15284,33 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Minun[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Minun[] =
 {
-    DEX_NATIONAL_PARK,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Minun[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_33,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_46,
-    DEX_ROUTE_48,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_3,
-    DEX_ROUTE_5,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
-    DEX_ROUTE_11,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -15706,8 +15706,8 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Numel[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Numel[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -15828,8 +15828,8 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Spoink[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Spoink[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -15910,9 +15910,9 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Spinda[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Spinda[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -17193,21 +17193,21 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Absol[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Absol[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_DIGLETTS_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -18693,7 +18693,7 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Starly[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Starly[] =
 {
-    DEX_PEWTER_CITY,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -18809,35 +18809,35 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Bidoof[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Bidoof[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Bidoof[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -18993,33 +18993,33 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Shinx[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Shinx[] =
 {
-    DEX_NATIONAL_PARK,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Shinx[] =
 {
-    DEX_ROUTE_29,
-    DEX_ROUTE_33,
-    DEX_ROUTE_36,
-    DEX_ROUTE_37,
-    DEX_ROUTE_38,
-    DEX_ROUTE_39,
-    DEX_ROUTE_46,
-    DEX_ROUTE_48,
-    DEX_ROUTE_1,
-    DEX_ROUTE_2,
-    DEX_ROUTE_3,
-    DEX_ROUTE_5,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
-    DEX_ROUTE_11,
-    DEX_ROUTE_14,
-    DEX_ROUTE_15,
-    DEX_ROUTE_16,
-    DEX_ROUTE_17,
-    DEX_ROUTE_18,
-    DEX_ROUTE_2_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -19135,8 +19135,8 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Budew[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Budew[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -19382,7 +19382,7 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Burmy[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Burmy[] =
 {
-    DEX_ROUTE_38,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -19503,17 +19503,17 @@ static const u32 sPokedexAreaSpecialAreasSpecial_Combee[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Combee[] =
 {
-    DEX_CERULEAN_CITY,
-    DEX_VERMILION_CITY,
-    DEX_CELADON_CITY,
-    DEX_ROUTE_5,
-    DEX_ROUTE_6,
-    DEX_ROUTE_7,
-    DEX_ROUTE_8,
-    DEX_ROUTE_11,
-    DEX_ROUTE_16,
-    DEX_ROUTE_25,
-    DEX_ROUTE_16_2,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -19629,35 +19629,35 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Buizel[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Buizel[] =
 {
-    DEX_RUINS_OF_ALPH,
+    
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Buizel[] =
 {
-    DEX_ROUTE_30,
-    DEX_ROUTE_31,
-    DEX_ROUTE_32,
-    DEX_ROUTE_34,
-    DEX_ROUTE_35,
-    DEX_ROUTE_42,
-    DEX_ROUTE_43,
-    DEX_ROUTE_44,
-    DEX_ROUTE_45,
-    DEX_ROUTE_47,
-    DEX_MT_SILVER,
-    DEX_ROUTE_26,
-    DEX_ROUTE_27,
-    DEX_ROUTE_28,
-    DEX_ROUTE_4,
-    DEX_ROUTE_6,
-    DEX_ROUTE_9,
-    DEX_ROUTE_10,
-    DEX_ROUTE_13,
-    DEX_ROUTE_21,
-    DEX_ROUTE_22,
-    DEX_ROUTE_24,
-    DEX_ROUTE_25,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -19733,7 +19733,7 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Cherubi[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Cherubi[] =
 {
-    DEX_NATIONAL_PARK,
+    
     DEX_END_AREA_DATA,
 };
 
@@ -20254,21 +20254,21 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Chingling[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Chingling[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_DIGLETTS_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -20389,21 +20389,21 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Bronzor[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Bronzor[] =
 {
-    DEX_UNION_CAVE,
-    DEX_SLOWPOKE_WELL,
-    DEX_WHIRL_ISLANDS,
-    DEX_MT_MORTAR,
-    DEX_ICE_PATH,
-    DEX_DARK_CAVE,
-    DEX_SEAFOAM_ISLANDS,
-    DEX_MT_SILVER_CAVE,
-    DEX_CLIFF_CAVE,
-    DEX_MT_MOON,
-    DEX_ROCK_TUNNEL,
-    DEX_VICTORY_ROAD,
-    DEX_TOHJO_FALLS,
-    DEX_DIGLETTS_CAVE,
-    DEX_CERULEAN_CAVE,
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -20604,9 +20604,9 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Chatot[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Chatot[] =
 {
-    DEX_SPROUT_TOWER,
-    DEX_BURNED_TOWER,
-    DEX_BELL_TOWER,
+    
+    
+    
     DEX_END_AREA_DATA,
 };
 
@@ -21167,8 +21167,8 @@ static const u32 sPokedexAreaRoutesAndCitiesNight_Carnivine[] =
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Carnivine[] =
 {
-    DEX_ILEX_FOREST,
-    DEX_VIRIDIAN_FOREST,
+    
+    
     DEX_END_AREA_DATA,
 };
 

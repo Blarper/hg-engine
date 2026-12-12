@@ -458,7 +458,8 @@ BOOL LONG_CALL AddWildPartyPokemon(int inTarget, EncounterInfo *encounterInfo, s
         UpdatePassiveForms(encounterPartyPokemon);
     }
 
-    if (CheckScriptFlag(HIDDEN_ABILITIES_FLAG) == 1) {
+    // If the Flag is set, or 20% (via random number generator), originally just checked flag -Scriptor 
+    if (CheckScriptFlag(HIDDEN_ABILITIES_FLAG) == 1 || ((gf_rand() % 100) < 21)) {
         SET_MON_HIDDEN_ABILITY_BIT(encounterPartyPokemon)
         ClearScriptFlag(HIDDEN_ABILITIES_FLAG);
         ResetPartyPokemonAbility(encounterPartyPokemon);

@@ -16,8 +16,8 @@ Items are sorted in ascending order of quality, which affects their individual c
 const u16 RockSmashItemTable[NUM_ROCK_SMASH_TABLES][MAX_ROCK_SMASH_ITEMS_PER_TABLE] = {
     {
         // Default:
-        ITEM_MAX_ETHER,
-        ITEM_REVIVE,
+        ITEM_RARE_BONE,
+        ITEM_MAX_REVIVE,
         ITEM_HEART_SCALE,
         ITEM_RED_SHARD,
         ITEM_BLUE_SHARD,
@@ -30,20 +30,20 @@ const u16 RockSmashItemTable[NUM_ROCK_SMASH_TABLES][MAX_ROCK_SMASH_ITEMS_PER_TAB
         ITEM_RED_SHARD,
         ITEM_YELLOW_SHARD,
         ITEM_HELIX_FOSSIL,
-        ITEM_MAX_ETHER,
+        ITEM_DOME_FOSSIL,
         ITEM_BLUE_SHARD,
         ITEM_GREEN_SHARD,
         ITEM_OLD_AMBER,
-        ITEM_MAX_REVIVE,
+        ITEM_HEART_SCALE,
     },
     {
         // Cliff Cave:
-        ITEM_MAX_ETHER,
-        ITEM_PEARL,
+        ITEM_BLUE_SHARD,
+        ITEM_GREEN_SHARD,
         ITEM_BIG_PEARL,
         ITEM_RED_SHARD,
         ITEM_YELLOW_SHARD,
-        ITEM_CLAW_FOSSIL,
+        ITEM_ROOT_FOSSIL,
         ITEM_CLAW_FOSSIL,
         ITEM_RARE_BONE,
     },

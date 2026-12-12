@@ -3468,7 +3468,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .split = SPLIT_PHYSICAL,
             .power = 35,
             .type = TYPE_WATER,
-            .accuracy = 85,
+            .accuracy = 100,
             .pp = 15,
             .effectChance = 0,
         },
