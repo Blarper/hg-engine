@@ -36912,6 +36912,10 @@
         "Move": "MOVE_HARDEN"
       },
       {
+        "Level": 9,
+        "Move": "MOVE_MUD_SLAP"
+      },
+      {
         "Level": 10,
         "Move": "MOVE_KNOCK_OFF"
       },

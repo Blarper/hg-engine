@@ -824,7 +824,7 @@ const TrainerData sTrainerData[] = {
             {
                 .ivs = 50,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 10,
+                .level = 8,
                 .species = SPECIES_ZUBAT,
                 .item = ITEM_NONE,
                 .moves = { MOVE_SUPERSONIC, MOVE_ASTONISH, MOVE_ROOST, MOVE_GUST },
@@ -833,10 +833,10 @@ const TrainerData sTrainerData[] = {
             {
                 .ivs = 50,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 10,
+                .level = 8,
                 .species = SPECIES_GLIGAR,
                 .item = ITEM_NONE,
-                .moves = { MOVE_POISON_STING, MOVE_KNOCK_OFF, MOVE_ROOST, MOVE_NONE },
+                .moves = { MOVE_POISON_STING, MOVE_ROOST, MOVE_MUD_SLAP, MOVE_NONE },
                 .ballSeal = 0,
             },
             {

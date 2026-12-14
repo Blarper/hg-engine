@@ -815,7 +815,7 @@ const EncounterData __data[] =
         .rateSuperRod = 75,
         .landSlots = {
             .levels = {
-                6, 8, 6, 8, 6, 6, 6, 6, 6, 8, 6, 8
+                6, 4, 6, 4, 6, 6, 6, 6, 6, 4, 6, 4
             },
             .speciesMorning = {
                 SPECIES_MAREEP,
@@ -1715,7 +1715,7 @@ const EncounterData __data[] =
         .rateSuperRod = 0,
         .landSlots = {
             .levels = {
-                8, 8, 8, 8, 7, 7, 8, 8, 9, 6, 9, 6
+                8, 8, 8, 8, 7, 7, 8, 8, 6, 6, 6, 6
             },
             .speciesMorning = {
                 SPECIES_AZURILL,
@@ -2215,7 +2215,7 @@ const EncounterData __data[] =
         .rateSuperRod = 75,
         .landSlots = {
             .levels = {
-                13, 12, 12, 12, 11, 12, 14, 14, 12, 11, 13, 13
+                12, 12, 12, 12, 14, 14, 13, 13, 14, 12, 14, 12
             },
             .speciesMorning = {
                 SPECIES_NATU,
