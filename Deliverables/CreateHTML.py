@@ -1,9 +1,8 @@
-
+import base64
 import json
 import re
 from pathlib import Path
 from collections import defaultdict, Counter
-
 
 # ==========================================================
 # CONFIGURATION
@@ -18,6 +17,10 @@ INPUT_LEARNSETS = (
 
 INPUT_SPECIES = PROJECT_ROOT / "data" / "Species.c"
 INPUT_EVOLUTIONS = PROJECT_ROOT / "data" / "Evolutions.c"
+INPUT_MOVES = PROJECT_ROOT / "data" / "Moves.c"
+GRAPHICS_DIR = SCRIPT_DIR / "graphics"
+INPUT_MACHINE_MOVES = PROJECT_ROOT / "data" / "MachineMoves.c"
+INPUT_POKEDEX_SORT = PROJECT_ROOT / "data" / "PokedexSort.c"
 
 # Keep generated files beside this script in Deliverables/.
 OUTPUT_DIR = SCRIPT_DIR
@@ -29,6 +32,9 @@ CATEGORIES = [
     "TutorMoves"
 ]
 
+SPECIAL_POWER_EFFECTS = {
+    "MOVE_EFFECT_ONE_HIT_KO": "OHKO",
+}
 
 # ==========================================================
 # C SOURCE PARSING UTILITIES
@@ -236,9 +242,11 @@ def parse_c_value(value):
     - Nested structures
     - Arrays
     - Strings
-    - Integers
-    - Negative integers
+    - Integers (decimal and hexadecimal)
+    - Floating-point numbers
     - Enum identifiers
+    - Bitwise-OR expressions
+    - C ternary expressions (preserved as text)
     """
 
     value = value.strip()
@@ -286,7 +294,7 @@ def parse_c_value(value):
 
             return result
 
-        # Otherwise, treat it as an array.
+        # Otherwise, treat this as an array.
         return [
             parse_c_value(part)
             for part in parts
@@ -296,13 +304,69 @@ def parse_c_value(value):
     if value.startswith('"'):
         return parse_c_string(value)
 
-    # Integer
+    # Remove fully enclosing parentheses.
+    # Example: ((100)) becomes 100.
+    def strip_outer_parentheses(text):
+        while text.startswith("(") and text.endswith(")"):
+            depth = 0
+            in_string = False
+            escaped = False
+            encloses_all = True
+
+            for index, char in enumerate(text):
+
+                if in_string:
+                    if escaped:
+                        escaped = False
+                    elif char == "\\":
+                        escaped = True
+                    elif char == '"':
+                        in_string = False
+                    continue
+
+                if char == '"':
+                    in_string = True
+                elif char == "(":
+                    depth += 1
+                elif char == ")":
+                    depth -= 1
+
+                    if depth == 0 and index != len(text) - 1:
+                        encloses_all = False
+                        break
+
+            if encloses_all and depth == 0:
+                text = text[1:-1].strip()
+            else:
+                break
+
+        return text
+
+    value = strip_outer_parentheses(value)
+
+    # Hexadecimal integer
+    if re.fullmatch(r"-?0[xX][0-9A-Fa-f]+", value):
+        return int(value, 0)
+
+    # Decimal integer
     if re.fullmatch(r"-?\d+", value):
         return int(value)
 
     # Floating-point number
     if re.fullmatch(r"-?\d+\.\d+", value):
         return float(value)
+
+    # Bitwise-OR expressions
+    if re.fullmatch(
+        r"[A-Za-z_]\w*(?:\s*\|\s*[A-Za-z_]\w*)+",
+        value
+    ):
+        return value
+
+    # Ternary expressions: preserve as text.
+    # We do not evaluate build-time C conditions.
+    if "?" in value and ":" in value:
+        return value
 
     # Enum or other C identifier
     if re.fullmatch(r"[A-Za-z_]\w*", value):
@@ -519,6 +583,337 @@ def process_evolutions(raw_evolutions):
 
     return processed, errors
 
+CHAMPIONS_CONFIG_NAMES = [
+    "CHAMPIONS_POWER_CHANGES",
+    "CHAMPIONS_TYPE_CHANGES",
+    "CHAMPIONS_ACC_CHANGES",
+    "CHAMPIONS_PP_CHANGES",
+    "CHAMPIONS_EFFECT_CHANCE_CHANGES",
+]
+
+
+def load_champions_config(path):
+    """Read Champions configuration flags from Moves.c."""
+    config = {}
+
+    with path.open("r", encoding="utf-8") as file:
+        for line in file:
+            match = re.match(
+                r"^\s*#define\s+(CHAMPIONS_[A-Z_]+)\s+([01])\b",
+                line
+            )
+
+            if match:
+                name = match.group(1)
+                value = int(match.group(2))
+
+                if name in CHAMPIONS_CONFIG_NAMES:
+                    config[name] = value
+
+    missing = [
+        name for name in CHAMPIONS_CONFIG_NAMES
+        if name not in config
+    ]
+
+    if missing:
+        raise ValueError(
+            "Missing Champions configuration definitions: "
+            + ", ".join(missing)
+        )
+
+    print("Champions configuration:")
+    for name, value in config.items():
+        print(f"  {name}: {value}")
+
+    return config
+
+
+def strip_outer_parentheses(value):
+    """Remove a pair of parentheses enclosing the entire expression."""
+    value = value.strip()
+
+    while value.startswith("(") and value.endswith(")"):
+        depth = 0
+        encloses_entire_expression = True
+
+        for index, character in enumerate(value):
+            if character == "(":
+                depth += 1
+            elif character == ")":
+                depth -= 1
+
+                if depth == 0 and index != len(value) - 1:
+                    encloses_entire_expression = False
+                    break
+
+        if not encloses_entire_expression or depth != 0:
+            break
+
+        value = value[1:-1].strip()
+
+    return value
+
+def resolve_champions_value(value, config):
+    """Resolve a Champions conditional expression using its config flag."""
+    value = strip_outer_parentheses(str(value))
+
+    depth = 0
+    question_index = None
+    colon_index = None
+
+    for index, character in enumerate(value):
+        if character == "(":
+            depth += 1
+        elif character == ")":
+            depth -= 1
+        elif depth == 0:
+            if character == "?" and question_index is None:
+                question_index = index
+            elif character == ":" and question_index is not None:
+                colon_index = index
+                break
+
+    if question_index is None or colon_index is None:
+        return value
+
+    condition = value[:question_index].strip()
+    true_value = value[question_index + 1:colon_index].strip()
+    false_value = value[colon_index + 1:].strip()
+
+    condition = strip_outer_parentheses(condition)
+
+    if condition not in config:
+        return value
+
+    selected_value = (
+        true_value if config[condition] else false_value
+    )
+
+    return resolve_champions_value(selected_value, config)
+
+def resolve_champions_expression(value, champions_config):
+    """
+    Resolve a Champions ternary expression using the configured bool values.
+
+    Example:
+        (CHAMPIONS_POWER_CHANGES) ? (30) : (25)
+
+    Returns:
+        The selected value, or the original value if it is not a
+        recognized conditional expression.
+    """
+    if not isinstance(value, str):
+        return value
+
+    value = value.strip()
+
+    pattern = (
+        r"^\(?\s*(CHAMPIONS_[A-Z_]+)\s*\)?"
+        r"\s*\?\s*\(?\s*(.*?)\s*\)?"
+        r"\s*:\s*\(?\s*(.*?)\s*\)?$"
+    )
+
+    match = re.match(pattern, value)
+
+    if not match:
+        return value
+
+    config_name, true_value, false_value = match.groups()
+
+    condition = champions_config.get(config_name, 0)
+
+    selected_value = true_value if condition else false_value
+
+    return selected_value.strip()
+
+
+# ==========================================================
+# MOVE DATA PARSER
+# ==========================================================
+
+def load_moves():
+    """Parse move names, types, power, and accuracy from Moves.c."""
+
+    champions_config = {
+        "CHAMPIONS_POWER_CHANGES": 0,
+        "CHAMPIONS_TYPE_CHANGES": 0,
+        "CHAMPIONS_ACC_CHANGES": 0,
+        "CHAMPIONS_PP_CHANGES": 0,
+        "CHAMPIONS_EFFECT_CHANCE_CHANGES": 0,
+    }
+
+    print("\nLoading Moves.c...")
+
+    if not INPUT_MOVES.exists():
+        raise FileNotFoundError(f"Moves.c not found: {INPUT_MOVES}")
+
+    source = remove_comments(INPUT_MOVES.read_text(encoding="utf-8"))
+    moves = {}
+    errors = []
+
+    pattern = re.compile(r"\[\s*(MOVE_[A-Za-z0-9_]+)\s*\]\s*=\s*\{")
+    matches = list(pattern.finditer(source))
+
+    for match in matches:
+        move_id = match.group(1)
+
+        # MOVE_NONE is the table template, not a usable move.
+        if move_id == "MOVE_NONE":
+            continue
+
+        try:
+            opening_index = source.find("{", match.start())
+            block, _ = extract_brace_block(source, opening_index)
+            parsed = parse_c_value("{" + block + "}")
+
+            if not isinstance(parsed, dict):
+                raise ValueError("Move initializer is not a structure")
+
+            names = parsed.get("names", {})
+            data = parsed.get("data", {})
+
+            if not isinstance(names, dict) or not isinstance(data, dict):
+                raise ValueError("Move is missing its names or data structure")
+
+            display_name = names.get("name")
+
+            move_type = data.get("type")
+            power = data.get("power")
+            accuracy = data.get("accuracy")
+            pp = data.get("pp")
+            effect_chance = data.get("effectChance")
+
+            move_category = data.get("split")
+            move_effect = data.get("effect")
+
+            # Resolve Champions-specific values
+            move_type = resolve_champions_expression(move_type, champions_config)
+            power = resolve_champions_expression(power, champions_config)
+            accuracy = resolve_champions_expression(accuracy, champions_config)
+            pp = resolve_champions_expression(pp, champions_config)
+            effect_chance = resolve_champions_expression(
+                effect_chance, champions_config
+            )
+
+            # Convert numeric properties
+            power = int(power) if power is not None else 0
+            accuracy = int(accuracy) if accuracy is not None else 0
+            pp = int(pp) if pp is not None else 0
+            effect_chance = int(effect_chance) if effect_chance is not None else 0
+
+            if not isinstance(display_name, str) or not display_name.strip():
+                display_name = readable_identifier(move_id, prefixes=("MOVE_",))
+
+            if not isinstance(move_type, str) or not move_type.startswith("TYPE_"):
+                raise ValueError(f"Invalid move type: {move_type!r}")
+
+            if move_category not in (
+                "SPLIT_PHYSICAL",
+                "SPLIT_SPECIAL",
+                "SPLIT_STATUS"
+            ):
+                raise ValueError(f"Invalid move category: {move_category!r}")
+
+            moves[move_id] = {
+                "id": move_id,
+                "name": display_name.strip(),
+                "type": move_type,
+                "typeName": readable_identifier(move_type, prefixes=("TYPE_",)),
+                "power": power,
+                "powerDisplay": (
+                    "OHKO"
+                    if move_effect == "MOVE_EFFECT_ONE_HIT_KO"
+                    else "—"
+                    if power is None or power <= 1
+                    else str(power)
+                ),
+                "accuracy": accuracy,
+                "category": move_category,
+                "categoryName": readable_identifier(
+                    move_category,
+                    prefixes=("SPLIT_",)
+                ),
+            }
+
+        except Exception as error:
+            errors.append(f"{move_id}: {error}")
+
+    print(f"Move entries found: {len(matches)}")
+    print(f"Moves successfully parsed: {len(moves)}")
+    print(f"Move parsing errors: {len(errors)}")
+
+    return moves, errors
+
+
+def load_type_icons(moves):
+    """Read optional type PNGs and return data URIs for standalone HTML."""
+
+    icons = {}
+    if not GRAPHICS_DIR.exists():
+        print(f"Type graphics folder not found; using text labels only: {GRAPHICS_DIR}")
+        return icons
+
+    available_files = {
+        file.stem.casefold(): file
+        for file in GRAPHICS_DIR.iterdir()
+        if file.is_file() and file.suffix.casefold() == ".png"
+    }
+
+    required_types = sorted({
+        entry["typeName"] for entry in moves.values()
+        if entry.get("typeName")
+    })
+
+    for type_name in required_types:
+        image_path = available_files.get(type_name.casefold())
+        if image_path is None:
+            continue
+
+        encoded = base64.b64encode(image_path.read_bytes()).decode("ascii")
+        icons[f"TYPE_{type_name.upper().replace(' ', '_')}"] = (
+            f"data:image/png;base64,{encoded}"
+        )
+
+    missing = [name for name in required_types if name.casefold() not in available_files]
+    print(f"Type icons embedded: {len(icons)}")
+    if missing:
+        print("Type icons not found (text labels will be used): " + ", ".join(missing))
+
+    return icons
+
+def load_category_icons():
+    """Read Physical, Special, and Status PNGs for the standalone viewer."""
+
+    icons = {}
+
+    if not GRAPHICS_DIR.exists():
+        print(f"Graphics folder not found: {GRAPHICS_DIR}")
+        return icons
+
+    category_names = ["Physical", "Special", "Status"]
+
+    available_files = {
+        file.stem.casefold(): file
+        for file in GRAPHICS_DIR.iterdir()
+        if file.is_file() and file.suffix.casefold() == ".png"
+    }
+
+    for category in category_names:
+        image_path = available_files.get(category.casefold())
+
+        if image_path is None:
+            print(f"Category graphic not found: {category}.png")
+            continue
+
+        encoded = base64.b64encode(
+            image_path.read_bytes()
+        ).decode("ascii")
+
+        icons[category] = f"data:image/png;base64,{encoded}"
+
+    print(f"Category graphics embedded: {len(icons)}")
+
+    return icons
 
 # ==========================================================
 # SPECIES PROCESSING
@@ -528,8 +923,71 @@ def process_species(species):
 
     processed = {}
     skipped_placeholders = 0
+    skipped_duplicate_forms = 0
+
+    # Exclude redundant Arceus and Unown forms.
+    EXCLUDED_SPECIES = {
+        # Arceus forms
+        "SPECIES_ARCEUS_FIGHTING",
+        "SPECIES_ARCEUS_FLYING",
+        "SPECIES_ARCEUS_POISON",
+        "SPECIES_ARCEUS_GROUND",
+        "SPECIES_ARCEUS_ROCK",
+        "SPECIES_ARCEUS_BUG",
+        "SPECIES_ARCEUS_GHOST",
+        "SPECIES_ARCEUS_STEEL",
+        "SPECIES_ARCEUS_FIRE",
+        "SPECIES_ARCEUS_WATER",
+        "SPECIES_ARCEUS_GRASS",
+        "SPECIES_ARCEUS_ELECTRIC",
+        "SPECIES_ARCEUS_PSYCHIC",
+        "SPECIES_ARCEUS_ICE",
+        "SPECIES_ARCEUS_DRAGON",
+        "SPECIES_ARCEUS_DARK",
+        "SPECIES_ARCEUS_FAIRY",
+
+        # Unown forms
+        "SPECIES_UNOWN_B",
+        "SPECIES_UNOWN_C",
+        "SPECIES_UNOWN_D",
+        "SPECIES_UNOWN_E",
+        "SPECIES_UNOWN_F",
+        "SPECIES_UNOWN_G",
+        "SPECIES_UNOWN_H",
+        "SPECIES_UNOWN_I",
+        "SPECIES_UNOWN_J",
+        "SPECIES_UNOWN_K",
+        "SPECIES_UNOWN_L",
+        "SPECIES_UNOWN_M",
+        "SPECIES_UNOWN_N",
+        "SPECIES_UNOWN_O",
+        "SPECIES_UNOWN_P",
+        "SPECIES_UNOWN_Q",
+        "SPECIES_UNOWN_R",
+        "SPECIES_UNOWN_S",
+        "SPECIES_UNOWN_T",
+        "SPECIES_UNOWN_U",
+        "SPECIES_UNOWN_V",
+        "SPECIES_UNOWN_W",
+        "SPECIES_UNOWN_X",
+        "SPECIES_UNOWN_Y",
+        "SPECIES_UNOWN_Z",
+        "SPECIES_UNOWN_EXCLAMATION",
+        "SPECIES_UNOWN_QUESTION",
+
+        "SPECIES_BAD_EGG",
+        "SPECIES_BURMY_SANDY",
+        "SPECIES_BURMY_TRASH",
+        "SPECIES_EGG",
+        "SPECIES_PICHU_SPIKY_EAR",
+    }
 
     for species_id, entry in species.items():
+
+        # Skip redundant forms.
+        if species_id in EXCLUDED_SPECIES:
+            skipped_duplicate_forms += 1
+            continue
 
         text_data = entry.get("textData", {})
 
@@ -564,6 +1022,7 @@ def process_species(species):
         processed[species_id] = result
 
     print(f"Placeholder entries skipped: {skipped_placeholders}")
+    print(f"Redundant forms skipped: {skipped_duplicate_forms}")
 
     return processed
 
@@ -690,6 +1149,74 @@ def process_learnsets(data):
 
     return normalized, move_index, category_counts, errors
 
+def load_national_dex_order(path):
+    source = path.read_text(encoding="utf-8")
+
+    match = re.search(
+        r"sPokedexSort_NationalNum\s*\[\s*\]\s*=\s*\{(.*?)\};",
+        source,
+        re.DOTALL
+    )
+
+    if not match:
+        raise ValueError("Could not find sPokedexSort_NationalNum in PokedexSort.c")
+
+    species_order = re.findall(
+        r"SPECIES_[A-Z0-9_]+",
+        match.group(1)
+    )
+
+    # Keep only the National Pokédex entries through Celebi.
+    if "SPECIES_CELEBI" not in species_order:
+        raise ValueError("SPECIES_CELEBI was not found in the National Pokédex list.")
+
+    celebi_index = species_order.index("SPECIES_CELEBI")
+
+    return species_order[:celebi_index + 1]
+
+# ==========================================================
+# MACHINE MOVE PROCESSING
+# ==========================================================
+
+def load_machine_moves(path):
+
+    machine_moves = {}
+    errors = []
+
+    if not path.exists():
+        raise FileNotFoundError(
+            f"MachineMoves.c not found: {path}"
+        )
+
+    with path.open("r", encoding="utf-8") as file:
+        for line_number, line in enumerate(file, start=1):
+
+            match = re.match(
+                r"^\s*(MOVE_[A-Z0-9_]+)\s*,\s*//\s*TM(\d+)",
+                line
+            )
+
+            if not match:
+                continue
+
+            move_id = match.group(1)
+            tm_number = int(match.group(2))
+
+            if move_id in machine_moves:
+                errors.append(
+                    f"Duplicate machine move: {move_id}"
+                )
+                continue
+
+            machine_moves[move_id] = f"TM{tm_number:03d}"
+
+    print(f"Machine moves loaded: {len(machine_moves)}")
+
+    if errors:
+        for error in errors:
+            print(f"WARNING: {error}")
+
+    return machine_moves
 
 # ==========================================================
 # CROSS-DATASET VALIDATION
@@ -753,6 +1280,7 @@ def export_data(
     normalized,
     move_index,
     evolutions,
+    moves,
     report
 ):
 
@@ -792,7 +1320,16 @@ def export_data(
 # HTML VIEWER GENERATION
 # ==========================================================
 
-def generate_html_viewer(species, learnsets, evolutions):
+def generate_html_viewer(
+    species,
+    normalized,
+    evolutions,
+    moves,
+    type_icons,
+    category_icons,
+    machine_moves,
+    national_dex_order
+):
 
     print("\nGenerating HTML viewer...")
 
@@ -801,8 +1338,13 @@ def generate_html_viewer(species, learnsets, evolutions):
     # Combine species and learnset data into one embedded dataset.
     viewer_data = {
         "species": species,
-        "learnsets": learnsets,
-        "evolutions": evolutions
+        "learnsets": normalized,
+        "evolutions": evolutions,
+        "moves": moves,
+        "typeIcons": type_icons,
+        "categoryIcons": category_icons,
+        "machineMoves": machine_moves,
+        "nationalDexOrder": national_dex_order
     }
 
     embedded_data = json.dumps(
@@ -930,13 +1472,46 @@ main {
     min-width: 0;
 }
 
-.profile-header {
+/* Two-column Pokémon profile header */
+.pokemon-profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: stretch;
     margin-bottom: 25px;
 }
 
+.profile-header {
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+.pokemon-information {
+    margin-top: 0;
+    min-width: 0;
+}
+
+@media (max-width: 900px) {
+    .pokemon-profile-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tighten spacing in the Pokémon profile header */
 .profile-header h2 {
+    margin-bottom: 6px;
+}
+
+.profile-header .types {
+    margin: 0 0 6px 0;
+}
+
+.profile-header .classification {
+    margin: 0 0 6px 0;
+}
+
+.profile-header .description {
     margin: 0;
-    font-size: 32px;
 }
 
 .species-id {
@@ -1051,7 +1626,6 @@ main {
     text-align: center;
 }
 
-
 .learnset-toolbar {
     display: flex;
     align-items: center;
@@ -1086,8 +1660,16 @@ main {
     font-size: 11px;
     font-weight: normal;
 }
+.move-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
 .move-table {
     width: 100%;
+    min-width: 540px;
     border-collapse: collapse;
     font-size: 13px;
 }
@@ -1095,40 +1677,120 @@ main {
     padding: 10px 12px;
     border-bottom: 1px solid var(--border);
     text-align: left;
+    white-space: nowrap;
 }
 .move-table th {
     color: var(--muted);
+    background: var(--panel-light);
     font-size: 11px;
     font-weight: normal;
     text-transform: uppercase;
     letter-spacing: .04em;
 }
+
+.move-category {
+    text-align: center !important;
+    vertical-align: middle;
+}
+
+.move-category-icon {
+    display: block;
+    width: 100px;
+    height: 22px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+
+.move-table .category-column {
+    width: 125px;
+    text-align: center;
+}
+
+/* Center the Type column heading and its contents in every table */
+.move-table th.type-column,
+.move-table td.move-type-cell {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Keep type graphics centered and consistently sized */
+.move-type-icon {
+    display: block;
+    width: 100px;
+    height: 22px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
 .move-table tr:last-child td { border-bottom: none; }
+.move-table td:first-child { font-weight: 600; }
 .move-level {
     width: 76px;
     color: var(--accent);
     font-weight: bold;
-    white-space: nowrap;
 }
-.move-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+.move-type {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
 }
-.move-chip {
+.move-type-icon {
+    display: block;
+    width: 100px;
+    height: 22px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+.move-type-fallback {
     display: inline-block;
-    padding: 7px 10px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    background: var(--panel-light);
-    font-size: 12px;
+    width: 100px;
+    height: 22px;
+}
+.move-stat {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
 }
 .learnset-empty {
     padding: 12px 0;
     color: var(--muted);
     font-size: 13px;
 }
+.move-data-note {
+    margin: -6px 0 14px;
+    color: var(--muted);
+    font-size: 11px;
+}
 
+/* Two-column learnset layout */
+.learnset-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+/* Left and right learnset columns */
+.learnset-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+/* Allow tables to scroll horizontally if needed */
+.move-table-wrap {
+    overflow-x: auto;
+    width: 100%;
+}
+
+/* Stack columns on smaller screens */
+@media (max-width: 900px) {
+    .learnset-layout {
+        grid-template-columns: 1fr;
+    }
+}
 
 .evolution-group { margin-top: 18px; }
 .evolution-group:first-child { margin-top: 0; }
@@ -1169,6 +1831,63 @@ main {
 @media (max-width: 520px) {
     .evolution-entry { align-items: flex-start; flex-direction: column; }
     .evolution-requirement { text-align: left; }
+}
+/* Consistent column widths across all learnset tables */
+.move-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+/* Level column */
+.move-table .level-column {
+    width: 75px;
+}
+
+/* Move column in Level-up Moves */
+.move-table .move-column {
+    width: auto;
+}
+
+/* Move column in Egg and Tutor Moves */
+.move-table .move-column-offset {
+    padding-left: 75px;
+}
+
+/* Type column */
+.move-table .type-column {
+    width: 125px;
+    text-align: center;
+}
+
+/* Power and Accuracy */
+.move-table th:nth-last-child(2),
+.move-table td:nth-last-child(2),
+.move-table th:last-child,
+.move-table td:last-child {
+    width: 85px;
+}
+
+/* Two-column Evolution layout */
+.evolution-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.evolution-column {
+    min-width: 0;
+}
+
+.evolution-column h4 {
+    margin-bottom: 12px;
+}
+
+/* Stack on smaller screens */
+@media (max-width: 900px) {
+    .evolution-layout {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 750px) {
@@ -1239,12 +1958,18 @@ const data = JSON.parse(
 const species = data.species;
 const learnsets = data.learnsets;
 const evolutions = data.evolutions || {};
+const moves = data.moves || {};
+const machineMoves = data.machineMoves || {};
+const typeIcons = data.typeIcons || {};
+const categoryIcons = data.categoryIcons || {};
 
 const pokemon = Object.values(species).sort((a, b) =>
     (a.textData.name || a.id).localeCompare(
         b.textData.name || b.id
     )
 );
+
+const nationalDexOrder = data.nationalDexOrder || [];
 
 const searchInput = document.getElementById("search");
 const pokemonList = document.getElementById("pokemon-list");
@@ -1278,7 +2003,19 @@ function renderPokemonList(filter = "") {
 
     const query = filter.trim().toLowerCase();
 
-    const results = pokemon.filter(entry =>
+    // Look up Pokémon by their species ID.
+    const pokemonById = new Map(
+        pokemon.map(entry => [entry.id, entry])
+    );
+
+    // Follow the National Pokédex order.
+    // Pokémon not in the order (including entries after Celebi) are excluded.
+    const orderedPokemon = nationalDexOrder
+        .map(speciesId => pokemonById.get(speciesId))
+        .filter(Boolean);
+
+    // Apply the existing search.
+    const results = orderedPokemon.filter(entry =>
         (entry.textData.name || "").toLowerCase().includes(query) ||
         entry.id.toLowerCase().includes(query)
     );
@@ -1358,6 +2095,8 @@ function renderStats(stats, total) {
 
 
 function readableMove(moveId) {
+    const move = moves[moveId];
+    if (move?.name) return move.name;
     return String(moveId ?? "")
         .replace(/^MOVE_/, "")
         .replaceAll("_", " ")
@@ -1365,95 +2104,191 @@ function readableMove(moveId) {
         .replace(/\b\w/g, char => char.toUpperCase());
 }
 
-function renderLearnsets(speciesId, filter = "") {
-    const learnset = learnsets[speciesId] || {};
-    const query = filter.trim().toLowerCase();
+function renderMoveRow(moveId, level = null, tmNumber = null) {
+    const move = moves[moveId] || {};
+    const typeId = move.type || "";
+    const typeIcon = typeIcons[move.type];
 
+    const typeCell = typeIcon
+        ? `<img
+                class="move-type-icon"
+                src="${typeIcon}"
+                alt="${move.typeName}"
+            >`
+        : `<span class="move-type-fallback"></span>`;
+
+    const categoryName = move.categoryName || "Unknown";
+    const categoryIcon = categoryIcons[categoryName];
+
+    const categoryCell = categoryIcon
+        ? `
+            <td class="move-category">
+                <img
+                    class="move-category-icon"
+                    src="${categoryIcon}"
+                    alt="${escapeHTML(categoryName)}"
+                    title="${escapeHTML(categoryName)}"
+                >
+            </td>
+        `
+        : `
+            <td class="move-category">
+                ${escapeHTML(categoryName)}
+            </td>
+        `;
+
+    const accuracyValue = Number(move.accuracy ?? 0);
+    
+    const power = escapeHTML(
+        String(move.powerDisplay ?? (
+            Number(move.power) > 0 ? move.power : "—"
+        ))
+    );
+
+    const accuracy = accuracyValue > 0
+        ? `${escapeHTML(accuracyValue)}%` : "—";
+
+    const levelCell = level !== null
+        ? `<td class="move-level">${escapeHTML(level)}</td>`
+        : "";
+
+    const tmCell = tmNumber !== null
+        ? `<td class="move-level">${escapeHTML(tmNumber)}</td>`
+        : "";
+
+    return `<tr>
+        ${levelCell}
+        ${tmCell}
+        <td class="${level === null && tmNumber === null ? "move-column-offset" : ""}">
+            ${escapeHTML(readableMove(moveId))}
+        </td>
+        <td class="move-type-cell">${typeCell}</td>
+        ${categoryCell}
+        <td class="move-stat">${power}</td>
+        <td class="move-stat">${accuracy}</td>
+    </tr>`;
+}
+
+function renderLearnsets(speciesId) {
+    const learnset = learnsets[speciesId] || {};
+    
     const categories = [
         { key: "LevelMoves", title: "Level-up Moves" },
-        { key: "MachineMoves", title: "Machine Moves" },
+        { key: "MachineMoves", title: "TM Moves" },
         { key: "EggMoves", title: "Egg Moves" },
         { key: "TutorMoves", title: "Tutor Moves" }
     ];
 
     let totalMoves = 0;
+
     categories.forEach(category => {
         const entries = Array.isArray(learnset[category.key])
             ? learnset[category.key] : [];
         totalMoves += entries.length;
     });
 
-    let html = `
-        <div class="learnset-toolbar">
-            <span class="detail-label">${totalMoves} moves listed</span>
-            <input
-                type="search"
-                id="learnset-search"
-                placeholder="Filter this Pokémon's moves..."
-                value="${escapeHTML(filter)}"
-                autocomplete="off"
-            >
-        </div>
-    `;
+    let leftTables = "";
+    let rightTables = "";
+
+    let html = "";
 
     categories.forEach(category => {
-        const entries = Array.isArray(learnset[category.key])
-            ? learnset[category.key] : [];
+        let entries = Array.isArray(learnset[category.key])
+            ? [...learnset[category.key]]
+            : [];
 
-        const filtered = entries.filter(entry => {
-            const moveId = category.key === "LevelMoves"
-                ? entry?.Move : entry;
-            const moveName = readableMove(moveId).toLowerCase();
-            return !query ||
-                moveName.includes(query) ||
-                String(moveId ?? "").toLowerCase().includes(query) ||
-                (category.key === "LevelMoves" &&
-                 String(entry?.Level ?? "").includes(query));
-        });
+        if (category.key === "MachineMoves") {
+            entries = entries
+            .filter(moveId =>
+                Object.prototype.hasOwnProperty.call(machineMoves, moveId)
+            )
+            .sort((a, b) => {
+                const tmA = Number(machineMoves[a].replace("TM", ""));
+                const tmB = Number(machineMoves[b].replace("TM", ""));
+                return tmA - tmB;
+            });
+        }
+        
+        const filtered = entries;
 
-        html += `
+        let tableHTML = `
             <section class="learnset-category">
-                <h4>
-                    ${category.title}
-                    <span class="move-count">${filtered.length}${query ? ` / ${entries.length}` : ""}</span>
-                </h4>
+                <h4>${category.title}</h4>
         `;
 
         if (filtered.length === 0) {
-            html += `<div class="learnset-empty">${
+            tableHTML += `<div class="learnset-empty">${
                 entries.length === 0
                     ? "No moves listed in this category."
-                    : "No matching moves."
+                    : "No moves available."
             }</div>`;
-        } else if (category.key === "LevelMoves") {
-            html += `
-                <table class="move-table">
-                    <thead><tr><th>Level</th><th>Move</th></tr></thead>
-                    <tbody>
-            `;
-            filtered.forEach(entry => {
-                html += `
-                    <tr>
-                        <td class="move-level">${escapeHTML(entry.Level)}</td>
-                        <td>${escapeHTML(readableMove(entry.Move))}</td>
-                    </tr>
-                `;
-            });
-            html += `</tbody></table>`;
         } else {
-            html += `<div class="move-list">`;
-            filtered.forEach(moveId => {
-                html += `<span class="move-chip">${escapeHTML(readableMove(moveId))}</span>`;
-            });
-            html += `</div>`;
+            const hasLevels = category.key === "LevelMoves";
+            const hasTMs = category.key === "MachineMoves";
+
+            tableHTML += `
+                <div class="move-table-wrap">
+                    <table class="move-table">
+                        <thead>
+                            <tr>
+                                ${hasLevels ? "<th class=\"level-column\">Level</th>" : ""}
+                                ${hasTMs ? "<th class=\"level-column\">TM</th>" : ""}
+                                <th class="${hasLevels || hasTMs ? "" : "move-column-offset"}">Move</th>
+                                <th class="type-column">Type</th>
+                                <th class="category-column">Category</th>
+                                <th>Power</th>
+                                <th>Accuracy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+            `;
+
+            filtered.forEach(entry => {
+            if (hasLevels) {
+                tableHTML += renderMoveRow(entry.Move, entry.Level);
+            } else if (hasTMs) {
+                const tmNumber = machineMoves[entry];
+
+                // Never display a machine move without an assigned TM.
+                if (!tmNumber) return;
+
+                tableHTML += renderMoveRow(entry, null, tmNumber);
+            } else {
+                tableHTML += renderMoveRow(entry);
+            }
+        });
+
+            tableHTML += `
+                        </tbody>
+                    </table>
+                </div>
+            `;
         }
 
-        html += `</section>`;
+        tableHTML += `</section>`;
+
+        // Place TM Moves on the right.
+        if (category.key === "MachineMoves") {
+            rightTables += tableHTML;
+        } else {
+            leftTables += tableHTML;
+        }
     });
+
+    html += `
+        <div class="learnset-layout">
+            <div class="learnset-column">
+                ${leftTables}
+            </div>
+
+            <div class="learnset-column">
+                ${rightTables}
+            </div>
+        </div>
+    `;
 
     return html;
 }
-
 
 function renderEvolutions(speciesId) {
     const evolution = evolutions[speciesId] || {};
@@ -1463,38 +2298,70 @@ function renderEvolutions(speciesId) {
         { key: "evolvesTo", title: "Evolves Into" }
     ];
 
-    let html = "";
+    let leftHTML = "";
+    let rightHTML = "";
 
     sections.forEach(section => {
         const entries = Array.isArray(evolution[section.key])
             ? evolution[section.key] : [];
 
-        // Omit the entire section when this Pokémon has no relationships
-        // in that direction (for example, no pre-evolution).
+        // Omit the direction if no evolution relationships exist.
         if (entries.length === 0) return;
 
-        html += `<div class="evolution-group">
-            <h4>${section.title}</h4>
-            <div class="evolution-list">`;
+        let sectionHTML = `
+            <div class="evolution-group">
+                <h4>${section.title}</h4>
+                <div class="evolution-list">
+        `;
 
         entries.forEach(entry => {
             const target = species[entry.species];
             const targetName = target?.textData?.name || entry.species;
-            html += `
+
+            sectionHTML += `
                 <div class="evolution-entry">
-                    <button class="evolution-link" type="button" data-species-id="${escapeHTML(entry.species)}">
+                    <button
+                        class="evolution-link"
+                        type="button"
+                        data-species-id="${escapeHTML(entry.species)}"
+                    >
                         ${escapeHTML(targetName)}
                     </button>
-                    <span class="evolution-requirement">${escapeHTML(entry.requirement || "Unknown requirement")}</span>
+                    <span class="evolution-requirement">
+                        ${escapeHTML(entry.requirement || "Unknown requirement")}
+                    </span>
                 </div>
             `;
         });
 
-        html += `</div></div>`;
+        sectionHTML += `
+                </div>
+            </div>
+        `;
+
+        if (section.key === "evolvesFrom") {
+            leftHTML = sectionHTML;
+        } else {
+            rightHTML = sectionHTML;
+        }
     });
 
-    // If neither direction has entries, omit the Evolution section content.
-    return html;
+    // Omit the Evolution section content if neither direction has entries.
+    if (!leftHTML && !rightHTML) {
+        return "";
+    }
+
+    return `
+        <div class="evolution-layout">
+            <div class="evolution-column">
+                ${leftHTML}
+            </div>
+
+            <div class="evolution-column">
+                ${rightHTML}
+            </div>
+        </div>
+    `;
 }
 
 function selectPokemon(speciesId) {
@@ -1515,8 +2382,10 @@ function selectPokemon(speciesId) {
     const abilities = details.abilities || [];
     const eggGroups = details.eggGroups || [];
 
-    const typeHTML = types.map(type =>
-        `<span class="type">${escapeHTML(readable(type))}</span>`
+    const uniqueTypes = [...new Set(types.map(type => readable(type)))];
+
+    const typeHTML = uniqueTypes.map(type =>
+        `<span class="type">${escapeHTML(type)}</span>`
     ).join("");
 
     const abilityText = abilities
@@ -1533,6 +2402,8 @@ function selectPokemon(speciesId) {
         entry.baseStatTotal
     );
 
+    const evolutionHTML = renderEvolutions(speciesId);
+
     const height = metrics.heightDecimetres !== undefined
         ? `${metrics.heightDecimetres} dm`
         : (text.height || "Unknown");
@@ -1542,6 +2413,8 @@ function selectPokemon(speciesId) {
         : (text.weight || "Unknown");
 
     profile.innerHTML = `
+    <div class="pokemon-profile-layout">
+
         <section class="profile-header">
 
             <h2>${escapeHTML(text.name || speciesId)}</h2>
@@ -1560,12 +2433,7 @@ function selectPokemon(speciesId) {
 
         </section>
 
-        <section class="panel">
-            <h3>Base Stats</h3>
-            ${statsHTML}
-        </section>
-
-        <section class="panel">
+        <section class="panel pokemon-information">
             <h3>Pokémon Information</h3>
 
             <div class="details-grid">
@@ -1615,10 +2483,19 @@ function selectPokemon(speciesId) {
             </div>
         </section>
 
+    </div>
+
         <section class="panel">
-            <h3>Evolution</h3>
-            ${renderEvolutions(speciesId)}
+            <h3>Base Stats</h3>
+            ${statsHTML}
         </section>
+
+        ${evolutionHTML ? `
+            <section class="panel">
+                <h3>Evolution</h3>
+                ${evolutionHTML}
+            </section>
+        ` : ""}
 
         <section class="panel">
             <h3>Learnset</h3>
@@ -1696,14 +2573,17 @@ def display_statistics(
     learnset_errors,
     evolution_errors,
     evolution_relationship_count,
-    validation
+    validation,
+    move_errors=None,
+    move_count=0
 ):
 
     print("\n========== LEARNSET VIEWER REPORT ==========")
 
     print(f"Species parsed: {len(species)}")
     print(f"Learnsets processed: {len(normalized)}")
-    print(f"Unique moves: {len(move_index)}")
+    print(f"Unique moves in learnsets: {len(move_index)}")
+    print(f"Move definitions parsed: {move_count}")
     print(f"Evolution relationships: {evolution_relationship_count}")
 
     print("\nMove categories:")
@@ -1719,6 +2599,7 @@ def display_statistics(
     print(f"Species parsing errors: {len(species_errors)}")
     print(f"Learnset validation errors: {len(learnset_errors)}")
     print(f"Evolution parsing/processing errors: {len(evolution_errors)}")
+    print(f"Move parsing errors: {len(move_errors or [])}")
 
     print(
         "Species missing definitions: "
@@ -1751,6 +2632,11 @@ def display_statistics(
         for error in evolution_errors:
             print(f"  WARNING: {error}")
 
+    if move_errors:
+        print("\nMove parsing warnings:")
+        for error in move_errors:
+            print(f"  WARNING: {error}")
+
     print("\nOutput directory:")
     print(OUTPUT_DIR)
 
@@ -1765,6 +2651,12 @@ def main():
     raw_species, species_errors = load_species()
 
     raw_learnsets = load_learnsets()
+    national_dex_order = load_national_dex_order(INPUT_POKEDEX_SORT)
+    moves, move_errors = load_moves()
+    type_icons = load_type_icons(moves)
+    category_icons = load_category_icons()
+
+    machine_moves = load_machine_moves(INPUT_MACHINE_MOVES)
 
     raw_evolutions, evolution_parse_errors = load_evolutions()
 
@@ -1796,6 +2688,8 @@ def main():
         "speciesCount": len(species),
         "learnsetCount": len(normalized),
         "uniqueMoveCount": len(move_index),
+        "moveDataCount": len(moves),
+        "moveErrors": move_errors,
         "evolutionRelationshipCount": evolution_relationship_count,
         "categoryCounts": dict(category_counts),
         "speciesErrors": species_errors,
@@ -1810,6 +2704,7 @@ def main():
         normalized,
         move_index,
         evolutions,
+        moves,
         report
     )
 
@@ -1817,7 +2712,12 @@ def main():
     generate_html_viewer(
         species,
         normalized,
-        evolutions
+        evolutions,
+        moves,
+        type_icons,
+        category_icons,
+        machine_moves,
+        national_dex_order
     )
     
     # Display report.
@@ -1830,7 +2730,9 @@ def main():
         learnset_errors,
         evolution_errors,
         evolution_relationship_count,
-        validation
+        validation,
+        move_errors,
+        len(moves)
     )
 
 
