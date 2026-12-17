@@ -1328,7 +1328,8 @@ def generate_html_viewer(
     type_icons,
     category_icons,
     machine_moves,
-    national_dex_order
+    national_dex_order,
+    abilities
 ):
 
     print("\nGenerating HTML viewer...")
@@ -1344,7 +1345,8 @@ def generate_html_viewer(
         "typeIcons": type_icons,
         "categoryIcons": category_icons,
         "machineMoves": machine_moves,
-        "nationalDexOrder": national_dex_order
+        "nationalDexOrder": national_dex_order,
+        "abilities": abilities
     }
 
     embedded_data = json.dumps(
@@ -1368,6 +1370,7 @@ def generate_html_viewer(
 <title>HG Engine - Learnset Viewer</title>
 
 <style>
+
 :root {
     --background: #10141d;
     --panel: #1a2230;
@@ -1472,29 +1475,18 @@ main {
     min-width: 0;
 }
 
-/* Two-column Pokémon profile header */
+/* Full-width Pokémon information layout */
 .pokemon-profile-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    display: flex;
+    flex-direction: row;
     gap: 24px;
     align-items: stretch;
     margin-bottom: 25px;
 }
 
 .profile-header {
-    margin-bottom: 0;
+    margin-bottom: 18px;
     min-width: 0;
-}
-
-.pokemon-information {
-    margin-top: 0;
-    min-width: 0;
-}
-
-@media (max-width: 900px) {
-    .pokemon-profile-layout {
-        grid-template-columns: 1fr;
-    }
 }
 
 /* Tighten spacing in the Pokémon profile header */
@@ -1512,6 +1504,8 @@ main {
 
 .profile-header .description {
     margin: 0;
+    max-width: none;
+    line-height: 1.6;
 }
 
 .species-id {
@@ -1557,6 +1551,41 @@ main {
     background: var(--panel);
 }
 
+/* Main Pokémon viewer tabs */
+.tab-bar {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.tab-button {
+    padding: 11px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tab-button:hover {
+    background: var(--panel-light);
+    color: var(--text);
+}
+
+.tab-button.active {
+    background: var(--accent-soft);
+    border-color: var(--border);
+    color: var(--accent);
+}
+
+.tab-panel[hidden] {
+    display: none !important;
+}
+
 .panel h3 {
     margin: 0 0 18px;
     font-size: 17px;
@@ -1564,10 +1593,9 @@ main {
 
 .stats-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px 30px;
+    grid-template-columns: 1fr;
+    gap: 14px;
 }
-
 .stat-row {
     min-width: 0;
 }
@@ -1606,9 +1634,11 @@ main {
 
 .details-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 22px 28px;
+    align-items: start;
 }
+
 
 .detail-label {
     color: var(--muted);
@@ -1618,6 +1648,36 @@ main {
 .detail-value {
     margin-top: 6px;
     font-size: 14px;
+}
+
+.pokedex-entry-detail {
+    grid-column: 1 / -1;
+}
+
+.pokedex-entry-detail .detail-value {
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.ability-entry {
+    margin-top: 10px;
+}
+
+.ability-entry:first-child {
+    margin-top: 6px;
+}
+
+.ability-entry strong {
+    display: block;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.ability-entry p {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
 }
 
 .empty {
@@ -1867,20 +1927,81 @@ main {
     width: 85px;
 }
 
-/* Two-column Evolution layout */
+/* Compact evolution grid */
 .evolution-layout {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 24px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
 }
 
 .evolution-column {
     min-width: 0;
 }
 
-.evolution-column h4 {
-    margin-bottom: 12px;
+.evolution-group {
+    margin-top: 18px;
+}
+
+.evolution-group:first-child {
+    margin-top: 0;
+}
+
+.evolution-group h4 {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+}
+
+.evolution-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+}
+
+.evolution-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--panel-light);
+}
+
+.evolution-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+.evolution-link:hover {
+    text-decoration: underline;
+}
+
+.evolution-requirement {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: right;
+}
+
+@media (max-width: 520px) {
+    .evolution-entry {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .evolution-requirement {
+        text-align: left;
+    }
 }
 
 /* Stack on smaller screens */
@@ -1915,6 +2036,242 @@ main {
         grid-template-columns: 1fr;
     }
 }
+
+.pokemon-type-icons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.pokemon-type-icon {
+    width: 100px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
+.pokemon-information {
+    flex: 3;
+    width: auto;
+    min-width: 0;
+    margin-top: 0;
+}
+
+.pokemon-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 28px;
+    align-items: start;
+}
+
+.info-cell {
+    min-width: 0;
+}
+
+.info-cell .detail-label {
+    margin-bottom: 7px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.info-cell .detail-value {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.info-cell .ability-entry {
+    margin-top: 0;
+}
+
+.info-cell .ability-entry strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.info-cell .ability-entry p {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.ev-yield-list {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+@media (max-width: 650px) {
+    .pokemon-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 450px) {
+    .pokemon-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.info-pokedex {
+    grid-column: span 3;
+    min-width: 0;
+}
+
+.info-ability {
+    grid-column: span 3;
+    min-width: 0;
+}
+
+.ability-entry {
+    min-width: 0;
+}
+
+.info-detail {
+    grid-column: span 2;
+    min-width: 0;
+}
+
+.info-pokedex .detail-value {
+    white-space: pre-line;
+}
+
+.info-pokedex .detail-label {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 650px) {
+    .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .info-pokedex,
+    .ability-list {
+        grid-column: span 2;
+    }
+
+    .info-detail {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 450px) {
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-pokedex,
+    .ability-list,
+    .info-detail {
+        grid-column: span 1;
+    }
+}
+
+.pokemon-profile-types {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.pokemon-base-stats {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    margin-top: 0;
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.profile-header-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-evolution {
+    flex: 0 0 50%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-evolution .evolution-layout {
+    width: 100%;
+}
+
+.profile-evolution .evolution-column h4 {
+    margin-top: 0;
+}
+
+@media (max-width: 900px) {
+    .profile-header {
+        flex-direction: column;
+    }
+
+    .profile-evolution {
+        flex: 1;
+        width: 100%;
+    }
+}
+.ability-list {
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    min-width: 0;
+}
+
+.ability-entry {
+    min-width: 0;
+    margin-top: 0;
+}
+
+.training-growth {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-color, #ddd);
+}
+
+.training-growth h4 {
+    margin: 0 0 14px;
+}
+
+.training-growth-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px 28px;
+    align-items: start;
+}
+
+.ev-yield-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+}
+
+.ev-yield {
+    white-space: nowrap;
+}
+
+@media (max-width: 450px) {
+    .training-growth-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 </style>
 </head>
 
@@ -1962,6 +2319,7 @@ const moves = data.moves || {};
 const machineMoves = data.machineMoves || {};
 const typeIcons = data.typeIcons || {};
 const categoryIcons = data.categoryIcons || {};
+const abilities = data.abilities || {};
 
 const pokemon = Object.values(species).sort((a, b) =>
     (a.textData.name || a.id).localeCompare(
@@ -1976,6 +2334,22 @@ const pokemonList = document.getElementById("pokemon-list");
 const profile = document.getElementById("profile");
 
 let selectedId = null;
+let activeTab = "info";
+
+function setActiveTab(tab) {
+    activeTab = tab;
+
+    document.querySelectorAll(".tab-button").forEach(button => {
+        const isActive = button.dataset.tab === tab;
+
+        button.classList.toggle("active", isActive);
+        button.setAttribute("aria-selected", String(isActive));
+    });
+
+    document.querySelectorAll(".tab-panel").forEach(panel => {
+        panel.hidden = panel.id !== `tab-${tab}`;
+    });
+}
 
 function displayText(value) {
     return String(value ?? "").replace(/\\n/g, "\n");
@@ -1993,10 +2367,35 @@ function escapeHTML(value) {
 
 function readable(value) {
     return String(value ?? "")
-        .replace(/^(TYPE_|ABILITY_|EGG_GROUP_)/, "")
+        .replace(/^(TYPE_|ABILITY_|EGG_GROUP_|GROWTH_)/, "")
         .replaceAll("_", " ")
         .toLowerCase()
         .replace(/\b\w/g, char => char.toUpperCase());
+}
+
+function renderAbilities(abilityIds) {
+    const uniqueAbilities = [...new Set(abilityIds)]
+        .filter(id => id && id !== "ABILITY_NONE");
+
+    return uniqueAbilities.map(id => {
+        const ability = abilities[id];
+
+        if (!ability) {
+            return `
+                <div class="ability-entry">
+                    <strong>${escapeHTML(readable(id))}</strong>
+                    <p>Description unavailable.</p>
+                </div>
+            `;
+        }
+
+        return `
+            <div class="ability-entry">
+                <strong>${escapeHTML(ability.name)}</strong>
+                <p>${escapeHTML(ability.description)}</p>
+            </div>
+        `;
+    });
 }
 
 function renderPokemonList(filter = "") {
@@ -2298,17 +2697,16 @@ function renderEvolutions(speciesId) {
         { key: "evolvesTo", title: "Evolves Into" }
     ];
 
-    let leftHTML = "";
-    let rightHTML = "";
+    let html = "";
 
     sections.forEach(section => {
         const entries = Array.isArray(evolution[section.key])
-            ? evolution[section.key] : [];
+            ? evolution[section.key]
+            : [];
 
-        // Omit the direction if no evolution relationships exist.
         if (entries.length === 0) return;
 
-        let sectionHTML = `
+        html += `
             <div class="evolution-group">
                 <h4>${section.title}</h4>
                 <div class="evolution-list">
@@ -2318,7 +2716,7 @@ function renderEvolutions(speciesId) {
             const target = species[entry.species];
             const targetName = target?.textData?.name || entry.species;
 
-            sectionHTML += `
+            html += `
                 <div class="evolution-entry">
                     <button
                         class="evolution-link"
@@ -2327,6 +2725,7 @@ function renderEvolutions(speciesId) {
                     >
                         ${escapeHTML(targetName)}
                     </button>
+
                     <span class="evolution-requirement">
                         ${escapeHTML(entry.requirement || "Unknown requirement")}
                     </span>
@@ -2334,34 +2733,13 @@ function renderEvolutions(speciesId) {
             `;
         });
 
-        sectionHTML += `
+        html += `
                 </div>
             </div>
         `;
-
-        if (section.key === "evolvesFrom") {
-            leftHTML = sectionHTML;
-        } else {
-            rightHTML = sectionHTML;
-        }
     });
 
-    // Omit the Evolution section content if neither direction has entries.
-    if (!leftHTML && !rightHTML) {
-        return "";
-    }
-
-    return `
-        <div class="evolution-layout">
-            <div class="evolution-column">
-                ${leftHTML}
-            </div>
-
-            <div class="evolution-column">
-                ${rightHTML}
-            </div>
-        </div>
-    `;
+    return html;
 }
 
 function selectPokemon(speciesId) {
@@ -2376,24 +2754,65 @@ function selectPokemon(speciesId) {
 
     const text = entry.textData || {};
     const details = entry.speciesData || {};
-    const metrics = entry.metricsData || {};
+
+    const name = text.name || speciesId;
+    const classification = text.classification || "";
 
     const types = details.types || [];
     const abilities = details.abilities || [];
     const eggGroups = details.eggGroups || [];
 
-    const uniqueTypes = [...new Set(types.map(type => readable(type)))];
+    const pokedexEntry = displayText(text.pokedexEntry || "").trim();
 
-    const typeHTML = uniqueTypes.map(type =>
-        `<span class="type">${escapeHTML(type)}</span>`
-    ).join("");
+    const hatchCycles = details.hatchCycles ?? "Unknown";
 
-    const abilityText = abilities
-        .filter(value => value && value !== "ABILITY_NONE")
-        .map(readable)
-        .join(", ") || "None listed";
+    const baseFriendship = details.baseFriendship ?? "Unknown";
 
-    const eggGroupText = eggGroups
+    const catchRate = details.catchRate ?? "Unknown";
+    const expRate = details.expRate
+        ? readable(details.expRate)
+        : "Unknown";
+
+    const evYields = details.evYields || {};
+
+    const evYieldEntries = [
+        ["HP", evYields.hp],
+        ["Attack", evYields.attack],
+        ["Defense", evYields.defense],
+        ["Special Attack", evYields.spAttack],
+        ["Special Defense", evYields.spDefense],
+        ["Speed", evYields.speed]
+    ].filter(([stat, value]) => Number(value) > 0);
+
+    const evYieldHTML = evYieldEntries.length
+        ? evYieldEntries.map(([stat, value]) =>
+            `<span class="ev-yield">${stat}: +${value}</span>`
+        ).join("")
+        : "";
+
+    const uniqueTypes = [...new Set(types)];
+
+    const typeIconHTML = uniqueTypes.map(typeId => {
+        const typeName = readable(typeId);
+        const icon = typeIcons[typeId];
+
+        if (!icon) {
+            return `<span class="type">${escapeHTML(typeName)}</span>`;
+        }
+
+        return `
+            <img
+                class="pokemon-type-icon"
+                src="${icon}"
+                alt="${escapeHTML(typeName)}"
+                title="${escapeHTML(typeName)}"
+            >
+        `;
+    }).join("");
+
+    const abilityHTML = renderAbilities(abilities);
+
+    const eggGroupText = [...new Set(eggGroups)]
         .map(readable)
         .join(", ") || "None listed";
 
@@ -2404,91 +2823,127 @@ function selectPokemon(speciesId) {
 
     const evolutionHTML = renderEvolutions(speciesId);
 
-    const height = metrics.heightDecimetres !== undefined
-        ? `${metrics.heightDecimetres} dm`
-        : (text.height || "Unknown");
-
-    const weight = metrics.weightHectograms !== undefined
-        ? `${metrics.weightHectograms} hg`
-        : (text.weight || "Unknown");
-
     profile.innerHTML = `
-    <div class="pokemon-profile-layout">
+    <section class="profile-header">
+        <div class="profile-header-main">
+            <h2>${escapeHTML(name)}</h2>
+            <div class="classification">${escapeHTML(classification)}</div>
 
-        <section class="profile-header">
-
-            <h2>${escapeHTML(text.name || speciesId)}</h2>
-
-            <div class="types">
-                ${typeHTML}
+            <div class="pokemon-profile-types">
+                ${typeIconHTML}
             </div>
+        </div>
+    </section>
 
-            <div class="classification">
-                ${escapeHTML(text.classification || "")}
-            </div>
+    <nav class="tab-bar" aria-label="Pokémon information tabs">
+        <button
+            type="button"
+            class="tab-button"
+            data-tab="info"
+            aria-selected="true"
+        >
+            Pokémon Info
+        </button>
 
-            <div class="description">
-                ${escapeHTML(displayText(text.pokedexEntry || ""))}
-            </div>
+        <button
+            type="button"
+            class="tab-button"
+            data-tab="learnset"
+            aria-selected="false"
+        >
+            Learnset
+        </button>
+    </nav>
 
-        </section>
+    <!-- POKÉMON INFO TAB -->
+    <section id="tab-info" class="tab-panel">
 
-        <section class="panel pokemon-information">
-            <h3>Pokémon Information</h3>
+        <div class="pokemon-profile-layout">
 
-            <div class="details-grid">
+            <section class="panel pokemon-information">
+                <h3>Pokémon Information</h3>
 
-                <div>
-                    <div class="detail-label">Height</div>
-                    <div class="detail-value">
-                        ${escapeHTML(text.height || height)}
+                <div class="pokemon-info-grid">
+
+                    <!-- Row 1 -->
+                    <div class="info-cell">
+                        <div class="detail-label">Pokédex Entry</div>
+                        <div class="detail-value">
+                            ${escapeHTML(pokedexEntry)}
+                        </div>
                     </div>
-                </div>
 
-                <div>
-                    <div class="detail-label">Weight</div>
-                    <div class="detail-value">
-                        ${escapeHTML(text.weight || weight)}
+                    <div class="info-cell">
+                        ${abilityHTML.length > 0 ? `
+                            <div class="detail-label">
+                                ${abilityHTML.length === 1 ? "Ability" : "Ability 1"}
+                            </div>
+                            ${abilityHTML[0]}
+                        ` : ""}
                     </div>
-                </div>
 
-                <div>
-                    <div class="detail-label">Abilities</div>
-                    <div class="detail-value">
-                        ${escapeHTML(abilityText)}
+                    <div class="info-cell">
+                        ${abilityHTML.length > 1 ? `
+                            <div class="detail-label">Ability 2</div>
+                            ${abilityHTML[1]}
+                        ` : ""}
                     </div>
-                </div>
 
-                <div>
-                    <div class="detail-label">Egg Groups</div>
-                    <div class="detail-value">
-                        ${escapeHTML(eggGroupText)}
+                    <!-- Row 2 -->
+                    <div class="info-cell">
+                        <div class="detail-label">Catch Rate</div>
+                        <div class="detail-value">
+                            ${escapeHTML(String(catchRate))}
+                        </div>
                     </div>
-                </div>
 
-                <div>
-                    <div class="detail-label">Base Friendship</div>
-                    <div class="detail-value">
-                        ${escapeHTML(details.baseFriendship ?? "Unknown")}
+                    <div class="info-cell">
+                        <div class="detail-label">Base Friendship</div>
+                        <div class="detail-value">
+                            ${escapeHTML(String(baseFriendship))}
+                        </div>
                     </div>
-                </div>
 
-                <div>
-                    <div class="detail-label">Hatch Cycles</div>
-                    <div class="detail-value">
-                        ${escapeHTML(details.hatchCycles ?? "Unknown")}
+                    <div class="info-cell">
+                        ${evYieldHTML ? `
+                            <div class="detail-label">EV Yield</div>
+                            <div class="detail-value ev-yield-list">
+                                ${evYieldHTML}
+                            </div>
+                        ` : ""}
                     </div>
+
+                    <!-- Row 3 -->
+                    <div class="info-cell">
+                        <div class="detail-label">Experience Rate</div>
+                        <div class="detail-value">
+                            ${escapeHTML(String(expRate))}
+                        </div>
+                    </div>
+
+                    <div class="info-cell">
+                        <div class="detail-label">Egg Groups</div>
+                        <div class="detail-value">
+                            ${escapeHTML(eggGroupText)}
+                        </div>
+                    </div>
+
+                    <div class="info-cell">
+                        <div class="detail-label">Hatch Cycles</div>
+                        <div class="detail-value">
+                            ${escapeHTML(String(hatchCycles))}
+                        </div>
+                    </div>
+
                 </div>
+            </section>
 
-            </div>
-        </section>
+            <section class="panel pokemon-base-stats">
+                <h3>Base Stats</h3>
+                ${statsHTML}
+            </section>
 
-    </div>
-
-        <section class="panel">
-            <h3>Base Stats</h3>
-            ${statsHTML}
-        </section>
+        </div>
 
         ${evolutionHTML ? `
             <section class="panel">
@@ -2497,20 +2952,43 @@ function selectPokemon(speciesId) {
             </section>
         ` : ""}
 
+    </section>
+
+    <!-- LEARNSET TAB -->
+    <section id="tab-learnset" class="tab-panel" hidden>
         <section class="panel">
             <h3>Learnset</h3>
+
             <div id="learnset-content">
                 ${renderLearnsets(speciesId)}
             </div>
         </section>
+    </section>
+
+   
     `;
+
+    setActiveTab(activeTab);
 }
 
 profile.addEventListener("click", event => {
-    const button = event.target.closest("[data-species-id]");
-    if (button) {
-        const targetId = button.getAttribute("data-species-id");
+
+    // Handle tab buttons.
+    const tabButton = event.target.closest("[data-tab]");
+
+    if (tabButton) {
+        setActiveTab(tabButton.dataset.tab);
+        return;
+    }
+
+    // Handle evolution links.
+    const evolutionButton = event.target.closest("[data-species-id]");
+
+    if (evolutionButton) {
+        const targetId = evolutionButton.getAttribute("data-species-id");
+
         if (targetId && species[targetId]) {
+            activeTab = "info";
             selectPokemon(targetId);
         }
     }
@@ -2518,23 +2996,6 @@ profile.addEventListener("click", event => {
 
 searchInput.addEventListener("input", () => {
     renderPokemonList(searchInput.value);
-});
-
-profile.addEventListener("input", event => {
-    if (event.target && event.target.id === "learnset-search" && selectedId) {
-        const content = document.getElementById("learnset-content");
-        if (content) {
-            content.innerHTML = renderLearnsets(selectedId, event.target.value);
-            const nextSearch = document.getElementById("learnset-search");
-            if (nextSearch) {
-                nextSearch.focus();
-                nextSearch.setSelectionRange(
-                    nextSearch.value.length,
-                    nextSearch.value.length
-                );
-            }
-        }
-    }
 });
 
 renderPokemonList();
@@ -2658,6 +3119,10 @@ def main():
 
     machine_moves = load_machine_moves(INPUT_MACHINE_MOVES)
 
+    abilities = json.loads(
+        (SCRIPT_DIR / "abilities.json").read_text(encoding="utf-8")
+    )
+
     raw_evolutions, evolution_parse_errors = load_evolutions()
 
     # Process species.
@@ -2717,7 +3182,8 @@ def main():
         type_icons,
         category_icons,
         machine_moves,
-        national_dex_order
+        national_dex_order,
+        abilities
     )
     
     # Display report.

@@ -1,0 +1,1886 @@
+{
+    "ABILITY_STENCH": {
+        "number": 1,
+        "name": "Stench",
+        "description": "When the Pokémon deals damage with its moves, there is a 10% chance that targets will flinch.",
+        "generation": 3
+    },
+    "ABILITY_DRIZZLE": {
+        "number": 2,
+        "name": "Drizzle",
+        "description": "Summons rain for 5 turns when the Pokémon enters a battle.",
+        "generation": 3
+    },
+    "ABILITY_SPEED_BOOST": {
+        "number": 3,
+        "name": "Speed Boost",
+        "description": "Boosts the Pokémon's Speed stat by 1 stage at the end of every turn. The Speed stat will not be boosted on the turn that the Pokémon switches into battle.",
+        "generation": 3
+    },
+    "ABILITY_BATTLE_ARMOR": {
+        "number": 4,
+        "name": "Battle Armor",
+        "description": "Attacks landed on the Pokémon will never be critical hits.",
+        "generation": 3
+    },
+    "ABILITY_STURDY": {
+        "number": 5,
+        "name": "Sturdy",
+        "description": "If the Pokémon has full HP and takes damage from a move that would knock it out in one hit, it will endure the hit with 1 HP. The Pokémon is also immune to one-hit KO moves.",
+        "generation": 3
+    },
+    "ABILITY_DAMP": {
+        "number": 6,
+        "name": "Damp",
+        "description": "All Pokémon become unable to use explosive moves. Explosive Abilities also fail to trigger.",
+        "generation": 3
+    },
+    "ABILITY_LIMBER": {
+        "number": 7,
+        "name": "Limber",
+        "description": "The Pokémon cannot be paralyzed.",
+        "generation": 3
+    },
+    "ABILITY_SAND_VEIL": {
+        "number": 8,
+        "name": "Sand Veil",
+        "description": "Boosts the Pokémon's evasiveness by 25% in a sandstorm. The Pokémon takes no damage from sandstorms.",
+        "generation": 3
+    },
+    "ABILITY_STATIC": {
+        "number": 9,
+        "name": "Static",
+        "description": "When the Pokémon is hit by a contact move, the attacker has a 30% chance of being paralyzed.",
+        "generation": 3
+    },
+    "ABILITY_VOLT_ABSORB": {
+        "number": 10,
+        "name": "Volt Absorb",
+        "description": "Electric-type moves do not work on the Pokémon. Instead, they restore 1/4 of its max HP.",
+        "generation": 3
+    },
+    "ABILITY_WATER_ABSORB": {
+        "number": 11,
+        "name": "Water Absorb",
+        "description": "Water-type moves do not work on the Pokémon. Instead, they restore 1/4 of its max HP.",
+        "generation": 3
+    },
+    "ABILITY_OBLIVIOUS": {
+        "number": 12,
+        "name": "Oblivious",
+        "description": "The Pokémon cannot gain the Infatuated or Taunted statuses and is unaffected by Intimidate.",
+        "generation": 3
+    },
+    "ABILITY_CLOUD_NINE": {
+        "number": 13,
+        "name": "Cloud Nine",
+        "description": "Eliminates the effects of weather.",
+        "generation": 3
+    },
+    "ABILITY_COMPOUND_EYES": {
+        "number": 14,
+        "name": "Compound Eyes",
+        "description": "Boosts the accuracy of the Pokémon's moves by 30%.",
+        "generation": 3
+    },
+    "ABILITY_INSOMNIA": {
+        "number": 15,
+        "name": "Insomnia",
+        "description": "The Pokémon cannot become drowsy or be put to sleep.",
+        "generation": 3
+    },
+    "ABILITY_COLOR_CHANGE": {
+        "number": 16,
+        "name": "Color Change",
+        "description": "The Pokémon becomes the same type as the move that it took damage from.",
+        "generation": 3
+    },
+    "ABILITY_IMMUNITY": {
+        "number": 17,
+        "name": "Immunity",
+        "description": "The Pokémon cannot be poisoned or badly poisoned.",
+        "generation": 3
+    },
+    "ABILITY_FLASH_FIRE": {
+        "number": 18,
+        "name": "Flash Fire",
+        "description": "Fire-type moves do not work on the Pokémon. Instead, they give the Pokémon the Fire Boost status.",
+        "generation": 3
+    },
+    "ABILITY_SHIELD_DUST": {
+        "number": 19,
+        "name": "Shield Dust",
+        "description": "The Pokémon is immune to additional effects from attacks.",
+        "generation": 3
+    },
+    "ABILITY_OWN_TEMPO": {
+        "number": 20,
+        "name": "Own Tempo",
+        "description": "The Pokémon cannot become confused and is unaffected by Intimidate.",
+        "generation": 3
+    },
+    "ABILITY_SUCTION_CUPS": {
+        "number": 21,
+        "name": "Suction Cups",
+        "description": "The Pokémon is unaffected by the moves and held items of other Pokémon that would force it to switch out of battle.",
+        "generation": 3
+    },
+    "ABILITY_INTIMIDATE": {
+        "number": 22,
+        "name": "Intimidate",
+        "description": "When the Pokémon enters a battle, it lowers the Attack stats of opponents by 1 stage.",
+        "generation": 3
+    },
+    "ABILITY_SHADOW_TAG": {
+        "number": 23,
+        "name": "Shadow Tag",
+        "description": "Opponents cannot be switched out of battle. Ghost-type Pokémon are unaffected.",
+        "generation": 3
+    },
+    "ABILITY_ROUGH_SKIN": {
+        "number": 24,
+        "name": "Rough Skin",
+        "description": "When the Pokémon is hit by a contact move, the attacker takes damage equal to 1/8 of its max HP.",
+        "generation": 3
+    },
+    "ABILITY_WONDER_GUARD": {
+        "number": 25,
+        "name": "Wonder Guard",
+        "description": "Its mysterious power only lets supereffective moves hit the Pokémon.",
+        "generation": 3
+    },
+    "ABILITY_LEVITATE": {
+        "number": 26,
+        "name": "Levitate",
+        "description": "The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses.",
+        "generation": 3
+    },
+    "ABILITY_EFFECT_SPORE": {
+        "number": 27,
+        "name": "Effect Spore",
+        "description": "When the Pokémon is hit by a contact move, the attacker has a 30% chance of being poisoned, paralyzed, or put to sleep. Grass-type Pokémon are unaffected.",
+        "generation": 3
+    },
+    "ABILITY_SYNCHRONIZE": {
+        "number": 28,
+        "name": "Synchronize",
+        "description": "If the Pokémon is burned, paralyzed, poisoned, or badly poisoned by another Pokémon's move or Ability, that Pokémon will also be inflicted with the same status condition.",
+        "generation": 3
+    },
+    "ABILITY_CLEAR_BODY": {
+        "number": 29,
+        "name": "Clear Body",
+        "description": "The Pokémon's stats cannot be lowered by other Pokémon's moves or Abilities.",
+        "generation": 3
+    },
+    "ABILITY_NATURAL_CURE": {
+        "number": 30,
+        "name": "Natural Cure",
+        "description": "The Pokémon's status conditions are cured when it switches out of battle.",
+        "generation": 3
+    },
+    "ABILITY_LIGHTNING_ROD": {
+        "number": 31,
+        "name": "Lightning Rod",
+        "description": "The Pokémon draws in all Electric-type moves. These moves do not work on the Pokémon. Instead, they boost its Sp. Atk stat by 1 stage.",
+        "generation": 3
+    },
+    "ABILITY_SERENE_GRACE": {
+        "number": 32,
+        "name": "Serene Grace",
+        "description": "Raises the likelihood of additional effects occurring when the Pokémon uses its moves.",
+        "generation": 3
+    },
+    "ABILITY_SWIFT_SWIM": {
+        "number": 33,
+        "name": "Swift Swim",
+        "description": "Doubles the Pokémon's Speed stat in rain.",
+        "generation": 3
+    },
+    "ABILITY_CHLOROPHYLL": {
+        "number": 34,
+        "name": "Chlorophyll",
+        "description": "Doubles the Pokémon's Speed stat in harsh sunlight.",
+        "generation": 3
+    },
+    "ABILITY_ILLUMINATE": {
+        "number": 35,
+        "name": "Illuminate",
+        "description": "The Pokémon ignores changes to targets' evasiveness and its accuracy cannot be lowered.",
+        "generation": 3
+    },
+    "ABILITY_TRACE": {
+        "number": 36,
+        "name": "Trace",
+        "description": "When the Pokémon enters a battle, it changes its Ability to match that of an opponent.",
+        "generation": 3
+    },
+    "ABILITY_HUGE_POWER": {
+        "number": 37,
+        "name": "Huge Power",
+        "description": "Doubles the power of the Pokémon's physical moves.",
+        "generation": 3
+    },
+    "ABILITY_POISON_POINT": {
+        "number": 38,
+        "name": "Poison Point",
+        "description": "When the Pokémon is hit by a contact move, the attacker has a 30% chance of being poisoned.",
+        "generation": 3
+    },
+    "ABILITY_INNER_FOCUS": {
+        "number": 39,
+        "name": "Inner Focus",
+        "description": "The Pokémon never flinches when attacked and is unaffected by Intimidate.",
+        "generation": 3
+    },
+    "ABILITY_MAGMA_ARMOR": {
+        "number": 40,
+        "name": "Magma Armor",
+        "description": "The Pokémon cannot be frozen.",
+        "generation": 3
+    },
+    "ABILITY_WATER_VEIL": {
+        "number": 41,
+        "name": "Water Veil",
+        "description": "The Pokémon cannot be burned.",
+        "generation": 3
+    },
+    "ABILITY_MAGNET_PULL": {
+        "number": 42,
+        "name": "Magnet Pull",
+        "description": "Prevents Steel-type Pokémon from fleeing by pulling them in with magnetism.",
+        "generation": 3
+    },
+    "ABILITY_SOUNDPROOF": {
+        "number": 43,
+        "name": "Soundproof",
+        "description": "The Pokémon is immune to sound-based moves.",
+        "generation": 3
+    },
+    "ABILITY_RAIN_DISH": {
+        "number": 44,
+        "name": "Rain Dish",
+        "description": "The Pokémon has 1/16 of its max HP restored at the end of every turn in rain.",
+        "generation": 3
+    },
+    "ABILITY_SAND_STREAM": {
+        "number": 45,
+        "name": "Sand Stream",
+        "description": "Summons a sandstorm for 5 turns when the Pokémon enters a battle.",
+        "generation": 3
+    },
+    "ABILITY_PRESSURE": {
+        "number": 46,
+        "name": "Pressure",
+        "description": "Causes opponents to expend 1 more PP when using moves against the Pokémon.",
+        "generation": 3
+    },
+    "ABILITY_THICK_FAT": {
+        "number": 47,
+        "name": "Thick Fat",
+        "description": "Halves the damage the Pokémon takes from Fire- and Ice-type moves.",
+        "generation": 3
+    },
+    "ABILITY_EARLY_BIRD": {
+        "number": 48,
+        "name": "Early Bird",
+        "description": "The Pokémon awakens from sleep twice as fast as other Pokémon.",
+        "generation": 3
+    },
+    "ABILITY_FLAME_BODY": {
+        "number": 49,
+        "name": "Flame Body",
+        "description": "When the Pokémon is hit by a contact move, the attacker has a 30% chance of being burned.",
+        "generation": 3
+    },
+    "ABILITY_RUN_AWAY": {
+        "number": 50,
+        "name": "Run Away",
+        "description": "Enables the Pokémon to ignore any effects that would usually prevent it from switching out of battle and being replaced by another party Pokémon.",
+        "generation": 3
+    },
+    "ABILITY_KEEN_EYE": {
+        "number": 51,
+        "name": "Keen Eye",
+        "description": "The Pokémon ignores changes to targets' evasiveness and its accuracy cannot be lowered.",
+        "generation": 3
+    },
+    "ABILITY_HYPER_CUTTER": {
+        "number": 52,
+        "name": "Hyper Cutter",
+        "description": "The Pokémon's Attack stat cannot be lowered by other Pokémon's moves or Abilities.",
+        "generation": 3
+    },
+    "ABILITY_PICKUP": {
+        "number": 53,
+        "name": "Pickup",
+        "description": "If the Pokémon is not already holding an item, at the end of the turn it will pick up an item that was consumed by another Pokémon.",
+        "generation": 3
+    },
+    "ABILITY_TRUANT": {
+        "number": 54,
+        "name": "Truant",
+        "description": "Each time the Pokémon uses a move, it spends the next turn loafing around.",
+        "generation": 3
+    },
+    "ABILITY_HUSTLE": {
+        "number": 55,
+        "name": "Hustle",
+        "description": "When the Pokémon uses physical moves, its Attack stat is boosted by 50%, but its accuracy is lowered by 20%.",
+        "generation": 3
+    },
+    "ABILITY_CUTE_CHARM": {
+        "number": 56,
+        "name": "Cute Charm",
+        "description": "When the Pokémon is hit by a contact move, the attacker has a 30% chance of gaining the Infatuated status if the attacker and the Pokémon are of opposite genders.",
+        "generation": 3
+    },
+    "ABILITY_PLUS": {
+        "number": 57,
+        "name": "Plus",
+        "description": "Boosts the Pokémon's Sp. Atk stat by 50% if an ally with the Plus or Minus Ability is also in battle.",
+        "generation": 3
+    },
+    "ABILITY_MINUS": {
+        "number": 58,
+        "name": "Minus",
+        "description": "Boosts the Pokémon's Sp. Atk stat by 50% if an ally with the Plus or Minus Ability is also in battle.",
+        "generation": 3
+    },
+    "ABILITY_FORECAST": {
+        "number": 59,
+        "name": "Forecast",
+        "description": "The Pokémon transforms with the weather to change its type to Water, Fire, or Ice.",
+        "generation": 3
+    },
+    "ABILITY_STICKY_HOLD": {
+        "number": 60,
+        "name": "Sticky Hold",
+        "description": "The Pokémon's held item cannot be stolen or removed by other Pokémon.",
+        "generation": 3
+    },
+    "ABILITY_SHED_SKIN": {
+        "number": 61,
+        "name": "Shed Skin",
+        "description": "The Pokémon has a 30% chance of curing its own status conditions at the end of every turn.",
+        "generation": 3
+    },
+    "ABILITY_GUTS": {
+        "number": 62,
+        "name": "Guts",
+        "description": "When the Pokémon has a status condition, its Attack stat is boosted by 50%. Being burned does not halve the damage dealt by the Pokémon's physical moves.",
+        "generation": 3
+    },
+    "ABILITY_MARVEL_SCALE": {
+        "number": 63,
+        "name": "Marvel Scale",
+        "description": "When the Pokémon has a status condition, its Defense stat is boosted by 50%.",
+        "generation": 3
+    },
+    "ABILITY_LIQUID_OOZE": {
+        "number": 64,
+        "name": "Liquid Ooze",
+        "description": "When the Pokémon is hit by an HP-absorbing move, the attacker does not restore HP but instead takes damage equal to the amount of HP it would have restored.",
+        "generation": 3
+    },
+    "ABILITY_OVERGROW": {
+        "number": 65,
+        "name": "Overgrow",
+        "description": "Boosts the power of the Pokémon's Grass-type moves by 50% when its HP drops to 1/3 or less of its max.",
+        "generation": 3
+    },
+    "ABILITY_BLAZE": {
+        "number": 66,
+        "name": "Blaze",
+        "description": "Boosts the power of the Pokémon's Fire-type moves by 50% when its HP drops to 1/3 or less of its max.",
+        "generation": 3
+    },
+    "ABILITY_TORRENT": {
+        "number": 67,
+        "name": "Torrent",
+        "description": "Boosts the power of the Pokémon's Water-type moves by 50% when its HP drops to 1/3 or less of its max.",
+        "generation": 3
+    },
+    "ABILITY_SWARM": {
+        "number": 68,
+        "name": "Swarm",
+        "description": "Boosts the power of the Pokémon's Bug-type moves by 50% when its HP drops to 1/3 or less of its max.",
+        "generation": 3
+    },
+    "ABILITY_ROCK_HEAD": {
+        "number": 69,
+        "name": "Rock Head",
+        "description": "The Pokémon will not lose HP due to recoil damage from its moves.",
+        "generation": 3
+    },
+    "ABILITY_DROUGHT": {
+        "number": 70,
+        "name": "Drought",
+        "description": "Summons harsh sunlight for 5 turns when the Pokémon enters a battle.",
+        "generation": 3
+    },
+    "ABILITY_ARENA_TRAP": {
+        "number": 71,
+        "name": "Arena Trap",
+        "description": "Prevents opposing Pokémon from fleeing from battle.",
+        "generation": 3
+    },
+    "ABILITY_VITAL_SPIRIT": {
+        "number": 72,
+        "name": "Vital Spirit",
+        "description": "The Pokémon cannot become drowsy or be put to sleep.",
+        "generation": 3
+    },
+    "ABILITY_WHITE_SMOKE": {
+        "number": 73,
+        "name": "White Smoke",
+        "description": "The Pokémon's stats cannot be lowered by other Pokémon's moves or Abilities.",
+        "generation": 3
+    },
+    "ABILITY_PURE_POWER": {
+        "number": 74,
+        "name": "Pure Power",
+        "description": "Doubles the power of the Pokémon's physical moves.",
+        "generation": 3
+    },
+    "ABILITY_SHELL_ARMOR": {
+        "number": 75,
+        "name": "Shell Armor",
+        "description": "Attacks landed on the Pokémon will never be critical hits.",
+        "generation": 3
+    },
+    "ABILITY_AIR_LOCK": {
+        "number": 76,
+        "name": "Air Lock",
+        "description": "Eliminates the effects of weather.",
+        "generation": 3
+    },
+    "ABILITY_TANGLED_FEET": {
+        "number": 77,
+        "name": "Tangled Feet",
+        "description": "Doubles the Pokémon's evasiveness if it is confused.",
+        "generation": 4
+    },
+    "ABILITY_MOTOR_DRIVE": {
+        "number": 78,
+        "name": "Motor Drive",
+        "description": "Electric-type moves do not work on the Pokémon. Instead, they boost its Speed stat by 1 stage.",
+        "generation": 4
+    },
+    "ABILITY_RIVALRY": {
+        "number": 79,
+        "name": "Rivalry",
+        "description": "Boosts the power of the Pokémon's moves by 25% against targets of the same gender, and lowers it by 25% against targets of the opposite gender. The power remains the same as usual if either Pokémon's gender is unknown.",
+        "generation": 4
+    },
+    "ABILITY_STEADFAST": {
+        "number": 80,
+        "name": "Steadfast",
+        "description": "When the Pokémon flinches, its Speed stat is boosted by 1 stage.",
+        "generation": 4
+    },
+    "ABILITY_SNOW_CLOAK": {
+        "number": 81,
+        "name": "Snow Cloak",
+        "description": "Boosts the Pokémon's evasiveness by 25% in snow.",
+        "generation": 4
+    },
+    "ABILITY_GLUTTONY": {
+        "number": 82,
+        "name": "Gluttony",
+        "description": "If the Pokémon is holding a Berry to be eaten when its HP drops to 1/4 or less of its max, it will instead eat the Berry when its HP drops to 1/2 or less of its max.",
+        "generation": 4
+    },
+    "ABILITY_ANGER_POINT": {
+        "number": 83,
+        "name": "Anger Point",
+        "description": "Boosts the Pokémon's Attack stat to its sixth stage when the Pokémon takes a critical hit.",
+        "generation": 4
+    },
+    "ABILITY_UNBURDEN": {
+        "number": 84,
+        "name": "Unburden",
+        "description": "Doubles the Pokémon's Speed stat when its held item is consumed or lost. If the Pokémon switches out of battle, its doubled Speed stat returns to its usual value.",
+        "generation": 4
+    },
+    "ABILITY_HEATPROOF": {
+        "number": 85,
+        "name": "Heatproof",
+        "description": "Halves the damage the Pokémon takes from Fire-type moves and from being burned.",
+        "generation": 4
+    },
+    "ABILITY_SIMPLE": {
+        "number": 86,
+        "name": "Simple",
+        "description": "Doubles the Pokémon's stat changes.",
+        "generation": 4
+    },
+    "ABILITY_DRY_SKIN": {
+        "number": 87,
+        "name": "Dry Skin",
+        "description": "Water-type moves do not work on the Pokémon. Instead, they restore 1/4 of its max HP. However, the Pokémon takes 25% more damage from Fire-type moves. The Pokémon has 1/8 of its max HP restored at the end of every turn in rain, but it loses 1/8 of its max HP at the end of every turn in harsh sunlight.",
+        "generation": 4
+    },
+    "ABILITY_DOWNLOAD": {
+        "number": 88,
+        "name": "Download",
+        "description": "Boosts the Pokémon's Sp. Atk stat by 1 stage if opponents' Defense stats are higher than their Sp. Def stats. Boosts the Pokémon's Attack stat by 1 stage if opponent's Sp. Def stats are higher than their Defense stats.",
+        "generation": 4
+    },
+    "ABILITY_IRON_FIST": {
+        "number": 89,
+        "name": "Iron Fist",
+        "description": "Boosts the power of the Pokémon's punching moves by 20%.",
+        "generation": 4
+    },
+    "ABILITY_POISON_HEAL": {
+        "number": 90,
+        "name": "Poison Heal",
+        "description": "If poisoned or badly poisoned, the Pokémon has 1/8 of its max HP restored at the end of every turn instead of losing HP.",
+        "generation": 4
+    },
+    "ABILITY_ADAPTABILITY": {
+        "number": 91,
+        "name": "Adaptability",
+        "description": "Boosts the power of moves of the same type as the Pokémon by 100% instead of 50%.",
+        "generation": 4
+    },
+    "ABILITY_SKILL_LINK": {
+        "number": 92,
+        "name": "Skill Link",
+        "description": "The Pokémon's multistrike moves always hit the maximum number of times.",
+        "generation": 4
+    },
+    "ABILITY_HYDRATION": {
+        "number": 93,
+        "name": "Hydration",
+        "description": "Cures the Pokémon's status conditions at the end of every turn in rain.",
+        "generation": 4
+    },
+    "ABILITY_SOLAR_POWER": {
+        "number": 94,
+        "name": "Solar Power",
+        "description": "In harsh sunlight, the Pokémon's Sp. Atk stat is boosted by 50%, but it loses 1/8 of its max HP at the end of every turn.",
+        "generation": 4
+    },
+    "ABILITY_QUICK_FEET": {
+        "number": 95,
+        "name": "Quick Feet",
+        "description": "When the Pokémon has a status condition, its Speed stat is boosted by 50%. Being paralyzed does not lower the Pokémon's Speed stat.",
+        "generation": 4
+    },
+    "ABILITY_NORMALIZE": {
+        "number": 96,
+        "name": "Normalize",
+        "description": "All the Pokémon's moves become Normal type. The power of those moves is boosted a little.",
+        "generation": 4
+    },
+    "ABILITY_SNIPER": {
+        "number": 97,
+        "name": "Sniper",
+        "description": "Boosts the power of the Pokémon's critical hits by 125% instead of 50%.",
+        "generation": 4
+    },
+    "ABILITY_MAGIC_GUARD": {
+        "number": 98,
+        "name": "Magic Guard",
+        "description": "The Pokémon takes damage only from attacks.",
+        "generation": 4
+    },
+    "ABILITY_NO_GUARD": {
+        "number": 99,
+        "name": "No Guard",
+        "description": "The accuracy of moves used both by and against the Pokémon becomes 100%.",
+        "generation": 4
+    },
+    "ABILITY_STALL": {
+        "number": 100,
+        "name": "Stall",
+        "description": "The Pokémon's moves go last among moves of the same priority.",
+        "generation": 4
+    },
+    "ABILITY_TECHNICIAN": {
+        "number": 101,
+        "name": "Technician",
+        "description": "Boosts the power of the Pokémon's moves by 50% if their power is 60 or less.",
+        "generation": 4
+    },
+    "ABILITY_LEAF_GUARD": {
+        "number": 102,
+        "name": "Leaf Guard",
+        "description": "The Pokémon is immune to status conditions in harsh sunlight.",
+        "generation": 4
+    },
+    "ABILITY_KLUTZ": {
+        "number": 103,
+        "name": "Klutz",
+        "description": "Items do not work when held by the Pokémon.",
+        "generation": 4
+    },
+    "ABILITY_MOLD_BREAKER": {
+        "number": 104,
+        "name": "Mold Breaker",
+        "description": "The Pokémon's moves are unaffected by the Ability of the target (with certain exceptions).",
+        "generation": 4
+    },
+    "ABILITY_SUPER_LUCK": {
+        "number": 105,
+        "name": "Super Luck",
+        "description": "The Pokémon has a 1-stage Critical-Hit Ratio Boost.",
+        "generation": 4
+    },
+    "ABILITY_AFTERMATH": {
+        "number": 106,
+        "name": "Aftermath",
+        "description": "Attackers that knock out the Pokémon with a contact move take damage equal to 1/4 of their max HP.",
+        "generation": 4
+    },
+    "ABILITY_ANTICIPATION": {
+        "number": 107,
+        "name": "Anticipation",
+        "description": "When the Pokémon enters a battle, it senses whether the opponents know any one-hit KO moves or moves that are super effective against it.",
+        "generation": 4
+    },
+    "ABILITY_FOREWARN": {
+        "number": 108,
+        "name": "Forewarn",
+        "description": "When the Pokémon enters a battle, it identifies the move with the highest power among all the moves the opponents know.",
+        "generation": 4
+    },
+    "ABILITY_UNAWARE": {
+        "number": 109,
+        "name": "Unaware",
+        "description": "The Pokémon ignores the target's stat changes when attacking, and ignores the attacker's stat changes when being attacked. It cannot ignore changes to the Speed stat, however.",
+        "generation": 4
+    },
+    "ABILITY_TINTED_LENS": {
+        "number": 110,
+        "name": "Tinted Lens",
+        "description": "The Pokémon can use \"not very effective\" moves to deal regular damage.",
+        "generation": 4
+    },
+    "ABILITY_FILTER": {
+        "number": 111,
+        "name": "Filter",
+        "description": "Reduces the damage the Pokémon takes from supereffective moves by 25%.",
+        "generation": 4
+    },
+    "ABILITY_SLOW_START": {
+        "number": 112,
+        "name": "Slow Start",
+        "description": "Halves the Pokémon's Attack and Speed stats for 5 turns when the Pokémon enters a battle.",
+        "generation": 4
+    },
+    "ABILITY_SCRAPPY": {
+        "number": 113,
+        "name": "Scrappy",
+        "description": "The Pokémon can hit Ghost types with Normal- and Fighting-type moves. It is also unaffected by Intimidate.",
+        "generation": 4
+    },
+    "ABILITY_STORM_DRAIN": {
+        "number": 114,
+        "name": "Storm Drain",
+        "description": "The Pokémon draws in all Water-type moves. Instead of taking damage from them, its Sp. Atk stat is boosted.",
+        "generation": 4
+    },
+    "ABILITY_ICE_BODY": {
+        "number": 115,
+        "name": "Ice Body",
+        "description": "The Pokémon has 1/16 of its max HP restored at the end of every turn in snow.",
+        "generation": 4
+    },
+    "ABILITY_SOLID_ROCK": {
+        "number": 116,
+        "name": "Solid Rock",
+        "description": "Reduces the damage the Pokémon takes from supereffective moves by 25%.",
+        "generation": 4
+    },
+    "ABILITY_SNOW_WARNING": {
+        "number": 117,
+        "name": "Snow Warning",
+        "description": "Summons snow for 5 turns when the Pokémon enters a battle.",
+        "generation": 4
+    },
+    "ABILITY_HONEY_GATHER": {
+        "number": 118,
+        "name": "Honey Gather",
+        "description": "The Pokémon may gather Honey after a battle.",
+        "generation": 4
+    },
+    "ABILITY_FRISK": {
+        "number": 119,
+        "name": "Frisk",
+        "description": "When the Pokémon enters a battle, it identifies opponents' held items.",
+        "generation": 4
+    },
+    "ABILITY_RECKLESS": {
+        "number": 120,
+        "name": "Reckless",
+        "description": "Boosts the power of the Pokémon's moves by 20% if they have recoil or crash damage.",
+        "generation": 4
+    },
+    "ABILITY_MULTITYPE": {
+        "number": 121,
+        "name": "Multitype",
+        "description": "Changes the Pokémon's type to match the plate it holds.",
+        "generation": 4
+    },
+    "ABILITY_FLOWER_GIFT": {
+        "number": 122,
+        "name": "Flower Gift",
+        "description": "Boosts the Attack and Sp. Def stats of the Pokémon and its allies in harsh sunlight.",
+        "generation": 4
+    },
+    "ABILITY_BAD_DREAMS": {
+        "number": 123,
+        "name": "Bad Dreams",
+        "description": "Damages opposing Pokémon that are asleep.",
+        "generation": 4
+    },
+    "ABILITY_PICKPOCKET": {
+        "number": 124,
+        "name": "Pickpocket",
+        "description": "When the Pokémon is hit by a contact move, it will steal the held item of the attacker if it is not already holding an item.",
+        "generation": 5
+    },
+    "ABILITY_SHEER_FORCE": {
+        "number": 125,
+        "name": "Sheer Force",
+        "description": "The Pokémon's moves lose their additional effects, but the power of those moves will be boosted by 30%.",
+        "generation": 5
+    },
+    "ABILITY_CONTRARY": {
+        "number": 126,
+        "name": "Contrary",
+        "description": "Reverses any stat changes affecting the Pokémon so that attempts to boost its stats instead lower them—and attempts to lower its stats will boost them.",
+        "generation": 5
+    },
+    "ABILITY_UNNERVE": {
+        "number": 127,
+        "name": "Unnerve",
+        "description": "Makes opponents unable to eat Berries.",
+        "generation": 5
+    },
+    "ABILITY_DEFIANT": {
+        "number": 128,
+        "name": "Defiant",
+        "description": "When the Pokémon has any of its stats lowered by an opponent, its Attack stat is boosted by 2 stages.",
+        "generation": 5
+    },
+    "ABILITY_DEFEATIST": {
+        "number": 129,
+        "name": "Defeatist",
+        "description": "Halves the Pokémon's Attack and Sp. Atk stats when its HP drops to half or less.",
+        "generation": 5
+    },
+    "ABILITY_CURSED_BODY": {
+        "number": 130,
+        "name": "Cursed Body",
+        "description": "When the Pokémon takes damage from a move, the attacker has a 30% chance of gaining the Move Disabled status for 4 turns.",
+        "generation": 5
+    },
+    "ABILITY_HEALER": {
+        "number": 131,
+        "name": "Healer",
+        "description": "The Pokémon has a 50% chance of curing the status conditions of its allies at the end of every turn.",
+        "generation": 5
+    },
+    "ABILITY_FRIEND_GUARD": {
+        "number": 132,
+        "name": "Friend Guard",
+        "description": "Reduces the damage allies take by 25%.",
+        "generation": 5
+    },
+    "ABILITY_WEAK_ARMOR": {
+        "number": 133,
+        "name": "Weak Armor",
+        "description": "When the Pokémon takes damage from a physical move, its Defense stat is lowered by 1 stage, but its Speed stat is boosted by 2 stages.",
+        "generation": 5
+    },
+    "ABILITY_HEAVY_METAL": {
+        "number": 134,
+        "name": "Heavy Metal",
+        "description": "Doubles the Pokémon's weight.",
+        "generation": 5
+    },
+    "ABILITY_LIGHT_METAL": {
+        "number": 135,
+        "name": "Light Metal",
+        "description": "Halves the Pokémon's weight.",
+        "generation": 5
+    },
+    "ABILITY_MULTISCALE": {
+        "number": 136,
+        "name": "Multiscale",
+        "description": "Halves the damage the Pokémon takes while its HP is full.",
+        "generation": 5
+    },
+    "ABILITY_TOXIC_BOOST": {
+        "number": 137,
+        "name": "Toxic Boost",
+        "description": "Doubles the power of the Pokémon's physical moves if the Pokémon is poisoned or badly poisoned.",
+        "generation": 5
+    },
+    "ABILITY_FLARE_BOOST": {
+        "number": 138,
+        "name": "Flare Boost",
+        "description": "Powers up special moves when the Pokémon is burned.",
+        "generation": 5
+    },
+    "ABILITY_HARVEST": {
+        "number": 139,
+        "name": "Harvest",
+        "description": "If the Pokémon has used a Berry, it has a 50% chance of creating another one at the end of every turn. In harsh sunlight, the Pokémon will definitely create a Berry.",
+        "generation": 5
+    },
+    "ABILITY_TELEPATHY": {
+        "number": 140,
+        "name": "Telepathy",
+        "description": "The Pokémon dodges attacks from its allies.",
+        "generation": 5
+    },
+    "ABILITY_MOODY": {
+        "number": 141,
+        "name": "Moody",
+        "description": "At the end of every turn, one of the Pokémon's stats will be boosted by 2 stages, but another will be lowered by 1 stage",
+        "generation": 5
+    },
+    "ABILITY_OVERCOAT": {
+        "number": 142,
+        "name": "Overcoat",
+        "description": "The Pokémon takes no damage from sandstorms and is immune to moves and Abilities involving powder.",
+        "generation": 5
+    },
+    "ABILITY_POISON_TOUCH": {
+        "number": 143,
+        "name": "Poison Touch",
+        "description": "When the Pokémon hits a target with a contact move, the target has a 30% chance of being poisoned.",
+        "generation": 5
+    },
+    "ABILITY_REGENERATOR": {
+        "number": 144,
+        "name": "Regenerator",
+        "description": "The Pokémon has 1/3 of its max HP restored when it switches out of battle.",
+        "generation": 5
+    },
+    "ABILITY_BIG_PECKS": {
+        "number": 145,
+        "name": "Big Pecks",
+        "description": "The Pokémon's Defense stat cannot be lowered by other Pokémon's moves or Abilities.",
+        "generation": 5
+    },
+    "ABILITY_SAND_RUSH": {
+        "number": 146,
+        "name": "Sand Rush",
+        "description": "Doubles the Pokémon's Speed stat in a sandstorm.",
+        "generation": 5
+    },
+    "ABILITY_WONDER_SKIN": {
+        "number": 147,
+        "name": "Wonder Skin",
+        "description": "Makes status moves more likely to miss the Pokémon.",
+        "generation": 5
+    },
+    "ABILITY_ANALYTIC": {
+        "number": 148,
+        "name": "Analytic",
+        "description": "Boosts the power of the Pokémon's moves by 30% when the Pokémon is the last to move that turn.",
+        "generation": 5
+    },
+    "ABILITY_ILLUSION": {
+        "number": 149,
+        "name": "Illusion",
+        "description": "The Pokémon enters battle disguised as the last Pokémon in its party. It reverts to its usual appearance when it takes damage from a move.",
+        "generation": 5
+    },
+    "ABILITY_IMPOSTER": {
+        "number": 150,
+        "name": "Imposter",
+        "description": "The Pokémon transforms into the Pokémon in front of it. It also copies all of that Pokémon's stats apart from its HP.",
+        "generation": 5
+    },
+    "ABILITY_INFILTRATOR": {
+        "number": 151,
+        "name": "Infiltrator",
+        "description": "When using its moves, the Pokémon ignores the effects of targets' Light Screen, Reflect, Aurora Veil, Safeguard, and substitutes.",
+        "generation": 5
+    },
+    "ABILITY_MUMMY": {
+        "number": 152,
+        "name": "Mummy",
+        "description": "When the Pokémon is hit by a contact move, the attacker has its Ability changed to Mummy.",
+        "generation": 5
+    },
+    "ABILITY_MOXIE": {
+        "number": 153,
+        "name": "Moxie",
+        "description": "When the Pokémon knocks out a target with an attack, its Attack stat is boosted by 1 stage.",
+        "generation": 5
+    },
+    "ABILITY_JUSTIFIED": {
+        "number": 154,
+        "name": "Justified",
+        "description": "When the Pokémon takes damage from a Dark-type move, its Attack stat is boosted by 1 stage.",
+        "generation": 5
+    },
+    "ABILITY_RATTLED": {
+        "number": 155,
+        "name": "Rattled",
+        "description": "When the Pokémon takes damage from a Dark-, Ghost- or Bug-type move or when it is on the receiving end of Intimidate, its Speed stat is boosted by 1 stage.",
+        "generation": 5
+    },
+    "ABILITY_MAGIC_BOUNCE": {
+        "number": 156,
+        "name": "Magic Bounce",
+        "description": "Instead of being affected by other Pokémon's status moves, the Pokémon bounces them back at the user.",
+        "generation": 5
+    },
+    "ABILITY_SAP_SIPPER": {
+        "number": 157,
+        "name": "Sap Sipper",
+        "description": "Grass-type moves do not work on the Pokémon. Instead, they boost its Attack stat by 1 stage.",
+        "generation": 5
+    },
+    "ABILITY_PRANKSTER": {
+        "number": 158,
+        "name": "Prankster",
+        "description": "Increases the priority of the Pokémon's status moves by 1 stage. However, the Pokémon's status moves no longer work against Dark-type Pokémon.",
+        "generation": 5
+    },
+    "ABILITY_SAND_FORCE": {
+        "number": 159,
+        "name": "Sand Force",
+        "description": "Boosts the power of the Pokémon's Rock-, Ground-, and Steel-type moves by 30% in a sandstorm.",
+        "generation": 5
+    },
+    "ABILITY_IRON_BARBS": {
+        "number": 160,
+        "name": "Iron Barbs",
+        "description": "The Pokémon's iron barbs damage the attacker if it makes direct contact.",
+        "generation": 5
+    },
+    "ABILITY_ZEN_MODE": {
+        "number": 161,
+        "name": "Zen Mode",
+        "description": "Changes the Pokémon's shape when its HP drops to half or less.",
+        "generation": 5
+    },
+    "ABILITY_VICTORY_STAR": {
+        "number": 162,
+        "name": "Victory Star",
+        "description": "Boosts the accuracy of the Pokémon and its allies.",
+        "generation": 5
+    },
+    "ABILITY_TURBOBLAZE": {
+        "number": 163,
+        "name": "Turboblaze",
+        "description": "The Pokémon's moves are unimpeded by the Ability of the target.",
+        "generation": 5
+    },
+    "ABILITY_TERAVOLT": {
+        "number": 164,
+        "name": "Teravolt",
+        "description": "The Pokémon's moves are unimpeded by the Ability of the target.",
+        "generation": 5
+    },
+    "ABILITY_AROMA_VEIL": {
+        "number": 165,
+        "name": "Aroma Veil",
+        "description": "The Pokémon and its allies cannot gain the Infatuated, Taunted, Unable to Repeat, Move Disabled, Healing Prevented, or Encore statuses.",
+        "generation": 6
+    },
+    "ABILITY_FLOWER_VEIL": {
+        "number": 166,
+        "name": "Flower Veil",
+        "description": "Grass-type allies are immune to status conditions and cannot have their stats lowered.",
+        "generation": 6
+    },
+    "ABILITY_CHEEK_POUCH": {
+        "number": 167,
+        "name": "Cheek Pouch",
+        "description": "The Pokémon has 1/3 of its max HP restored when it eats a Berry, in addition to the Berry's usual effect.",
+        "generation": 6
+    },
+    "ABILITY_PROTEAN": {
+        "number": 168,
+        "name": "Protean",
+        "description": "Changes the Pokémon's type to the type of the move it's about to use. This works only once per time the Pokémon enters battle.",
+        "generation": 6
+    },
+    "ABILITY_FUR_COAT": {
+        "number": 169,
+        "name": "Fur Coat",
+        "description": "Halves the damage the Pokémon takes from physical moves.",
+        "generation": 6
+    },
+    "ABILITY_MAGICIAN": {
+        "number": 170,
+        "name": "Magician",
+        "description": "If the Pokémon is not already holding an item, it will steal the held item from targets it deals damage to with its moves.",
+        "generation": 6
+    },
+    "ABILITY_BULLETPROOF": {
+        "number": 171,
+        "name": "Bulletproof",
+        "description": "The Pokémon is immune to ball and bomb moves.",
+        "generation": 6
+    },
+    "ABILITY_COMPETITIVE": {
+        "number": 172,
+        "name": "Competitive",
+        "description": "When the Pokémon has any of its stats lowered by an opponent, its Sp. Atk stat is boosted by 2 stages.",
+        "generation": 6
+    },
+    "ABILITY_STRONG_JAW": {
+        "number": 173,
+        "name": "Strong Jaw",
+        "description": "Boosts the power of the Pokémon's biting moves by 50%.",
+        "generation": 6
+    },
+    "ABILITY_REFRIGERATE": {
+        "number": 174,
+        "name": "Refrigerate",
+        "description": "The Pokémon's Normal-type moves become Ice-type moves and their power is boosted by 20%.",
+        "generation": 6
+    },
+    "ABILITY_SWEET_VEIL": {
+        "number": 175,
+        "name": "Sweet Veil",
+        "description": "The Pokémon and its allies cannot become drowsy or be put to sleep.",
+        "generation": 6
+    },
+    "ABILITY_STANCE_CHANGE": {
+        "number": 176,
+        "name": "Stance Change",
+        "description": "The Pokémon changes into its Blade Forme when it attacks and changes into its Shield Forme when it uses the move King's Shield.",
+        "generation": 6
+    },
+    "ABILITY_GALE_WINGS": {
+        "number": 177,
+        "name": "Gale Wings",
+        "description": "Increases the priority of the Pokémon's Flying-type moves by 1 stage while its HP is full.",
+        "generation": 6
+    },
+    "ABILITY_MEGA_LAUNCHER": {
+        "number": 178,
+        "name": "Mega Launcher",
+        "description": "Boosts the power of the Pokémon's pulse moves by 50%.",
+        "generation": 6
+    },
+    "ABILITY_GRASS_PELT": {
+        "number": 179,
+        "name": "Grass Pelt",
+        "description": "Boosts the Pokémon's Defense stat by 50% on Grassy Terrain.",
+        "generation": 6
+    },
+    "ABILITY_SYMBIOSIS": {
+        "number": 180,
+        "name": "Symbiosis",
+        "description": "When an ally consumes an item, the Pokémon gives its own held item to that ally.",
+        "generation": 6
+    },
+    "ABILITY_TOUGH_CLAWS": {
+        "number": 181,
+        "name": "Tough Claws",
+        "description": "Boosts the power of the Pokémon's contact moves by 30%.",
+        "generation": 6
+    },
+    "ABILITY_PIXILATE": {
+        "number": 182,
+        "name": "Pixilate",
+        "description": "The Pokémon's Normal-type moves become Fairy-type moves and their power is boosted by 20%.",
+        "generation": 6
+    },
+    "ABILITY_GOOEY": {
+        "number": 183,
+        "name": "Gooey",
+        "description": "When the Pokémon is hit by a contact move, the attacker's Speed stat is lowered by 1 stage.",
+        "generation": 6
+    },
+    "ABILITY_AERILATE": {
+        "number": 184,
+        "name": "Aerilate",
+        "description": "The Pokémon's Normal-type moves become Flying-type moves and their power is boosted by 20%.",
+        "generation": 6
+    },
+    "ABILITY_PARENTAL_BOND": {
+        "number": 185,
+        "name": "Parental Bond",
+        "description": "The parent and child attack one after the other. The power of the child's attacks is 1/4 of those of the parent.",
+        "generation": 6
+    },
+    "ABILITY_DARK_AURA": {
+        "number": 186,
+        "name": "Dark Aura",
+        "description": "Boosts the power of the Dark-type moves of all Pokémon on the field by 33%.",
+        "generation": 6
+    },
+    "ABILITY_FAIRY_AURA": {
+        "number": 187,
+        "name": "Fairy Aura",
+        "description": "Boosts the power of the Fairy-type moves of all Pokémon on the field by 33%.",
+        "generation": 6
+    },
+    "ABILITY_AURA_BREAK": {
+        "number": 188,
+        "name": "Aura Break",
+        "description": "The effects of \"Aura\" Abilities are reversed to lower the power of affected moves.",
+        "generation": 6
+    },
+    "ABILITY_PRIMORDIAL_SEA": {
+        "number": 189,
+        "name": "Primordial Sea",
+        "description": "The Pokémon changes the weather to nullify Fire-type attacks.",
+        "generation": 6
+    },
+    "ABILITY_DESOLATE_LAND": {
+        "number": 190,
+        "name": "Desolate Land",
+        "description": "The Pokémon changes the weather to nullify Water-type attacks.",
+        "generation": 6
+    },
+    "ABILITY_DELTA_STREAM": {
+        "number": 191,
+        "name": "Delta Stream",
+        "description": "The Pokémon changes the weather so that no moves are supereffective against the Flying type.",
+        "generation": 6
+    },
+    "ABILITY_STAMINA": {
+        "number": 192,
+        "name": "Stamina",
+        "description": "When the Pokémon takes damage from a move, its Defense stat is boosted by 1 stage.",
+        "generation": 7
+    },
+    "ABILITY_WIMP_OUT": {
+        "number": 193,
+        "name": "Wimp Out",
+        "description": "The Pokémon cowardly switches out when its HP drops to half or less.",
+        "generation": 7
+    },
+    "ABILITY_EMERGENCY_EXIT": {
+        "number": 194,
+        "name": "Emergency Exit",
+        "description": "The Pokémon switches out of battle when its HP drops to 1/2 or less of its max.",
+        "generation": 7
+    },
+    "ABILITY_WATER_COMPACTION": {
+        "number": 195,
+        "name": "Water Compaction",
+        "description": "When the Pokémon takes damage from a Water-type move, its Defense stat is boosted by 2 stages.",
+        "generation": 7
+    },
+    "ABILITY_MERCILESS": {
+        "number": 196,
+        "name": "Merciless",
+        "description": "The Pokémon's attacks become critical hits if the target is poisoned or badly poisoned.",
+        "generation": 7
+    },
+    "ABILITY_SHIELDS_DOWN": {
+        "number": 197,
+        "name": "Shields Down",
+        "description": "When its HP drops to half or less, the Pokémon's shell breaks and it becomes aggressive.",
+        "generation": 7
+    },
+    "ABILITY_STAKEOUT": {
+        "number": 198,
+        "name": "Stakeout",
+        "description": "Doubles the power of the Pokémon's moves when it attacks targets that have just switched into battle.",
+        "generation": 7
+    },
+    "ABILITY_WATER_BUBBLE": {
+        "number": 199,
+        "name": "Water Bubble",
+        "description": "Halves the damage the Pokémon takes from Fire-type moves and doubles the power of its Water-type moves. The Pokémon cannot be burned.",
+        "generation": 7
+    },
+    "ABILITY_STEELWORKER": {
+        "number": 200,
+        "name": "Steelworker",
+        "description": "Powers up Steel-type moves.",
+        "generation": 7
+    },
+    "ABILITY_BERSERK": {
+        "number": 201,
+        "name": "Berserk",
+        "description": "Boosts the Pokémon's Sp. Atk stat by 1 stage when an attack causes its HP to drop to 1/2 or less of its max.",
+        "generation": 7
+    },
+    "ABILITY_SLUSH_RUSH": {
+        "number": 202,
+        "name": "Slush Rush",
+        "description": "Doubles the Pokémon's Speed stat in snow.",
+        "generation": 7
+    },
+    "ABILITY_LONG_REACH": {
+        "number": 203,
+        "name": "Long Reach",
+        "description": "None of the moves used by the Pokémon are considered contact moves.",
+        "generation": 7
+    },
+    "ABILITY_LIQUID_VOICE": {
+        "number": 204,
+        "name": "Liquid Voice",
+        "description": "The Pokémon's sound-based moves become Water-type moves.",
+        "generation": 7
+    },
+    "ABILITY_TRIAGE": {
+        "number": 205,
+        "name": "Triage",
+        "description": "Gives priority to the Pokémon's healing moves.",
+        "generation": 7
+    },
+    "ABILITY_GALVANIZE": {
+        "number": 206,
+        "name": "Galvanize",
+        "description": "The Pokémon's Normal-type moves become Electric-type moves and their power is boosted by 20%.",
+        "generation": 7
+    },
+    "ABILITY_SURGE_SURFER": {
+        "number": 207,
+        "name": "Surge Surfer",
+        "description": "Doubles the Pokémon's Speed stat on Electric Terrain.",
+        "generation": 7
+    },
+    "ABILITY_SCHOOLING": {
+        "number": 208,
+        "name": "Schooling",
+        "description": "When it has a lot of HP, the Pokémon forms a powerful school. It stops schooling when its HP is low.",
+        "generation": 7
+    },
+    "ABILITY_DISGUISE": {
+        "number": 209,
+        "name": "Disguise",
+        "description": "When the Pokémon is in its Disguised Form and would take damage from a move, it loses 1/8 of its max HP instead of taking the damage, then changes into its Busted Form.",
+        "generation": 7
+    },
+    "ABILITY_BATTLE_BOND": {
+        "number": 210,
+        "name": "Battle Bond",
+        "description": "When the Pokémon knocks out a target with an attack, its Attack, Sp. Atk, and Speed stats are boosted by 1 stage. This Ability is triggered only once per battle.",
+        "generation": 7
+    },
+    "ABILITY_POWER_CONSTRUCT": {
+        "number": 211,
+        "name": "Power Construct",
+        "description": "Cells gather to aid the Pokémon when its HP drops to half or less, causing it to change into its Complete Forme.",
+        "generation": 7
+    },
+    "ABILITY_CORROSION": {
+        "number": 212,
+        "name": "Corrosion",
+        "description": "The Pokémon can poison or badly poison targets even if they're Steel or Poison types.",
+        "generation": 7
+    },
+    "ABILITY_COMATOSE": {
+        "number": 213,
+        "name": "Comatose",
+        "description": "The Pokémon is always drowsing and will never wake up. It can attack while in its sleeping state.",
+        "generation": 7
+    },
+    "ABILITY_QUEENLY_MAJESTY": {
+        "number": 214,
+        "name": "Queenly Majesty",
+        "description": "Opponents are unable to use priority moves against the Pokémon or its allies.",
+        "generation": 7
+    },
+    "ABILITY_INNARDS_OUT": {
+        "number": 215,
+        "name": "Innards Out",
+        "description": "When the Pokémon takes damage from a move that knocks it out, it deals the same amount of damage to the attacker.",
+        "generation": 7
+    },
+    "ABILITY_DANCER": {
+        "number": 216,
+        "name": "Dancer",
+        "description": "Whenever a dance move is used in battle, the Pokémon will copy the user to immediately perform that dance move itself.",
+        "generation": 7
+    },
+    "ABILITY_BATTERY": {
+        "number": 217,
+        "name": "Battery",
+        "description": "Powers up ally Pokémon's special moves.",
+        "generation": 7
+    },
+    "ABILITY_FLUFFY": {
+        "number": 218,
+        "name": "Fluffy",
+        "description": "Halves the damage the Pokémon takes from contact moves, but doubles the damage taken from Fire-type moves.",
+        "generation": 7
+    },
+    "ABILITY_DAZZLING": {
+        "number": 219,
+        "name": "Dazzling",
+        "description": "The Pokémon dazzles its opponents, making them unable to use priority moves against the Pokémon or its allies.",
+        "generation": 7
+    },
+    "ABILITY_SOUL_HEART": {
+        "number": 220,
+        "name": "Soul-Heart",
+        "description": "Boosts the Pokémon's Sp. Atk stat every time another Pokémon faints.",
+        "generation": 7
+    },
+    "ABILITY_TANGLING_HAIR": {
+        "number": 221,
+        "name": "Tangling Hair",
+        "description": "When the Pokémon is hit by a contact move, the attacker’s Speed stat is lowered by 1 stage.",
+        "generation": 7
+    },
+    "ABILITY_RECEIVER": {
+        "number": 222,
+        "name": "Receiver",
+        "description": "When an ally on the field is defeated, the Pokémon changes its Ability to match that of its ally.",
+        "generation": 7
+    },
+    "ABILITY_POWER_OF_ALCHEMY": {
+        "number": 223,
+        "name": "Power of Alchemy",
+        "description": "The Pokémon copies the Ability of a defeated ally.",
+        "generation": 7
+    },
+    "ABILITY_BEAST_BOOST": {
+        "number": 224,
+        "name": "Beast Boost",
+        "description": "Boosts the Pokémon's most proficient stat every time it knocks out a target.",
+        "generation": 7
+    },
+    "ABILITY_RKS_SYSTEM": {
+        "number": 225,
+        "name": "RKS System",
+        "description": "Changes the Pokémon's type to match the memory disc it holds.",
+        "generation": 7
+    },
+    "ABILITY_ELECTRIC_SURGE": {
+        "number": 226,
+        "name": "Electric Surge",
+        "description": "Turns the entire field into Electric Terrain for 5 turns when the Pokémon enters a battle.",
+        "generation": 7
+    },
+    "ABILITY_PSYCHIC_SURGE": {
+        "number": 227,
+        "name": "Psychic Surge",
+        "description": "Turns the entire field into Psychic Terrain for 5 turns when the Pokémon enters a battle.",
+        "generation": 7
+    },
+    "ABILITY_MISTY_SURGE": {
+        "number": 228,
+        "name": "Misty Surge",
+        "description": "Turns the entire field into Misty Terrain for 5 turns when the Pokémon enters a battle.",
+        "generation": 7
+    },
+    "ABILITY_GRASSY_SURGE": {
+        "number": 229,
+        "name": "Grassy Surge",
+        "description": "Turns the entire field into Grassy Terrain for 5 turns when the Pokémon enters a battle.",
+        "generation": 7
+    },
+    "ABILITY_FULL_METAL_BODY": {
+        "number": 230,
+        "name": "Full Metal Body",
+        "description": "Prevents other Pokémon's moves or Abilities from lowering the Pokémon's stats.",
+        "generation": 7
+    },
+    "ABILITY_SHADOW_SHIELD": {
+        "number": 231,
+        "name": "Shadow Shield",
+        "description": "Reduces the amount of damage the Pokémon takes while its HP is full.",
+        "generation": 7
+    },
+    "ABILITY_PRISM_ARMOR": {
+        "number": 232,
+        "name": "Prism Armor",
+        "description": "Reduces the power of supereffective attacks that hit the Pokémon.",
+        "generation": 7
+    },
+    "ABILITY_NEUROFORCE": {
+        "number": 233,
+        "name": "Neuroforce",
+        "description": "Powers up the Pokémon's supereffective attacks even further.",
+        "generation": 7
+    },
+    "ABILITY_INTREPID_SWORD": {
+        "number": 234,
+        "name": "Intrepid Sword",
+        "description": "Boosts the Pokémon's Attack stat the first time the Pokémon enters a battle.",
+        "generation": 8
+    },
+    "ABILITY_DAUNTLESS_SHIELD": {
+        "number": 235,
+        "name": "Dauntless Shield",
+        "description": "Boosts the Pokémon's Defense stat the first time the Pokémon enters a battle.",
+        "generation": 8
+    },
+    "ABILITY_LIBERO": {
+        "number": 236,
+        "name": "Libero",
+        "description": "Changes the Pokémon's type to the type of the move it's about to use. This works only once per time the Pokémon enters battle.",
+        "generation": 8
+    },
+    "ABILITY_BALL_FETCH": {
+        "number": 237,
+        "name": "Ball Fetch",
+        "description": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle.",
+        "generation": 8
+    },
+    "ABILITY_COTTON_DOWN": {
+        "number": 238,
+        "name": "Cotton Down",
+        "description": "When the Pokémon is hit by an attack, it scatters cotton fluff around and lowers the Speed stats of all Pokémon except itself.",
+        "generation": 8
+    },
+    "ABILITY_PROPELLER_TAIL": {
+        "number": 239,
+        "name": "Propeller Tail",
+        "description": "The Pokémon ignores the effects of Abilities and moves that draw in moves.",
+        "generation": 8
+    },
+    "ABILITY_MIRROR_ARMOR": {
+        "number": 240,
+        "name": "Mirror Armor",
+        "description": "Instead of being affected by stat-lowering effects, the Pokémon bounces them back at whichever Pokémon caused them.",
+        "generation": 8
+    },
+    "ABILITY_GULP_MISSILE": {
+        "number": 241,
+        "name": "Gulp Missile",
+        "description": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
+        "generation": 8
+    },
+    "ABILITY_STALWART": {
+        "number": 242,
+        "name": "Stalwart",
+        "description": "The Pokémon ignores the effects of Abilities and moves that draw in moves. When using its moves, the Pokémon ignores the effects of targets' substitutes.",
+        "generation": 8
+    },
+    "ABILITY_STEAM_ENGINE": {
+        "number": 243,
+        "name": "Steam Engine",
+        "description": "Boosts the Speed stat drastically when the Pokémon is hit by a Fire- or Water-type move.",
+        "generation": 8
+    },
+    "ABILITY_PUNK_ROCK": {
+        "number": 244,
+        "name": "Punk Rock",
+        "description": "Boosts the power of the Pokémon's sound-based moves by 30% and halves the damage the Pokémon takes from sound-based moves.",
+        "generation": 8
+    },
+    "ABILITY_SAND_SPIT": {
+        "number": 245,
+        "name": "Sand Spit",
+        "description": "Summons a sandstorm for 5 turns when the Pokémon takes damage from moves.",
+        "generation": 8
+    },
+    "ABILITY_ICE_SCALES": {
+        "number": 246,
+        "name": "Ice Scales",
+        "description": "The Pokémon is protected by ice scales, which halve the damage taken from special moves.",
+        "generation": 8
+    },
+    "ABILITY_RIPEN": {
+        "number": 247,
+        "name": "Ripen",
+        "description": "Doubles the effects of Berries eaten by the Pokémon.",
+        "generation": 8
+    },
+    "ABILITY_ICE_FACE": {
+        "number": 248,
+        "name": "Ice Face",
+        "description": "The Pokémon's ice head can take a physical attack as a substitute, but the attack also changes the Pokémon's appearance. The ice will be restored when it snows.",
+        "generation": 8
+    },
+    "ABILITY_POWER_SPOT": {
+        "number": 249,
+        "name": "Power Spot",
+        "description": "Just being next to the Pokémon powers up moves.",
+        "generation": 8
+    },
+    "ABILITY_MIMICRY": {
+        "number": 250,
+        "name": "Mimicry",
+        "description": "The Pokémon's type changes depending on the terrain.",
+        "generation": 8
+    },
+    "ABILITY_SCREEN_CLEANER": {
+        "number": 251,
+        "name": "Screen Cleaner",
+        "description": "When the Pokémon enters a battle, it removes the Light Screen, Reflect, and Aurora Veil statuses.",
+        "generation": 8
+    },
+    "ABILITY_STEELY_SPIRIT": {
+        "number": 252,
+        "name": "Steely Spirit",
+        "description": "Boosts the power of the Steel-type moves of the Pokémon and its allies by 50%.",
+        "generation": 8
+    },
+    "ABILITY_PERISH_BODY": {
+        "number": 253,
+        "name": "Perish Body",
+        "description": "When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle.",
+        "generation": 8
+    },
+    "ABILITY_WANDERING_SPIRIT": {
+        "number": 254,
+        "name": "Wandering Spirit",
+        "description": "When the Pokémon is hit by a contact move, it swaps Abilities with the attacker.",
+        "generation": 8
+    },
+    "ABILITY_GORILLA_TACTICS": {
+        "number": 255,
+        "name": "Gorilla Tactics",
+        "description": "Boosts the Pokémon's Attack stat, but only allows the use of the first selected move.",
+        "generation": 8
+    },
+    "ABILITY_NEUTRALIZING_GAS": {
+        "number": 256,
+        "name": "Neutralizing Gas",
+        "description": "While the Pokémon is in the battle, the effects of all other Pokémon's Abilities will be nullified or will not be triggered.",
+        "generation": 8
+    },
+    "ABILITY_PASTEL_VEIL": {
+        "number": 257,
+        "name": "Pastel Veil",
+        "description": "Prevents the Pokémon and its allies from being poisoned.",
+        "generation": 8
+    },
+    "ABILITY_HUNGER_SWITCH": {
+        "number": 258,
+        "name": "Hunger Switch",
+        "description": "The Pokémon changes its form, alternating between its Full Belly Mode and Hangry Mode at the end of every turn.",
+        "generation": 8
+    },
+    "ABILITY_QUICK_DRAW": {
+        "number": 259,
+        "name": "Quick Draw",
+        "description": "The Pokémon's moves have a 30% chance of going first among moves of the same priority.",
+        "generation": 8
+    },
+    "ABILITY_UNSEEN_FIST": {
+        "number": 260,
+        "name": "Unseen Fist",
+        "description": "When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.",
+        "generation": 8
+    },
+    "ABILITY_CURIOUS_MEDICINE": {
+        "number": 261,
+        "name": "Curious Medicine",
+        "description": "When the Pokémon enters a battle, it removes all stat changes from its allies.",
+        "generation": 8
+    },
+    "ABILITY_TRANSISTOR": {
+        "number": 262,
+        "name": "Transistor",
+        "description": "Boosts the power of the Pokémon's Electric-type moves by 30%.",
+        "generation": 8
+    },
+    "ABILITY_DRAGONS_MAW": {
+        "number": 263,
+        "name": "Dragon's Maw",
+        "description": "Boosts the power of the Pokémon's Dragon-type moves by 50%.",
+        "generation": 8
+    },
+    "ABILITY_CHILLING_NEIGH": {
+        "number": 264,
+        "name": "Chilling Neigh",
+        "description": "When the Pokémon knocks out a target, it utters a chilling neigh, which boosts its Attack stat.",
+        "generation": 8
+    },
+    "ABILITY_GRIM_NEIGH": {
+        "number": 265,
+        "name": "Grim Neigh",
+        "description": "When the Pokémon knocks out a target, it utters a terrifying neigh, which boosts its Sp. Atk stat.",
+        "generation": 8
+    },
+    "ABILITY_AS_ONE": {
+        "number": 266,
+        "name": "As One",
+        "description": "This Ability combines the effects of both Calyrex's Unnerve Ability and Glastrier's Chilling Neigh Ability.",
+        "generation": 8
+    },
+    "ABILITY_LINGERING_AROMA": {
+        "number": 268,
+        "name": "Lingering Aroma",
+        "description": "Contact with the Pokémon changes the attacker's Ability to Lingering Aroma.",
+        "generation": 9
+    },
+    "ABILITY_SEED_SOWER": {
+        "number": 269,
+        "name": "Seed Sower",
+        "description": "Turns the entire field into Grassy Terrain for 5 turns when the Pokémon takes damage from moves.",
+        "generation": 9
+    },
+    "ABILITY_THERMAL_EXCHANGE": {
+        "number": 270,
+        "name": "Thermal Exchange",
+        "description": "When the Pokémon takes damage from a Fire-type move, its Attack stat is boosted by 1 stage. The Pokémon cannot be burned.",
+        "generation": 9
+    },
+    "ABILITY_ANGER_SHELL": {
+        "number": 271,
+        "name": "Anger Shell",
+        "description": "When an attack causes its HP to drop to half or less, the Pokémon gets angry. This lowers its Defense and Sp. Def stats but boosts its Attack, Sp. Atk, and Speed stats.",
+        "generation": 9
+    },
+    "ABILITY_PURIFYING_SALT": {
+        "number": 272,
+        "name": "Purifying Salt",
+        "description": "Halves the damage the Pokémon takes from Ghost-type moves. The Pokémon is immune to status conditions.",
+        "generation": 9
+    },
+    "ABILITY_WELL_BAKED_BODY": {
+        "number": 273,
+        "name": "Well-Baked Body",
+        "description": "The Pokémon takes no damage when hit by Fire-type moves. Instead, its Defense stat is sharply boosted.",
+        "generation": 9
+    },
+    "ABILITY_WIND_RIDER": {
+        "number": 274,
+        "name": "Wind Rider",
+        "description": "Boosts the Pokémon's Attack stat if Tailwind takes effect or if the Pokémon is hit by a wind move. The Pokémon also takes no damage from wind moves.",
+        "generation": 9
+    },
+    "ABILITY_GUARD_DOG": {
+        "number": 275,
+        "name": "Guard Dog",
+        "description": "Intimidate does not work on the Pokémon. Instead, it boosts the Pokémon's Attack stat by 1 stage. The Pokémon is also unaffected by the moves and held items of other Pokémon that would force it to switch out of battle.",
+        "generation": 9
+    },
+    "ABILITY_ROCKY_PAYLOAD": {
+        "number": 276,
+        "name": "Rocky Payload",
+        "description": "Powers up Rock-type moves.",
+        "generation": 9
+    },
+    "ABILITY_WIND_POWER": {
+        "number": 277,
+        "name": "Wind Power",
+        "description": "The Pokémon becomes charged when it is hit by a wind move, boosting the power of the next Electric-type move the Pokémon uses.",
+        "generation": 9
+    },
+    "ABILITY_ZERO_TO_HERO": {
+        "number": 278,
+        "name": "Zero to Hero",
+        "description": "The Pokémon changes into its Hero Form when it switches out of battle.",
+        "generation": 9
+    },
+    "ABILITY_COMMANDER": {
+        "number": 279,
+        "name": "Commander",
+        "description": "When the Pokémon enters a battle, it goes inside the mouth of an ally Dondozo if one is on the field. The Dondozo's Attack, Defense, Sp. Atk, Sp. Def, and Speed stats are boosted by 2 stages.",
+        "generation": 9
+    },
+    "ABILITY_ELECTROMORPHOSIS": {
+        "number": 280,
+        "name": "Electromorphosis",
+        "description": "When the Pokémon takes damage from a move, it gains the Electric Boost status.",
+        "generation": 9
+    },
+    "ABILITY_PROTOSYNTHESIS": {
+        "number": 281,
+        "name": "Protosynthesis",
+        "description": "Boosts the Pokémon's most proficient stat in harsh sunlight or if the Pokémon is holding Booster Energy.",
+        "generation": 9
+    },
+    "ABILITY_QUARK_DRIVE": {
+        "number": 282,
+        "name": "Quark Drive",
+        "description": "Boosts the Pokémon's most proficient stat on Electric Terrain or if the Pokémon is holding Booster Energy.",
+        "generation": 9
+    },
+    "ABILITY_GOOD_AS_GOLD": {
+        "number": 283,
+        "name": "Good as Gold",
+        "description": "The Pokémon is immune to status moves used by other Pokémon.",
+        "generation": 9
+    },
+    "ABILITY_VESSEL_OF_RUIN": {
+        "number": 284,
+        "name": "Vessel of Ruin",
+        "description": "The power of the Pokémon's ruinous vessel lowers the Sp. Atk stats of all Pokémon except itself.",
+        "generation": 9
+    },
+    "ABILITY_SWORD_OF_RUIN": {
+        "number": 285,
+        "name": "Sword of Ruin",
+        "description": "The power of the Pokémon's ruinous sword lowers the Defense stats of all Pokémon except itself.",
+        "generation": 9
+    },
+    "ABILITY_TABLETS_OF_RUIN": {
+        "number": 286,
+        "name": "Tablets of Ruin",
+        "description": "The power of the Pokémon's ruinous wooden tablets lowers the Attack stats of all Pokémon except itself.",
+        "generation": 9
+    },
+    "ABILITY_BEADS_OF_RUIN": {
+        "number": 287,
+        "name": "Beads of Ruin",
+        "description": "The power of the Pokémon's ruinous beads lowers the Sp. Def stats of all Pokémon except itself.",
+        "generation": 9
+    },
+    "ABILITY_ORICHALCUM_PULSE": {
+        "number": 288,
+        "name": "Orichalcum Pulse",
+        "description": "Turns the sunlight harsh when the Pokémon enters a battle. The ancient pulse thrumming through the Pokémon also boosts its Attack stat in harsh sunlight.",
+        "generation": 9
+    },
+    "ABILITY_HADRON_ENGINE": {
+        "number": 289,
+        "name": "Hadron Engine",
+        "description": "Turns the ground into Electric Terrain when the Pokémon enters a battle. The futuristic engine within the Pokémon also boosts its Sp. Atk stat on Electric Terrain.",
+        "generation": 9
+    },
+    "ABILITY_OPPORTUNIST": {
+        "number": 290,
+        "name": "Opportunist",
+        "description": "When an opponent's stats are boosted, the Pokémon boosts its own stats in the exact same way.",
+        "generation": 9
+    },
+    "ABILITY_CUD_CHEW": {
+        "number": 291,
+        "name": "Cud Chew",
+        "description": "If the Pokémon eats a Berry, it will eat that same Berry once more at the end of the next turn.",
+        "generation": 9
+    },
+    "ABILITY_SHARPNESS": {
+        "number": 292,
+        "name": "Sharpness",
+        "description": "Boosts the power of the Pokémon's slicing moves by 50%.",
+        "generation": 9
+    },
+    "ABILITY_SUPREME_OVERLORD": {
+        "number": 293,
+        "name": "Supreme Overlord",
+        "description": "When the Pokémon enters a battle, the power of its moves is boosted by 10% for each Pokémon in its party that has been defeated in the battle already. The maximum boost is 50%.",
+        "generation": 9
+    },
+    "ABILITY_COSTAR": {
+        "number": 294,
+        "name": "Costar",
+        "description": "When the Pokémon enters a battle, it copies an ally's stat changes.",
+        "generation": 9
+    },
+    "ABILITY_TOXIC_DEBRIS": {
+        "number": 295,
+        "name": "Toxic Debris",
+        "description": "When the Pokémon takes damage from a physical move, it gives the opponent's side the Toxic Spikes status.",
+        "generation": 9
+    },
+    "ABILITY_ARMOR_TAIL": {
+        "number": 296,
+        "name": "Armor Tail",
+        "description": "Opponents are unable to use priority moves against the Pokémon or its allies.",
+        "generation": 9
+    },
+    "ABILITY_EARTH_EATER": {
+        "number": 297,
+        "name": "Earth Eater",
+        "description": "Ground-type moves do not work on the Pokémon. Instead, they restore 1/4 of its max HP.",
+        "generation": 9
+    },
+    "ABILITY_MYCELIUM_MIGHT": {
+        "number": 298,
+        "name": "Mycelium Might",
+        "description": "The Pokémon will always act more slowly when using status moves, but these moves will be unimpeded by the Ability of the target.",
+        "generation": 9
+    },
+    "ABILITY_HOSPITALITY": {
+        "number": 299,
+        "name": "Hospitality",
+        "description": "When the Pokémon enters a battle, it restores 1/4 of its ally's max HP.",
+        "generation": 9
+    },
+    "ABILITY_MINDS_EYE": {
+        "number": 300,
+        "name": "Mind's Eye",
+        "description": "The Pokémon ignores changes to opponents' evasiveness, its accuracy can't be lowered, and it can hit Ghost types with Normal- and Fighting-type moves.",
+        "generation": 9
+    },
+    "ABILITY_EMBODY_ASPECT": {
+        "number": 301,
+        "name": "Embody Aspect",
+        "description": "The Pokémon's heart fills with memories, causing the Teal Mask to shine and the Pokémon's Speed stat to be boosted.",
+        "generation": 9
+    },
+    "ABILITY_TOXIC_CHAIN": {
+        "number": 305,
+        "name": "Toxic Chain",
+        "description": "The power of the Pokémon's toxic chain may badly poison any target the Pokémon hits with a move.",
+        "generation": 9
+    },
+    "ABILITY_SUPERSWEET_SYRUP": {
+        "number": 306,
+        "name": "Supersweet Syrup",
+        "description": "When the Pokémon enters a battle, opponents' evasiveness is lowered by 1 stage. This Ability is triggered only once per battle.",
+        "generation": 9
+    },
+    "ABILITY_TERA_SHIFT": {
+        "number": 307,
+        "name": "Tera Shift",
+        "description": "When the Pokémon enters a battle, it absorbs the energy around itself and transforms into its Terastal Form.",
+        "generation": 9
+    },
+    "ABILITY_TERA_SHELL": {
+        "number": 308,
+        "name": "Tera Shell",
+        "description": "The Pokémon's shell contains the powers of each type. All damage-dealing moves that hit the Pokémon when its HP is full will not be very effective.",
+        "generation": 9
+    },
+    "ABILITY_TERAFORM_ZERO": {
+        "number": 309,
+        "name": "Teraform Zero",
+        "description": "When Terapagos changes into its Stellar Form, it uses its hidden powers to eliminate all effects of weather and terrain, reducing them to zero.",
+        "generation": 9
+    },
+    "ABILITY_POISON_PUPPETEER": {
+        "number": 310,
+        "name": "Poison Puppeteer",
+        "description": "Pokémon poisoned by Pecharunt's moves will also become confused.",
+        "generation": 9
+    },
+    "ABILITY_PIERCING_DRILL": {
+        "number": 311,
+        "name": "Piercing Drill",
+        "description": "When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.",
+        "generation": 9
+    },
+    "ABILITY_DRAGONIZE": {
+        "number": 312,
+        "name": "Dragonize",
+        "description": "The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%.",
+        "generation": 9
+    },
+    "ABILITY_EELEVATE": {
+        "number": 313,
+        "name": "Eelevate",
+        "description": "The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.",
+        "generation": 9
+    },
+    "ABILITY_MEGA_SOL": {
+        "number": 315,
+        "name": "Mega Sol",
+        "description": "Even when the sunlight has not turned harsh, the Pokémon can use its moves as if the weather were harsh sunlight.",
+        "generation": 9
+    },
+    "ABILITY_FIRE_MANE": {
+        "number": 316,
+        "name": "Fire Mane",
+        "description": "Boosts the power of the Pokémon’s Fire-type moves by 50%.",
+        "generation": 9
+    },
+    "ABILITY_SPICY_SPRAY": {
+        "number": 318,
+        "name": "Spicy Spray",
+        "description": "When the Pokémon takes damage from a move, it burns the attacker.",
+        "generation": 9
+    },
+    "ABILITY_AURA_GUARD": {
+        "number": 319,
+        "name": "Aura Guard",
+        "description": "Halves the damage the Pokémon takes from contact moves.",
+        "generation": 9
+    },
+    "ABILITY_SPECIAL_ORDER": {
+        "number": 320,
+        "name": "Special Order",
+        "description": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "generation": 9
+    }
+}
