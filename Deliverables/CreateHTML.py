@@ -21,6 +21,8 @@ INPUT_MOVES = PROJECT_ROOT / "data" / "Moves.c"
 GRAPHICS_DIR = SCRIPT_DIR / "graphics"
 INPUT_MACHINE_MOVES = PROJECT_ROOT / "data" / "MachineMoves.c"
 INPUT_POKEDEX_SORT = PROJECT_ROOT / "data" / "PokedexSort.c"
+SPRITES_DIR = PROJECT_ROOT / "data" / "graphics" / "sprites"
+INPUT_ENCOUNTERS = PROJECT_ROOT / "data" / "Encounters.c"
 
 # Keep generated files beside this script in Deliverables/.
 OUTPUT_DIR = SCRIPT_DIR
@@ -915,6 +917,95 @@ def load_category_icons():
 
     return icons
 
+def load_pokemon_sprites(species):
+    """Load available male/female front sprites for the standalone viewer."""
+
+    print("\nLoading Pokémon sprites...")
+
+    sprites = {}
+    skipped = 0
+
+    for species_id, entry in species.items():
+
+        name = entry.get("textData", {}).get("name", "")
+
+        if not isinstance(name, str) or not name.strip():
+            continue
+
+        # Handle special Pokémon folder names.
+        pokemon_folder_name = name.strip().lower()
+
+        if pokemon_folder_name == "nidoran♀":
+            pokemon_folder_name = "nidoran_f"
+        elif pokemon_folder_name == "nidoran♂":
+            pokemon_folder_name = "nidoran_m"
+
+        pokemon_folder = SPRITES_DIR / pokemon_folder_name
+
+        gender_sprites = {}
+
+        for gender in ("male", "female"):
+
+            image_path = pokemon_folder / gender / "front.png"
+
+            # Skip missing files and empty files.
+            if not image_path.is_file() or image_path.stat().st_size == 0:
+                skipped += 1
+                continue
+
+            try:
+                image_bytes = image_path.read_bytes()
+
+                # Validate the PNG signature.
+                if not image_bytes.startswith(b"\x89PNG\r\n\x1a\n"):
+                    skipped += 1
+                    continue
+
+                # Read the PNG dimensions directly from its header.
+                if len(image_bytes) < 24:
+                    skipped += 1
+                    continue
+
+                width = int.from_bytes(image_bytes[16:20], "big")
+                height = int.from_bytes(image_bytes[20:24], "big")
+
+                if width != 160 or height != 80:
+                    print(
+                        f"WARNING: Unexpected sprite dimensions for "
+                        f"{name} ({gender}): {width}x{height}"
+                    )
+                    skipped += 1
+                    continue
+
+                encoded = base64.b64encode(
+                    image_bytes
+                ).decode("ascii")
+
+                gender_sprites[gender] = (
+                    f"data:image/png;base64,{encoded}"
+                )
+
+            except OSError as error:
+                print(f"WARNING: Could not read {image_path}: {error}")
+                skipped += 1
+
+        if gender_sprites:
+            sprites[species_id] = gender_sprites
+
+    male_count = sum(
+        1 for entry in sprites.values() if "male" in entry
+    )
+
+    female_count = sum(
+        1 for entry in sprites.values() if "female" in entry
+    )
+
+    print(f"Male sprites loaded: {male_count}")
+    print(f"Female sprites loaded: {female_count}")
+    print(f"Missing, empty, or invalid sprites skipped: {skipped}")
+
+    return sprites
+
 # ==========================================================
 # SPECIES PROCESSING
 # ==========================================================
@@ -1331,7 +1422,7 @@ def generate_html_viewer(
     national_dex_order,
     abilities
 ):
-
+    pokemon_sprites = load_pokemon_sprites(species)
     print("\nGenerating HTML viewer...")
 
     output_path = OUTPUT_DIR / "learnset_viewer.html"
@@ -1346,7 +1437,8 @@ def generate_html_viewer(
         "categoryIcons": category_icons,
         "machineMoves": machine_moves,
         "nationalDexOrder": national_dex_order,
-        "abilities": abilities
+        "abilities": abilities,
+        "pokemonSprites": pokemon_sprites,
     }
 
     embedded_data = json.dumps(
@@ -2186,17 +2278,16 @@ main {
 
 .profile-header {
     display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    gap: 30px;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 25px;
     margin-bottom: 25px;
 }
 
 .profile-header-main {
-    flex: 1;
+    flex: 0 1 auto;
     min-width: 0;
 }
-
 .profile-evolution {
     flex: 0 0 50%;
     min-width: 0;
@@ -2271,7 +2362,26 @@ main {
         grid-template-columns: 1fr;
     }
 }
+.pokemon-sprite-container {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+.pokemon-sprite-window {
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+    position: relative;
+}
+
+.pokemon-sprite-window img {
+    width: 160px;
+    height: 80px;
+    max-width: none;
+    display: block;
+}
 </style>
 </head>
 
@@ -2318,6 +2428,7 @@ const evolutions = data.evolutions || {};
 const moves = data.moves || {};
 const machineMoves = data.machineMoves || {};
 const typeIcons = data.typeIcons || {};
+const pokemonSprites = data.pokemonSprites || {};
 const categoryIcons = data.categoryIcons || {};
 const abilities = data.abilities || {};
 
@@ -2810,6 +2921,23 @@ function selectPokemon(speciesId) {
         `;
     }).join("");
 
+    const spriteData = pokemonSprites[speciesId] || {};
+
+    const spriteHTML = ["male", "female"]
+        .filter(gender => spriteData[gender])
+        .map(gender => `
+            <div class="pokemon-sprite-container">
+                <div class="pokemon-sprite-window">
+                    <img
+                        src="${spriteData[gender]}"
+                        alt="${escapeHTML(name)} ${gender} sprite"
+                        title="${gender.charAt(0).toUpperCase() + gender.slice(1)}"
+                    >
+                </div>
+            </div>
+        `)
+        .join("");
+
     const abilityHTML = renderAbilities(abilities);
 
     const eggGroupText = [...new Set(eggGroups)]
@@ -2828,11 +2956,12 @@ function selectPokemon(speciesId) {
         <div class="profile-header-main">
             <h2>${escapeHTML(name)}</h2>
             <div class="classification">${escapeHTML(classification)}</div>
-
             <div class="pokemon-profile-types">
                 ${typeIconHTML}
             </div>
         </div>
+        ${spriteHTML}
+        </section>
     </section>
 
     <nav class="tab-bar" aria-label="Pokémon information tabs">
