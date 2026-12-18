@@ -159,6 +159,257 @@ def extract_brace_block(source, opening_index):
 
     raise ValueError("Unmatched opening brace in C source")
 
+def format_encounter_location(encounter_id):
+    """Convert an encounter table identifier into a readable location name."""
+
+    # Remove ENCDATA_ and the first identifier segment.
+    match = re.match(
+        r"^ENCDATA_[^_]+_(.+)$",
+        encounter_id
+    )
+
+    if not match:
+        return encounter_id
+
+    location = match.group(1)
+
+    # Ignore unused encounter tables.
+    if "UNUSED" in location.upper():
+        return None
+
+    # Replace underscores with spaces and capitalize each word.
+    location = location.replace("_", " ").lower()
+    location = location.title()
+
+    return location
+
+def extract_c_block(text, opening_brace):
+    """Extract a C block, including nested braces."""
+
+    depth = 0
+
+    for index in range(opening_brace, len(text)):
+        if text[index] == "{":
+            depth += 1
+        elif text[index] == "}":
+            depth -= 1
+
+            if depth == 0:
+                return text[opening_brace + 1:index]
+
+    return ""
+
+
+def get_encounter_array(block, field_name):
+    """Extract the contents of a named C array."""
+
+    match = re.search(
+        rf"\.{re.escape(field_name)}\s*=\s*\{{(.*?)\}}",
+        block,
+        re.DOTALL
+    )
+
+    if not match:
+        return []
+
+    return re.findall(
+        r"SPECIES_[A-Z0-9_]+|\b\d+\b",
+        match.group(1)
+    )
+
+
+def parse_encounters(path):
+    """Parse Encounters.c into a reverse Pokémon encounter index."""
+
+    print("\nLoading Pokémon encounters...")
+
+    text = path.read_text(encoding="utf-8")
+
+    encounters = defaultdict(list)
+    tables_loaded = 0
+    skipped_tables = 0
+
+    table_pattern = re.compile(
+        r"\[(ENCDATA_[A-Z0-9_]+)\]\s*=\s*\{"
+    )
+
+    def add_encounter(
+        species_id,
+        location,
+        method,
+        time=None,
+        min_level=None,
+        max_level=None,
+        rate=None,
+        slot=None
+    ):
+        if species_id == "SPECIES_NONE":
+            return
+
+        encounters[species_id].append({
+            "location": location,
+            "method": method,
+            "time": time,
+            "minLevel": min_level,
+            "maxLevel": max_level,
+            "rate": rate,
+            "slot": slot
+        })
+
+    for match in table_pattern.finditer(text):
+
+        encounter_id = match.group(1)
+
+        location = format_encounter_location(encounter_id)
+
+        if location is None:
+            skipped_tables += 1
+            continue
+
+        opening_brace = match.end() - 1
+        block = extract_c_block(text, opening_brace)
+
+        if not block:
+            print(f"WARNING: Could not read {encounter_id}")
+            continue
+
+        tables_loaded += 1
+
+        # Read encounter rates.
+        rates = {}
+
+        for field in (
+            "rateWalk",
+            "rateSurf",
+            "rateRockSmash",
+            "rateOldRod",
+            "rateGoodRod",
+            "rateSuperRod"
+        ):
+            rate_match = re.search(
+                rf"\.{field}\s*=\s*(\d+)",
+                block
+            )
+
+            rates[field] = (
+                int(rate_match.group(1))
+                if rate_match else 0
+            )
+
+        # Walking encounters: levels correspond to the same
+        # slot in each morning, day, and night species array.
+        levels = get_encounter_array(block, "levels")
+
+        for time_name, field_name in (
+            ("Morning", "speciesMorning"),
+            ("Day", "speciesDay"),
+            ("Night", "speciesNight")
+        ):
+            species_list = get_encounter_array(block, field_name)
+
+            for index, species_id in enumerate(species_list):
+
+                if index >= len(levels):
+                    continue
+
+                level = int(levels[index])
+
+                if level <= 0:
+                    continue
+
+                add_encounter(
+                    species_id,
+                    location,
+                    "Walking",
+                    time=time_name,
+                    min_level=level,
+                    max_level=level,
+                    rate=rates["rateWalk"],
+                    slot=index + 1
+                )
+
+        # Fishing, surfing, and Rock Smash encounter slots.
+        slot_fields = (
+            ("surfSlots", "Surfing", "rateSurf"),
+            ("rockSmashSlots", "Rock Smash", "rateRockSmash"),
+            ("oldRodSlots", "Old Rod", "rateOldRod"),
+            ("goodRodSlots", "Good Rod", "rateGoodRod"),
+            ("superRodSlots", "Super Rod", "rateSuperRod")
+        )
+
+        for field_name, method, rate_field in slot_fields:
+
+            array_match = re.search(
+                rf"\.{field_name}\s*=\s*\{{(.*?)\}}",
+                block,
+                re.DOTALL
+            )
+
+            if not array_match:
+                continue
+
+            slots = re.findall(
+                r"\{\s*(\d+)\s*,\s*(\d+)\s*,\s*"
+                r"(SPECIES_[A-Z0-9_]+)\s*\}",
+                array_match.group(1)
+            )
+
+            for index, slot_data in enumerate(slots):
+
+                min_level, max_level, species_id = slot_data
+
+                add_encounter(
+                    species_id,
+                    location,
+                    method,
+                    min_level=int(min_level),
+                    max_level=int(max_level),
+                    rate=rates[rate_field],
+                    slot=index + 1
+                )
+
+        # Hoenn and Sinnoh Sound encounters.
+        for field_name, method in (
+            ("hoennSoundSpecies", "Hoenn Sound"),
+            ("sinnohSoundSpecies", "Sinnoh Sound")
+        ):
+            species_list = get_encounter_array(block, field_name)
+
+            for index, species_id in enumerate(species_list):
+                if species_id.startswith("SPECIES_"):
+                    add_encounter(
+                        species_id,
+                        location,
+                        method,
+                        slot=index + 1
+                    )
+
+        # Special swarm and fishing encounters.
+        for field_name, method in (
+            ("landSwarm", "Land Swarm"),
+            ("surfSwarm", "Surf Swarm"),
+            ("nightFish", "Night Fishing"),
+            ("fishSwarm", "Fishing Swarm")
+        ):
+            swarm_match = re.search(
+                rf"\.{field_name}\s*=\s*(SPECIES_[A-Z0-9_]+)",
+                block
+            )
+
+            if swarm_match:
+                add_encounter(
+                    swarm_match.group(1),
+                    location,
+                    method
+                )
+
+    result = dict(encounters)
+
+    print(f"Encounter tables loaded: {tables_loaded}")
+    print(f"Unused tables skipped: {skipped_tables}")
+    print(f"Pokémon with encounters: {len(result)}")
+
+    return result
 
 def split_top_level(source):
     """
@@ -1420,6 +1671,7 @@ def generate_html_viewer(
     category_icons,
     machine_moves,
     national_dex_order,
+    encounters,
     abilities
 ):
     pokemon_sprites = load_pokemon_sprites(species)
@@ -1439,6 +1691,7 @@ def generate_html_viewer(
         "nationalDexOrder": national_dex_order,
         "abilities": abilities,
         "pokemonSprites": pokemon_sprites,
+        "encounters": encounters,
     }
 
     embedded_data = json.dumps(
@@ -2382,6 +2635,59 @@ main {
     max-width: none;
     display: block;
 }
+/* Encounter locations */
+
+.encounter-location {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.encounter-location:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.encounter-location h4 {
+    margin: 0 0 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.encounter-methods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.encounter-entry {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 6px 11px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    min-width: 0;
+}
+
+.encounter-method {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.encounter-method span {
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.encounter-levels {
+    font-size: 11px;
+    color: var(--muted);
+}
+
 </style>
 </head>
 
@@ -2425,6 +2731,7 @@ const data = JSON.parse(
 const species = data.species;
 const learnsets = data.learnsets;
 const evolutions = data.evolutions || {};
+const encounters = data.encounters || {};
 const moves = data.moves || {};
 const machineMoves = data.machineMoves || {};
 const typeIcons = data.typeIcons || {};
@@ -2853,6 +3160,93 @@ function renderEvolutions(speciesId) {
     return html;
 }
 
+function renderEncounters(speciesId) {
+    const entries = encounters[speciesId] || [];
+
+    if (entries.length === 0) {
+        return "";
+    }
+
+    // Group encounters by location.
+    const locations = {};
+
+    for (const entry of entries) {
+
+        if (!locations[entry.location]) {
+            locations[entry.location] = [];
+        }
+
+        locations[entry.location].push(entry);
+    }
+
+    let html = "";
+
+    for (const [location, locationEntries] of Object.entries(locations)) {
+
+        // Group duplicate slots by encounter method and time.
+        const groups = {};
+
+        for (const entry of locationEntries) {
+
+            const key = `${entry.method}|${entry.time || ""}`;
+
+            if (!groups[key]) {
+                groups[key] = [];
+            }
+
+            groups[key].push(entry);
+        }
+
+        html += `
+            <div class="encounter-location">
+                <h4>${escapeHTML(location)}</h4>
+                <div class="encounter-methods">
+        `;
+
+        for (const groupEntries of Object.values(groups)) {
+
+            const first = groupEntries[0];
+
+            const levels = groupEntries
+                .filter(entry => entry.minLevel !== null)
+                .map(entry => ({
+                    min: entry.minLevel,
+                    max: entry.maxLevel
+                }));
+
+            const levelText = levels.length
+                ? [...new Set(levels.map(level =>
+                    level.min === level.max
+                        ? `${level.min}`
+                        : `${level.min}-${level.max}`
+                ))].join(", ")
+                : "";
+
+            html += `
+                <div class="encounter-entry">
+                    <div class="encounter-method">
+                        ${escapeHTML(first.method)}
+                        ${first.time ? ` <span>(${escapeHTML(first.time)})</span>` : ""}
+                    </div>
+
+                    ${levelText ? `
+                        <div class="encounter-levels">
+                            Levels: ${escapeHTML(levelText)}
+                        </div>
+                    ` : ""}
+                </div>
+            `;
+        }
+
+        html += `
+                </div>
+            </div>
+        `;
+    }
+
+    return html;
+}
+
 function selectPokemon(speciesId) {
 
     const entry = species[speciesId];
@@ -2950,6 +3344,7 @@ function selectPokemon(speciesId) {
     );
 
     const evolutionHTML = renderEvolutions(speciesId);
+    const encounterHTML = renderEncounters(speciesId);
 
     profile.innerHTML = `
     <section class="profile-header">
@@ -3081,6 +3476,13 @@ function selectPokemon(speciesId) {
             </section>
         ` : ""}
 
+        ${encounterHTML ? `
+            <section class="panel">
+                <h3>Encounters</h3>
+                ${encounterHTML}
+            </section>
+        ` : ""}
+
     </section>
 
     <!-- LEARNSET TAB -->
@@ -3131,7 +3533,7 @@ renderPokemonList();
 
 // Select the first Pokémon when the viewer opens.
 if (pokemon.length > 0) {
-    selectPokemon(pokemon[0].id);
+    selectPokemon(pokemon[152].id);
 }
 </script>
 
@@ -3245,7 +3647,7 @@ def main():
     moves, move_errors = load_moves()
     type_icons = load_type_icons(moves)
     category_icons = load_category_icons()
-
+    encounters = parse_encounters(INPUT_ENCOUNTERS)
     machine_moves = load_machine_moves(INPUT_MACHINE_MOVES)
 
     abilities = json.loads(
@@ -3312,6 +3714,7 @@ def main():
         category_icons,
         machine_moves,
         national_dex_order,
+        encounters,
         abilities
     )
     

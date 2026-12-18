@@ -44419,6 +44419,10 @@
         "Level": 1
       },
       {
+        "Species": "SPECIES_CHIKORITA",
+        "Level": 1
+      },
+      {
         "Species": "SPECIES_CUTIEFLY",
         "Level": 30
       },
@@ -296312,10 +296316,6 @@
       },
       {
         "Species": "SPECIES_CHEWTLE",
-        "Level": 1
-      },
-      {
-        "Species": "SPECIES_CHIKORITA",
         "Level": 1
       },
       {

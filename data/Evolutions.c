@@ -2148,7 +2148,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_CHIKORITA] = {
         .entries = {
             { EVO_LEVEL, 16, SPECIES_BAYLEEF },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_LEVEL, 6, SPECIES_BAYLEEF },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },

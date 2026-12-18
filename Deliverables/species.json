@@ -10229,7 +10229,7 @@
       ],
       "abilities": [
         "ABILITY_OVERGROW",
-        "ABILITY_NONE"
+        "ABILITY_LEAF_GUARD"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_GREEN",
@@ -10296,7 +10296,7 @@
       ],
       "abilities": [
         "ABILITY_OVERGROW",
-        "ABILITY_NONE"
+        "ABILITY_LEAF_GUARD"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_GREEN",
@@ -10430,7 +10430,7 @@
       ],
       "abilities": [
         "ABILITY_BLAZE",
-        "ABILITY_NONE"
+        "ABILITY_FLASH_FIRE"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_YELLOW",
@@ -10497,7 +10497,7 @@
       ],
       "abilities": [
         "ABILITY_BLAZE",
-        "ABILITY_NONE"
+        "ABILITY_FLASH_FIRE"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_YELLOW",
@@ -10631,7 +10631,7 @@
       ],
       "abilities": [
         "ABILITY_TORRENT",
-        "ABILITY_NONE"
+        "ABILITY_SHEER_FORCE"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_BLUE",
@@ -10698,7 +10698,7 @@
       ],
       "abilities": [
         "ABILITY_TORRENT",
-        "ABILITY_NONE"
+        "ABILITY_SHEER_FORCE"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_BLUE",

@@ -1946,6 +1946,12 @@
         "method": "EVO_LEVEL",
         "parameter": 16,
         "requirement": "Level 16"
+      },
+      {
+        "species": "SPECIES_BAYLEEF",
+        "method": "EVO_LEVEL",
+        "parameter": 6,
+        "requirement": "Level 6"
       }
     ],
     "evolvesFrom": []
@@ -1965,6 +1971,12 @@
         "method": "EVO_LEVEL",
         "parameter": 16,
         "requirement": "Level 16"
+      },
+      {
+        "species": "SPECIES_CHIKORITA",
+        "method": "EVO_LEVEL",
+        "parameter": 6,
+        "requirement": "Level 6"
       }
     ]
   },
