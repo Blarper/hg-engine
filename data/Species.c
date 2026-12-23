@@ -58827,7 +58827,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
 
     [SPECIES_DUDUNSPARCE] = {
         .textData = {
-            .name = "Dudunspars",
+            .name = "Dudunsparce",
             .pokedexEntry = "It drives enemies out of its nest by sucking\\nin enough air to fill its long, narrow lungs,\\nthen releasing the air in an intense blast.",
             .classification = "Land Snake Pokémon",
             .height = "11’10”",

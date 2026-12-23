@@ -37,7 +37,7 @@ Yanmega
 Onix
 Steelix
 Dunsparce
-Dundunsparce
+Dudunsparce
 Shuckle
 Zubat
 Golbat
@@ -62,6 +62,13 @@ Magcargo
 Azurill
 Marill
 Azumarill
+Stantler
+Wyrdeer
+Heracross
+Pineco
+Forretress
+Scyther
+Scizor
 Togepi
 Togetic
 Togekiss
@@ -102,8 +109,8 @@ Leafeon
 Glaceon
 Houndour
 Houndoom
-Stantler
 Girafarig
+Farigiraf
 Wynaut
 Wobbuffet
 Porygon

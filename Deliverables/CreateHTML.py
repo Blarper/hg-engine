@@ -760,7 +760,7 @@ def readable_identifier(value, prefixes=()):
     return result.replace("_", " ").strip().lower().title()
 
 
-def describe_evolution(method, parameter):
+def describe_evolution(method, parameter, moves=None):
     """Turn an evolution enum and parameter into a concise UI requirement."""
 
     if method == "EVO_LEVEL":
@@ -772,6 +772,13 @@ def describe_evolution(method, parameter):
     if method == "EVO_STONE":
         item_name = readable_identifier(parameter, prefixes=("ITEM_",))
         return f"Use Item: {item_name}"
+
+    # Display actual move names instead of MOVE_ identifiers.
+    if isinstance(parameter, str) and parameter.startswith("MOVE_"):
+        move_name = moves.get(parameter, {}).get("name") if moves else None
+        if not move_name:
+            move_name = readable_identifier(parameter, prefixes=("MOVE_",))
+        return f"Has Move: {move_name}"
 
     method_name = readable_identifier(method, prefixes=("EVO_",))
 
@@ -788,7 +795,7 @@ def describe_evolution(method, parameter):
     return method_name or "Unknown method"
 
 
-def process_evolutions(raw_evolutions):
+def process_evolutions(raw_evolutions, moves=None):
     """Build forward and reverse evolution relationships."""
 
     processed = {
@@ -820,7 +827,7 @@ def process_evolutions(raw_evolutions):
                 "species": target_id,
                 "method": method,
                 "parameter": parameter,
-                "requirement": describe_evolution(method, parameter)
+                "requirement": describe_evolution(method, parameter, moves)
             }
 
             processed.setdefault(species_id, {"evolvesTo": [], "evolvesFrom": []})
@@ -3819,7 +3826,7 @@ def main():
         learnset_errors
     ) = process_learnsets(raw_learnsets)
 
-    evolutions, evolution_processing_errors = process_evolutions(raw_evolutions)
+    evolutions, evolution_processing_errors = process_evolutions(raw_evolutions, moves)
     evolution_errors = evolution_parse_errors + evolution_processing_errors
     evolution_relationship_count = sum(
         len(entry["evolvesTo"]) for entry in evolutions.values()

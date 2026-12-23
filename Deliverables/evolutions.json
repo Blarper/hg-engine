@@ -1412,7 +1412,7 @@
         "species": "SPECIES_LICKILICKY",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ROLLOUT",
-        "requirement": "Has Move: MOVE_ROLLOUT"
+        "requirement": "Has Move: Rollout"
       }
     ],
     "evolvesFrom": []
@@ -1498,7 +1498,7 @@
         "species": "SPECIES_TANGROWTH",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ANCIENT_POWER",
-        "requirement": "Has Move: MOVE_ANCIENT_POWER"
+        "requirement": "Has Move: Ancient Power"
       }
     ],
     "evolvesFrom": []
@@ -1593,7 +1593,7 @@
         "species": "SPECIES_MIME_JR",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_MIMIC",
-        "requirement": "Has Move: MOVE_MIMIC"
+        "requirement": "Has Move: Mimic"
       }
     ]
   },
@@ -2351,7 +2351,7 @@
         "species": "SPECIES_BONSLY",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_MIMIC",
-        "requirement": "Has Move: MOVE_MIMIC"
+        "requirement": "Has Move: Mimic"
       }
     ]
   },
@@ -2418,7 +2418,7 @@
         "species": "SPECIES_AMBIPOM",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_DOUBLE_HIT",
-        "requirement": "Has Move: MOVE_DOUBLE_HIT"
+        "requirement": "Has Move: Double Hit"
       }
     ],
     "evolvesFrom": []
@@ -2451,7 +2451,7 @@
         "species": "SPECIES_YANMEGA",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ANCIENT_POWER",
-        "requirement": "Has Move: MOVE_ANCIENT_POWER"
+        "requirement": "Has Move: Ancient Power"
       }
     ],
     "evolvesFrom": []
@@ -2560,7 +2560,7 @@
         "species": "SPECIES_FARIGIRAF",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_TWIN_BEAM",
-        "requirement": "Has Move: MOVE_TWIN_BEAM"
+        "requirement": "Has Move: Twin Beam"
       }
     ],
     "evolvesFrom": []
@@ -2593,7 +2593,7 @@
         "species": "SPECIES_DUDUNSPARCE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_HYPER_DRILL",
-        "requirement": "Has Move: MOVE_HYPER_DRILL"
+        "requirement": "Has Move: Hyper Drill"
       }
     ],
     "evolvesFrom": []
@@ -2756,7 +2756,7 @@
         "species": "SPECIES_MAMOSWINE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ANCIENT_POWER",
-        "requirement": "Has Move: MOVE_ANCIENT_POWER"
+        "requirement": "Has Move: Ancient Power"
       }
     ],
     "evolvesFrom": [
@@ -2910,7 +2910,7 @@
         "species": "SPECIES_WYRDEER",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_PSYSHIELD_BASH",
-        "requirement": "Has Move: MOVE_PSYSHIELD_BASH"
+        "requirement": "Has Move: Psyshield Bash"
       }
     ],
     "evolvesFrom": []
@@ -5029,7 +5029,7 @@
         "species": "SPECIES_AIPOM",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_DOUBLE_HIT",
-        "requirement": "Has Move: MOVE_DOUBLE_HIT"
+        "requirement": "Has Move: Double Hit"
       }
     ]
   },
@@ -5182,7 +5182,7 @@
         "species": "SPECIES_SUDOWOODO",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_MIMIC",
-        "requirement": "Has Move: MOVE_MIMIC"
+        "requirement": "Has Move: Mimic"
       }
     ],
     "evolvesFrom": []
@@ -5193,7 +5193,7 @@
         "species": "SPECIES_MR_MIME",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_MIMIC",
-        "requirement": "Has Move: MOVE_MIMIC"
+        "requirement": "Has Move: Mimic"
       }
     ],
     "evolvesFrom": []
@@ -5450,7 +5450,7 @@
         "species": "SPECIES_LICKITUNG",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ROLLOUT",
-        "requirement": "Has Move: MOVE_ROLLOUT"
+        "requirement": "Has Move: Rollout"
       }
     ]
   },
@@ -5478,7 +5478,7 @@
         "species": "SPECIES_TANGELA",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ANCIENT_POWER",
-        "requirement": "Has Move: MOVE_ANCIENT_POWER"
+        "requirement": "Has Move: Ancient Power"
       }
     ]
   },
@@ -5534,7 +5534,7 @@
         "species": "SPECIES_YANMA",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ANCIENT_POWER",
-        "requirement": "Has Move: MOVE_ANCIENT_POWER"
+        "requirement": "Has Move: Ancient Power"
       }
     ]
   },
@@ -5578,7 +5578,7 @@
         "species": "SPECIES_PILOSWINE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_ANCIENT_POWER",
-        "requirement": "Has Move: MOVE_ANCIENT_POWER"
+        "requirement": "Has Move: Ancient Power"
       }
     ]
   },
@@ -8951,7 +8951,7 @@
         "species": "SPECIES_TSAREENA",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_STOMP",
-        "requirement": "Has Move: MOVE_STOMP"
+        "requirement": "Has Move: Stomp"
       }
     ],
     "evolvesFrom": [
@@ -8970,7 +8970,7 @@
         "species": "SPECIES_STEENEE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_STOMP",
-        "requirement": "Has Move: MOVE_STOMP"
+        "requirement": "Has Move: Stomp"
       }
     ]
   },
@@ -9247,7 +9247,7 @@
         "species": "SPECIES_NAGANADEL",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_DRAGON_PULSE",
-        "requirement": "Has Move: MOVE_DRAGON_PULSE"
+        "requirement": "Has Move: Dragon Pulse"
       }
     ],
     "evolvesFrom": []
@@ -9259,7 +9259,7 @@
         "species": "SPECIES_POIPOLE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_DRAGON_PULSE",
-        "requirement": "Has Move: MOVE_DRAGON_PULSE"
+        "requirement": "Has Move: Dragon Pulse"
       }
     ]
   },
@@ -9780,7 +9780,7 @@
         "species": "SPECIES_GRAPPLOCT",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_TAUNT",
-        "requirement": "Has Move: MOVE_TAUNT"
+        "requirement": "Has Move: Taunt"
       }
     ],
     "evolvesFrom": []
@@ -9792,7 +9792,7 @@
         "species": "SPECIES_CLOBBOPUS",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_TAUNT",
-        "requirement": "Has Move: MOVE_TAUNT"
+        "requirement": "Has Move: Taunt"
       }
     ]
   },
@@ -10156,7 +10156,7 @@
         "species": "SPECIES_STANTLER",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_PSYSHIELD_BASH",
-        "requirement": "Has Move: MOVE_PSYSHIELD_BASH"
+        "requirement": "Has Move: Psyshield Bash"
       }
     ]
   },
@@ -10204,7 +10204,7 @@
         "species": "SPECIES_QWILFISH_HISUIAN",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_BARB_BARRAGE",
-        "requirement": "Has Move: MOVE_BARB_BARRAGE"
+        "requirement": "Has Move: Barb Barrage"
       }
     ]
   },
@@ -11018,7 +11018,7 @@
         "species": "SPECIES_GIRAFARIG",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_TWIN_BEAM",
-        "requirement": "Has Move: MOVE_TWIN_BEAM"
+        "requirement": "Has Move: Twin Beam"
       }
     ]
   },
@@ -11029,7 +11029,7 @@
         "species": "SPECIES_DUNSPARCE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_HYPER_DRILL",
-        "requirement": "Has Move: MOVE_HYPER_DRILL"
+        "requirement": "Has Move: Hyper Drill"
       }
     ]
   },
@@ -11200,7 +11200,7 @@
         "species": "SPECIES_HYDRAPPLE",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_DRAGON_CHEER",
-        "requirement": "Has Move: MOVE_DRAGON_CHEER"
+        "requirement": "Has Move: Dragon Cheer"
       }
     ],
     "evolvesFrom": [
@@ -11274,7 +11274,7 @@
         "species": "SPECIES_DIPPLIN",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_DRAGON_CHEER",
-        "requirement": "Has Move: MOVE_DRAGON_CHEER"
+        "requirement": "Has Move: Dragon Cheer"
       }
     ]
   },
@@ -12432,7 +12432,7 @@
         "species": "SPECIES_OVERQWIL",
         "method": "EVO_HAS_MOVE",
         "parameter": "MOVE_BARB_BARRAGE",
-        "requirement": "Has Move: MOVE_BARB_BARRAGE"
+        "requirement": "Has Move: Barb Barrage"
       }
     ],
     "evolvesFrom": []
