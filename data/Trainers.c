@@ -2222,7 +2222,7 @@ const TrainerData sTrainerData[] = {
                 .ivs = 0,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
                 .level = 5,
-                .species = SPECIES_BELLSPROUT,
+                .species = SPECIES_SUNKERN,
                 .ballSeal = 0,
             },
             {

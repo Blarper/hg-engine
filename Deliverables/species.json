@@ -12708,7 +12708,7 @@
       ],
       "abilities": [
         "ABILITY_RUN_AWAY",
-        "ABILITY_PICKUP"
+        "ABILITY_SKILL_LINK"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_PURPLE",
@@ -28386,7 +28386,7 @@
       ],
       "abilities": [
         "ABILITY_TECHNICIAN",
-        "ABILITY_PICKUP"
+        "ABILITY_SKILL_LINK"
       ],
       "safariFleeRate": 0,
       "bodyColor": "BODY_COLOR_PURPLE",

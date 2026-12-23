@@ -332,10 +332,10 @@ const EncounterData __data[] =
                 SPECIES_LEDYBA,
             },
             .speciesDay = {
-                SPECIES_YANMA,
+                SPECIES_BELLSPROUT,
                 SPECIES_AIPOM,
-                SPECIES_YANMA,
-                SPECIES_YANMA,
+                SPECIES_BELLSPROUT,
+                SPECIES_BELLSPROUT,
                 SPECIES_SENTRET,
                 SPECIES_SENTRET,
                 SPECIES_AIPOM,

@@ -10307,6 +10307,14 @@
   "MOVE_ARM_THRUST": {
     "LevelMoves": [
       {
+        "Species": "SPECIES_AIPOM",
+        "Level": 53
+      },
+      {
+        "Species": "SPECIES_AMBIPOM",
+        "Level": 53
+      },
+      {
         "Species": "SPECIES_EMBOAR",
         "Level": 1
       },
@@ -35827,7 +35835,7 @@
       },
       {
         "Species": "SPECIES_SNUBBULL",
-        "Level": 5
+        "Level": 1
       },
       {
         "Species": "SPECIES_SOLOSIS",
@@ -56231,7 +56239,7 @@
       },
       {
         "Species": "SPECIES_GRANBULL",
-        "Level": 1
+        "Level": 5
       },
       {
         "Species": "SPECIES_HAPPINY",
@@ -56307,7 +56315,7 @@
       },
       {
         "Species": "SPECIES_SNUBBULL",
-        "Level": 1
+        "Level": 5
       },
       {
         "Species": "SPECIES_SWABLU",
@@ -61552,6 +61560,14 @@
       {
         "Species": "SPECIES_PAWMOT",
         "Level": 60
+      }
+    ]
+  },
+  "MOVE_DOUBLE_SLAP": {
+    "LevelMoves": [
+      {
+        "Species": "SPECIES_AMBIPOM",
+        "Level": 18
       }
     ]
   },
@@ -218325,11 +218341,11 @@
       },
       {
         "Species": "SPECIES_AIPOM",
-        "Level": 10
+        "Level": 27
       },
       {
         "Species": "SPECIES_AMBIPOM",
-        "Level": 10
+        "Level": 27
       },
       {
         "Species": "SPECIES_ANORITH",
@@ -222828,6 +222844,14 @@
       }
     ],
     "LevelMoves": [
+      {
+        "Species": "SPECIES_AIPOM",
+        "Level": 10
+      },
+      {
+        "Species": "SPECIES_AMBIPOM",
+        "Level": 10
+      },
       {
         "Species": "SPECIES_ARCANINE_HISUIAN",
         "Level": 1
@@ -246768,6 +246792,42 @@
       {
         "Species": "SPECIES_SMEARGLE",
         "Level": 1
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 11
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 21
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 31
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 41
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 51
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 61
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 71
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 81
+      },
+      {
+        "Species": "SPECIES_SMEARGLE",
+        "Level": 91
       }
     ]
   },
@@ -298454,8 +298514,12 @@
         "Level": 18
       },
       {
+        "Species": "SPECIES_AIPOM",
+        "Level": 48
+      },
+      {
         "Species": "SPECIES_AMBIPOM",
-        "Level": 18
+        "Level": 48
       },
       {
         "Species": "SPECIES_CINCCINO",

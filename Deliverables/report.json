@@ -1,12 +1,12 @@
 {
   "speciesCount": 1037,
   "learnsetCount": 1116,
-  "uniqueMoveCount": 789,
+  "uniqueMoveCount": 790,
   "moveDataCount": 922,
   "moveErrors": [],
   "evolutionRelationshipCount": 525,
   "categoryCounts": {
-    "LevelMoves": 16513,
+    "LevelMoves": 16528,
     "MachineMoves": 66649,
     "EggMoves": 5462,
     "TutorMoves": 17809

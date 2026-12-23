@@ -24947,5 +24947,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .contestType = CONTEST_BEAUTY,
         },
         .description = "",
-    },
+    },    
 };
+
+

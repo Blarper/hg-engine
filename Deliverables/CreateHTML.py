@@ -1508,13 +1508,207 @@ def load_national_dex_order(path):
         match.group(1)
     )
 
-    # Keep only the National Pokédex entries through Celebi.
+    # Return the complete National Pokédex order. The first 251 entries are
+    # used to identify the original Kanto/Johto evolutionary families.
     if "SPECIES_CELEBI" not in species_order:
         raise ValueError("SPECIES_CELEBI was not found in the National Pokédex list.")
 
-    celebi_index = species_order.index("SPECIES_CELEBI")
+    return species_order
 
-    return species_order[:celebi_index + 1]
+
+# Pokémon order supplied from the in-game appearance list.
+# Any Kanto/Johto Pokémon not named here are appended in National Dex order.
+APPEARANCE_ORDER_NAMES = """
+Chikorita
+Bayleef
+Meganium
+Cynaquil
+Quilava
+Typhlosion
+Totodile
+Croconaw
+Feraligatr
+Sentret
+Furret
+Aipom
+Ambipom
+Snubbull
+Granbull
+Hoothoot
+Noctowl
+Murkrow
+Honchkrow
+Phanpy
+Donphan
+Gligar
+Gliscor
+Teddiursa
+Ursaring
+Ledyba
+Ledian
+Spinarak
+Ariados
+Bellsprout
+Weepinbell
+Victreebel
+Sunkern
+Sunflora
+Yanma
+Yanmega
+Onix
+Steelix
+Dunsparce
+Dundunsparce
+Shuckle
+Zubat
+Golbat
+Crobat
+Mareep
+Flaffy
+Ampharos
+Hoppip
+Skiploom
+Jumpluff
+Wooper
+Quagsire
+Larvitar
+Pupitar
+Tyranitar
+Bonsly
+Sudowoodo
+Slugma
+Magcargo
+Azurill
+Marill
+Azumarill
+Togepi
+Togetic
+Togekiss
+Igglybuff
+Jigglypuff
+Wigglytuff
+Cleffa
+Clefairy
+Clefable
+Magby
+Magmar
+Magmortar
+Elekid
+Electabuzz
+Electivire
+Happiny
+Chansey
+Blissey
+Pichu
+Pikachu
+Raichu
+Smoochum
+Jynx
+Tyrogue
+Hitmonchan
+Hitmonlee
+Hitmontop
+Natu
+Xatu
+Smeargle
+Eevee
+Jolteon
+Flareon
+Vaporeon
+Espeon
+Umbrean
+Leafeon
+Glaceon
+Houndour
+Houndoom
+Stantler
+Girafarig
+Wynaut
+Wobbuffet
+Porygon
+Porygon2
+Porygon-Z
+"""
+
+def normalize_pokemon_name(name):
+    return re.sub(r"[^a-z0-9]", "", name.casefold())
+
+
+def build_viewer_dex_order(national_dex_order, species, raw_evolutions):
+    """Order all members of evolutionary families rooted in Gen 1 or Gen 2."""
+    # National Dex #1-#251 are the Kanto and Johto origin species.
+    original_kanto_johto = set(national_dex_order[:251])
+
+    # Build an undirected graph so every branch and later-generation evolution
+    # in a family is included, regardless of evolution direction.
+    neighbors = defaultdict(set)
+    for species_id, entries in raw_evolutions.items():
+        for entry in entries:
+            if not isinstance(entry, list) or len(entry) < 3:
+                continue
+            method, _parameter, target_id = entry[:3]
+            if method == "EVO_NONE":
+                continue
+            if isinstance(target_id, str) and target_id.startswith("SPECIES_"):
+                neighbors[species_id].add(target_id)
+                neighbors[target_id].add(species_id)
+
+    qualifying_ids = set()
+    visited = set()
+    for origin_id in original_kanto_johto:
+        if origin_id in visited:
+            continue
+        component = set()
+        pending = [origin_id]
+        while pending:
+            current = pending.pop()
+            if current in component:
+                continue
+            component.add(current)
+            visited.add(current)
+            pending.extend(neighbors.get(current, ()))
+        qualifying_ids.update(component)
+
+    # Match the user-supplied appearance order to species names.
+    name_to_id = {}
+    for species_id, entry in species.items():
+        name = entry.get("textData", {}).get("name", "")
+        if isinstance(name, str) and name.strip():
+            name_to_id[normalize_pokemon_name(name)] = species_id
+
+    aliases = {
+        "cynaquil": "cyndaquil",
+        "umbrean": "umbreon",
+    }
+
+    ordered_ids = []
+    for supplied_name in APPEARANCE_ORDER_NAMES.splitlines():
+        supplied_name = supplied_name.strip()
+        if not supplied_name:
+            continue
+        lookup_name = aliases.get(
+            normalize_pokemon_name(supplied_name),
+            normalize_pokemon_name(supplied_name)
+        )
+        species_id = name_to_id.get(lookup_name)
+        if species_id in qualifying_ids and species_id not in ordered_ids:
+            ordered_ids.append(species_id)
+
+    # Append other qualifying family members in National Dex order.
+    ordered_ids.extend(
+        species_id for species_id in national_dex_order
+        if species_id in qualifying_ids and species_id in species
+        and species_id not in ordered_ids
+    )
+
+    # Include any qualifying species absent from the National Dex sort table.
+    remaining_ids = qualifying_ids.intersection(species) - set(ordered_ids)
+    ordered_ids.extend(sorted(
+        remaining_ids,
+        key=lambda species_id: species[species_id].get("textData", {}).get("name", species_id).casefold()
+    ))
+
+    return ordered_ids
 
 # ==========================================================
 # MACHINE MOVE PROCESSING
@@ -1670,7 +1864,7 @@ def generate_html_viewer(
     type_icons,
     category_icons,
     machine_moves,
-    national_dex_order,
+    viewer_dex_order,
     encounters,
     abilities
 ):
@@ -1688,7 +1882,7 @@ def generate_html_viewer(
         "typeIcons": type_icons,
         "categoryIcons": category_icons,
         "machineMoves": machine_moves,
-        "nationalDexOrder": national_dex_order,
+        "viewerDexOrder": viewer_dex_order,
         "abilities": abilities,
         "pokemonSprites": pokemon_sprites,
         "encounters": encounters,
@@ -2618,8 +2812,17 @@ main {
 .pokemon-sprite-container {
     flex-shrink: 0;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 2px;
+}
+
+.pokemon-sprite-gender {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: center;
 }
 
 .pokemon-sprite-window {
@@ -2745,7 +2948,7 @@ const pokemon = Object.values(species).sort((a, b) =>
     )
 );
 
-const nationalDexOrder = data.nationalDexOrder || [];
+const viewerDexOrder = data.viewerDexOrder || [];
 
 const searchInput = document.getElementById("search");
 const pokemonList = document.getElementById("pokemon-list");
@@ -2825,9 +3028,8 @@ function renderPokemonList(filter = "") {
         pokemon.map(entry => [entry.id, entry])
     );
 
-    // Follow the National Pokédex order.
-    // Pokémon not in the order (including entries after Celebi) are excluded.
-    const orderedPokemon = nationalDexOrder
+    // Follow the supplied appearance order, then appended National Dex order.
+    const orderedPokemon = viewerDexOrder
         .map(speciesId => pokemonById.get(speciesId))
         .filter(Boolean);
 
@@ -3316,20 +3518,55 @@ function selectPokemon(speciesId) {
     }).join("");
 
     const spriteData = pokemonSprites[speciesId] || {};
+    const genderRatio = Number(details.genderRatio);
+
+    // In Species.c, 0 means male-only, 254 means female-only,
+    // and 255 means genderless. Other values are the female threshold
+    // out of 256 possible values.
+    let malePercentage = null;
+    let femalePercentage = null;
+
+    if (Number.isInteger(genderRatio) && genderRatio >= 0 && genderRatio <= 255) {
+        if (genderRatio === 0) {
+            malePercentage = 100;
+            femalePercentage = 0;
+        } else if (genderRatio === 254) {
+            malePercentage = 0;
+            femalePercentage = 100;
+        } else if (genderRatio !== 255) {
+            femalePercentage = Math.round((genderRatio / 256) * 100);
+            malePercentage = 100 - femalePercentage;
+        }
+    }
+
+    const genderDisplay = {
+        male: { icon: "♂", percentage: malePercentage, label: "Male" },
+        female: { icon: "♀", percentage: femalePercentage, label: "Female" },
+    };
 
     const spriteHTML = ["male", "female"]
         .filter(gender => spriteData[gender])
-        .map(gender => `
-            <div class="pokemon-sprite-container">
-                <div class="pokemon-sprite-window">
-                    <img
-                        src="${spriteData[gender]}"
-                        alt="${escapeHTML(name)} ${gender} sprite"
-                        title="${gender.charAt(0).toUpperCase() + gender.slice(1)}"
-                    >
+        .map(gender => {
+            const genderInfo = genderDisplay[gender];
+            const percentageText = genderInfo.percentage === null
+                ? ""
+                : ` ${genderInfo.percentage}%`;
+
+            return `
+                <div class="pokemon-sprite-container">
+                    <div class="pokemon-sprite-window">
+                        <img
+                            src="${spriteData[gender]}"
+                            alt="${escapeHTML(name)} ${gender} sprite"
+                            title="${genderInfo.label}"
+                        >
+                    </div>
+                    <span class="pokemon-sprite-gender" aria-label="${genderInfo.label}${percentageText}">
+                        ${genderInfo.icon}${percentageText}
+                    </span>
                 </div>
-            </div>
-        `)
+            `;
+        })
         .join("");
 
     const abilityHTML = renderAbilities(abilities);
@@ -3356,7 +3593,6 @@ function selectPokemon(speciesId) {
             </div>
         </div>
         ${spriteHTML}
-        </section>
     </section>
 
     <nav class="tab-bar" aria-label="Pokémon information tabs">
@@ -3532,8 +3768,8 @@ searchInput.addEventListener("input", () => {
 renderPokemonList();
 
 // Select the first Pokémon when the viewer opens.
-if (pokemon.length > 0) {
-    selectPokemon(pokemon[152].id);
+if (viewerDexOrder.length > 0) {
+    selectPokemon(viewerDexOrder[0]);
 }
 </script>
 
@@ -3656,8 +3892,14 @@ def main():
 
     raw_evolutions, evolution_parse_errors = load_evolutions()
 
-    # Process species.
+    # Process species and build the viewer order from the appearance list and evolution families.
     species = process_species(raw_species)
+    viewer_dex_order = build_viewer_dex_order(national_dex_order, species, raw_evolutions)
+    
+    print("Species loaded:", len(species))
+    print("National Dex entries:", len(national_dex_order))
+    print("Viewer Dex entries:", len(viewer_dex_order))
+    print("First 10 viewer IDs:", viewer_dex_order[:10])
 
     # Process learnsets.
     (
@@ -3713,7 +3955,7 @@ def main():
         type_icons,
         category_icons,
         machine_moves,
-        national_dex_order,
+        viewer_dex_order,
         encounters,
         abilities
     )
