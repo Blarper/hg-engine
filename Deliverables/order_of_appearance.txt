@@ -42,6 +42,8 @@ Shuckle
 Zubat
 Golbat
 Crobat
+Misdreavus
+Mismagius
 Mareep
 Flaffy
 Ampharos

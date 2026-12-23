@@ -120297,12 +120297,20 @@
         "Level": 1
       },
       {
+        "Species": "SPECIES_HOPPIP",
+        "Level": 1
+      },
+      {
         "Species": "SPECIES_HO_OH",
         "Level": 1
       },
       {
         "Species": "SPECIES_IRON_MOTH",
         "Level": 1
+      },
+      {
+        "Species": "SPECIES_JUMPLUFF",
+        "Level": 8
       },
       {
         "Species": "SPECIES_LUGIA",
@@ -120371,6 +120379,10 @@
       {
         "Species": "SPECIES_SIGILYPH",
         "Level": 1
+      },
+      {
+        "Species": "SPECIES_SKIPLOOM",
+        "Level": 8
       },
       {
         "Species": "SPECIES_SLITHER_WING",
@@ -296763,10 +296775,6 @@
         "Level": 3
       },
       {
-        "Species": "SPECIES_HOPPIP",
-        "Level": 1
-      },
-      {
         "Species": "SPECIES_HOUNDSTONE",
         "Level": 1
       },
@@ -296797,10 +296805,6 @@
       {
         "Species": "SPECIES_JOLTEON",
         "Level": 1
-      },
-      {
-        "Species": "SPECIES_JUMPLUFF",
-        "Level": 8
       },
       {
         "Species": "SPECIES_KLEFKI",
@@ -297293,10 +297297,6 @@
       {
         "Species": "SPECIES_SKIDDO",
         "Level": 1
-      },
-      {
-        "Species": "SPECIES_SKIPLOOM",
-        "Level": 8
       },
       {
         "Species": "SPECIES_SKITTY",

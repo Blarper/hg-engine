@@ -21,6 +21,7 @@ INPUT_MOVES = PROJECT_ROOT / "data" / "Moves.c"
 GRAPHICS_DIR = SCRIPT_DIR / "graphics"
 INPUT_MACHINE_MOVES = PROJECT_ROOT / "data" / "MachineMoves.c"
 INPUT_POKEDEX_SORT = PROJECT_ROOT / "data" / "PokedexSort.c"
+INPUT_APPEARANCE_ORDER = SCRIPT_DIR / "order_of_appearance.txt"
 SPRITES_DIR = PROJECT_ROOT / "data" / "graphics" / "sprites"
 INPUT_ENCOUNTERS = PROJECT_ROOT / "data" / "Encounters.c"
 
@@ -1186,10 +1187,15 @@ def load_pokemon_sprites(species):
         # Handle special Pokémon folder names.
         pokemon_folder_name = name.strip().lower()
 
-        if pokemon_folder_name == "nidoran♀":
-            pokemon_folder_name = "nidoran_f"
-        elif pokemon_folder_name == "nidoran♂":
-            pokemon_folder_name = "nidoran_m"
+        special_folder_names = {
+            "nidoran♀": "nidoran_f",
+            "nidoran♂": "nidoran_m",
+            "porygon-z": "porygon_z",
+        }
+        pokemon_folder_name = special_folder_names.get(
+            pokemon_folder_name,
+            pokemon_folder_name,
+        )
 
         pokemon_folder = SPRITES_DIR / pokemon_folder_name
 
@@ -1516,125 +1522,25 @@ def load_national_dex_order(path):
     return species_order
 
 
-# Pokémon order supplied from the in-game appearance list.
-# Any Kanto/Johto Pokémon not named here are appended in National Dex order.
-APPEARANCE_ORDER_NAMES = """
-Chikorita
-Bayleef
-Meganium
-Cynaquil
-Quilava
-Typhlosion
-Totodile
-Croconaw
-Feraligatr
-Sentret
-Furret
-Aipom
-Ambipom
-Snubbull
-Granbull
-Hoothoot
-Noctowl
-Murkrow
-Honchkrow
-Phanpy
-Donphan
-Gligar
-Gliscor
-Teddiursa
-Ursaring
-Ledyba
-Ledian
-Spinarak
-Ariados
-Bellsprout
-Weepinbell
-Victreebel
-Sunkern
-Sunflora
-Yanma
-Yanmega
-Onix
-Steelix
-Dunsparce
-Dundunsparce
-Shuckle
-Zubat
-Golbat
-Crobat
-Mareep
-Flaffy
-Ampharos
-Hoppip
-Skiploom
-Jumpluff
-Wooper
-Quagsire
-Larvitar
-Pupitar
-Tyranitar
-Bonsly
-Sudowoodo
-Slugma
-Magcargo
-Azurill
-Marill
-Azumarill
-Togepi
-Togetic
-Togekiss
-Igglybuff
-Jigglypuff
-Wigglytuff
-Cleffa
-Clefairy
-Clefable
-Magby
-Magmar
-Magmortar
-Elekid
-Electabuzz
-Electivire
-Happiny
-Chansey
-Blissey
-Pichu
-Pikachu
-Raichu
-Smoochum
-Jynx
-Tyrogue
-Hitmonchan
-Hitmonlee
-Hitmontop
-Natu
-Xatu
-Smeargle
-Eevee
-Jolteon
-Flareon
-Vaporeon
-Espeon
-Umbrean
-Leafeon
-Glaceon
-Houndour
-Houndoom
-Stantler
-Girafarig
-Wynaut
-Wobbuffet
-Porygon
-Porygon2
-Porygon-Z
-"""
+# Pokémon appearance order is read from order_of_appearance.txt beside this script.
+def load_appearance_order(path):
+    if not path.is_file():
+        raise FileNotFoundError(
+            f"Appearance order file not found: {path}\n"
+            "Create order_of_appearance.txt beside CreateHTML.py, with one Pokémon name per line."
+        )
+    return [
+        line.strip()
+        for line in path.read_text(encoding="utf-8-sig").splitlines()
+        if line.strip() and not line.lstrip().startswith("#")
+    ]
+
 
 def normalize_pokemon_name(name):
     return re.sub(r"[^a-z0-9]", "", name.casefold())
 
 
-def build_viewer_dex_order(national_dex_order, species, raw_evolutions):
+def build_viewer_dex_order(national_dex_order, species, raw_evolutions, appearance_order_names):
     """Order all members of evolutionary families rooted in Gen 1 or Gen 2."""
     # National Dex #1-#251 are the Kanto and Johto origin species.
     original_kanto_johto = set(national_dex_order[:251])
@@ -1678,11 +1584,14 @@ def build_viewer_dex_order(national_dex_order, species, raw_evolutions):
 
     aliases = {
         "cynaquil": "cyndaquil",
+        "cydaquil": "cyndaquil",
         "umbrean": "umbreon",
+        "dundunsparce": "dudunsparce",
+        "flaffy": "flaaffy",
     }
 
     ordered_ids = []
-    for supplied_name in APPEARANCE_ORDER_NAMES.splitlines():
+    for supplied_name in appearance_order_names:
         supplied_name = supplied_name.strip()
         if not supplied_name:
             continue
@@ -3880,6 +3789,7 @@ def main():
 
     raw_learnsets = load_learnsets()
     national_dex_order = load_national_dex_order(INPUT_POKEDEX_SORT)
+    appearance_order_names = load_appearance_order(INPUT_APPEARANCE_ORDER)
     moves, move_errors = load_moves()
     type_icons = load_type_icons(moves)
     category_icons = load_category_icons()
@@ -3894,7 +3804,7 @@ def main():
 
     # Process species and build the viewer order from the appearance list and evolution families.
     species = process_species(raw_species)
-    viewer_dex_order = build_viewer_dex_order(national_dex_order, species, raw_evolutions)
+    viewer_dex_order = build_viewer_dex_order(national_dex_order, species, raw_evolutions, appearance_order_names)
     
     print("Species loaded:", len(species))
     print("National Dex entries:", len(national_dex_order))

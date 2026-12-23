@@ -33489,7 +33489,7 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_TACKLE"
+        "Move": "MOVE_GUST"
       },
       {
         "Level": 4,
@@ -33665,7 +33665,7 @@
       },
       {
         "Level": 8,
-        "Move": "MOVE_TACKLE"
+        "Move": "MOVE_GUST"
       },
       {
         "Level": 10,
@@ -33829,7 +33829,7 @@
       },
       {
         "Level": 8,
-        "Move": "MOVE_TACKLE"
+        "Move": "MOVE_GUST"
       },
       {
         "Level": 10,
