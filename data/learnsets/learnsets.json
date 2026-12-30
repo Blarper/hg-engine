@@ -28382,7 +28382,7 @@
       },
       {
         "Level": 22,
-        "Move": "MOVE_SURGING_STRIKES"
+        "Move": "MOVE_AQUA_CUTTER"
       },
       {
         "Level": 27,
@@ -28410,7 +28410,7 @@
       },
       {
         "Level": 50,
-        "Move": "MOVE_HYDRO_PUMP"
+        "Move": "MOVE_FISHIOUS_REND"
       },
       {
         "Level": 55,
@@ -28562,7 +28562,7 @@
       },
       {
         "Level": 24,
-        "Move": "MOVE_SURGING_STRIKES"
+        "Move": "MOVE_AQUA_CUTTER"
       },
       {
         "Level": 30,
@@ -28590,7 +28590,7 @@
       },
       {
         "Level": 55,
-        "Move": "MOVE_HYDRO_PUMP"
+        "Move": "MOVE_FISHIOUS_REND"
       },
       {
         "Level": 58,
@@ -28756,7 +28756,7 @@
       },
       {
         "Level": 24,
-        "Move": "MOVE_SURGING_STRIKES"
+        "Move": "MOVE_AQUA_CUTTER"
       },
       {
         "Level": 32,
@@ -28784,7 +28784,7 @@
       },
       {
         "Level": 66,
-        "Move": "MOVE_HYDRO_PUMP"
+        "Move": "MOVE_FISHIOUS_REND"
       },
       {
         "Level": 70,
@@ -34004,7 +34004,7 @@
       },
       {
         "Level": 18,
-        "Move": "MOVE_TAIL_SLAP"
+        "Move": "MOVE_DOUBLE_SLAP"
       },
       {
         "Level": 22,
@@ -34012,7 +34012,7 @@
       },
       {
         "Level": 25,
-        "Move": "MOVE_SCREECH"
+        "Move": "MOVE_COMET_PUNCH"
       },
       {
         "Level": 27,
@@ -34020,7 +34020,7 @@
       },
       {
         "Level": 29,
-        "Move": "MOVE_AGILITY"
+        "Move": "MOVE_COMET_PUNCH"
       },
       {
         "Level": 32,
@@ -34039,7 +34039,7 @@
         "Move": "MOVE_LAST_RESORT"
       },
       {
-        "Level": 48,
+        "Level": 45,
         "Move": "MOVE_TAIL_SLAP"
       },
       {
@@ -39098,20 +39098,24 @@
         "Move": "MOVE_HARDEN"
       },
       {
+        "Level": 17,
+        "Move": "MOVE_INCINERATE"
+      },
+      {
         "Level": 20,
         "Move": "MOVE_CLEAR_SMOG"
       },
       {
-        "Level": 22,
+        "Level": 23,
         "Move": "MOVE_ANCIENT_POWER"
       },
       {
-        "Level": 27,
-        "Move": "MOVE_INCINERATE"
+        "Level": 26,
+        "Move": "MOVE_CAMOUFLAGE"
       },
       {
-        "Level": 29,
-        "Move": "MOVE_ROCK_SLIDE"
+        "Level": 30,
+        "Move": "MOVE_GROWTH"
       },
       {
         "Level": 34,
@@ -39136,6 +39140,10 @@
       {
         "Level": 50,
         "Move": "MOVE_EARTH_POWER"
+      },
+      {
+        "Level": 55,
+        "Move": "MOVE_BURN_UP"
       }
     ],
     "MachineMoves": [
@@ -39262,31 +39270,35 @@
         "Move": "MOVE_HARDEN"
       },
       {
-        "Level": 20,
+        "Level": 17,
+        "Move": "MOVE_FLAME_BURST"
+      },
+      {
+        "Level": 21,
         "Move": "MOVE_CLEAR_SMOG"
       },
       {
-        "Level": 22,
+        "Level": 25,
         "Move": "MOVE_ANCIENT_POWER"
       },
       {
-        "Level": 27,
-        "Move": "MOVE_INCINERATE"
-      },
-      {
         "Level": 29,
-        "Move": "MOVE_ROCK_SLIDE"
+        "Move": "MOVE_CAMOUFLAGE"
       },
       {
         "Level": 34,
+        "Move": "MOVE_GROWTH"
+      },
+      {
+        "Level": 37,
         "Move": "MOVE_LAVA_PLUME"
       },
       {
-        "Level": 36,
+        "Level": 40,
         "Move": "MOVE_AMNESIA"
       },
       {
-        "Level": 43,
+        "Level": 44,
         "Move": "MOVE_BODY_SLAM"
       },
       {
@@ -39296,6 +39308,10 @@
       {
         "Level": 54,
         "Move": "MOVE_FLAMETHROWER"
+      },
+      {
+        "Level": 57,
+        "Move": "MOVE_BURN_UP"
       }
     ],
     "MachineMoves": [
@@ -73094,7 +73110,7 @@
       },
       {
         "Level": 25,
-        "Move": "MOVE_SCREECH"
+        "Move": "MOVE_COMET_PUNCH"
       },
       {
         "Level": 27,
@@ -73102,7 +73118,7 @@
       },
       {
         "Level": 29,
-        "Move": "MOVE_AGILITY"
+        "Move": "MOVE_COMET_PUNCH"
       },
       {
         "Level": 32,
@@ -73113,19 +73129,19 @@
         "Move": "MOVE_FLING"
       },
       {
-        "Level": 39,
+        "Level": 40,
         "Move": "MOVE_KNOCK_OFF"
       },
       {
-        "Level": 43,
+        "Level": 44,
         "Move": "MOVE_LAST_RESORT"
       },
       {
-        "Level": 48,
+        "Level": 49,
         "Move": "MOVE_TAIL_SLAP"
       },
       {
-        "Level": 53,
+        "Level": 54,
         "Move": "MOVE_ARM_THRUST"
       }
     ],

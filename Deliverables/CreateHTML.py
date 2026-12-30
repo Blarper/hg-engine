@@ -202,20 +202,22 @@ def extract_c_block(text, opening_brace):
 
 
 def get_encounter_array(block, field_name):
-    """Extract the contents of a named C array."""
+    """Extract the contents of a named C array using brace matching."""
 
     match = re.search(
-        rf"\.{re.escape(field_name)}\s*=\s*\{{(.*?)\}}",
-        block,
-        re.DOTALL
+        rf"\.{re.escape(field_name)}\s*=\s*\{{",
+        block
     )
 
     if not match:
         return []
 
+    opening_brace = match.end() - 1
+    contents, _ = extract_brace_block(block, opening_brace)
+
     return re.findall(
         r"SPECIES_[A-Z0-9_]+|\b\d+\b",
-        match.group(1)
+        contents
     )
 
 
@@ -341,18 +343,20 @@ def parse_encounters(path):
         for field_name, method, rate_field in slot_fields:
 
             array_match = re.search(
-                rf"\.{field_name}\s*=\s*\{{(.*?)\}}",
-                block,
-                re.DOTALL
+                rf"\.{re.escape(field_name)}\s*=\s*\{{",
+                block
             )
 
             if not array_match:
                 continue
 
+            opening_brace = array_match.end() - 1
+            slots_block, _ = extract_brace_block(block, opening_brace)
+
             slots = re.findall(
                 r"\{\s*(\d+)\s*,\s*(\d+)\s*,\s*"
                 r"(SPECIES_[A-Z0-9_]+)\s*\}",
-                array_match.group(1)
+                slots_block
             )
 
             for index, slot_data in enumerate(slots):

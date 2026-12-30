@@ -3646,14 +3646,6 @@
         "Level": 50
       },
       {
-        "Species": "SPECIES_AIPOM",
-        "Level": 29
-      },
-      {
-        "Species": "SPECIES_AMBIPOM",
-        "Level": 29
-      },
-      {
         "Species": "SPECIES_ARCANINE",
         "Level": 1
       },
@@ -9110,6 +9102,14 @@
     ],
     "LevelMoves": [
       {
+        "Species": "SPECIES_CROCONAW",
+        "Level": 24
+      },
+      {
+        "Species": "SPECIES_FERALIGATR",
+        "Level": 24
+      },
+      {
         "Species": "SPECIES_GALLADE",
         "Level": 1
       },
@@ -9124,6 +9124,10 @@
       {
         "Species": "SPECIES_QUAXWELL",
         "Level": 23
+      },
+      {
+        "Species": "SPECIES_TOTODILE",
+        "Level": 22
       },
       {
         "Species": "SPECIES_VELUZA",
@@ -10312,7 +10316,7 @@
       },
       {
         "Species": "SPECIES_AMBIPOM",
-        "Level": 53
+        "Level": 54
       },
       {
         "Species": "SPECIES_EMBOAR",
@@ -38598,6 +38602,26 @@
       }
     ]
   },
+  "MOVE_COMET_PUNCH": {
+    "LevelMoves": [
+      {
+        "Species": "SPECIES_AIPOM",
+        "Level": 25
+      },
+      {
+        "Species": "SPECIES_AIPOM",
+        "Level": 29
+      },
+      {
+        "Species": "SPECIES_AMBIPOM",
+        "Level": 25
+      },
+      {
+        "Species": "SPECIES_AMBIPOM",
+        "Level": 29
+      }
+    ]
+  },
   "MOVE_COMEUPPANCE": {
     "EggMoves": [
       {
@@ -61565,6 +61589,10 @@
   },
   "MOVE_DOUBLE_SLAP": {
     "LevelMoves": [
+      {
+        "Species": "SPECIES_AIPOM",
+        "Level": 18
+      },
       {
         "Species": "SPECIES_AMBIPOM",
         "Level": 18
@@ -95390,8 +95418,20 @@
         "Level": 63
       },
       {
+        "Species": "SPECIES_CROCONAW",
+        "Level": 55
+      },
+      {
         "Species": "SPECIES_DRACOVISH",
         "Level": 63
+      },
+      {
+        "Species": "SPECIES_FERALIGATR",
+        "Level": 66
+      },
+      {
+        "Species": "SPECIES_TOTODILE",
+        "Level": 50
       }
     ]
   },
@@ -135626,10 +135666,6 @@
         "Level": 56
       },
       {
-        "Species": "SPECIES_CROCONAW",
-        "Level": 55
-      },
-      {
         "Species": "SPECIES_DEWOTT",
         "Level": 53
       },
@@ -135640,10 +135676,6 @@
       {
         "Species": "SPECIES_EMPOLEON",
         "Level": 59
-      },
-      {
-        "Species": "SPECIES_FERALIGATR",
-        "Level": 66
       },
       {
         "Species": "SPECIES_FINIZEN",
@@ -135884,10 +135916,6 @@
       {
         "Species": "SPECIES_TIRTOUGA",
         "Level": 42
-      },
-      {
-        "Species": "SPECIES_TOTODILE",
-        "Level": 50
       },
       {
         "Species": "SPECIES_TYMPOLE",
@@ -153050,7 +153078,7 @@
       },
       {
         "Species": "SPECIES_AMBIPOM",
-        "Level": 39
+        "Level": 40
       },
       {
         "Species": "SPECIES_BANETTE",
@@ -155944,7 +155972,7 @@
       },
       {
         "Species": "SPECIES_AMBIPOM",
-        "Level": 43
+        "Level": 44
       },
       {
         "Species": "SPECIES_AUDINO",
@@ -236213,14 +236241,6 @@
     ],
     "LevelMoves": [
       {
-        "Species": "SPECIES_AIPOM",
-        "Level": 25
-      },
-      {
-        "Species": "SPECIES_AMBIPOM",
-        "Level": 25
-      },
-      {
         "Species": "SPECIES_ANNIHILAPE",
         "Level": 44
       },
@@ -286660,18 +286680,6 @@
   "MOVE_SURGING_STRIKES": {
     "LevelMoves": [
       {
-        "Species": "SPECIES_CROCONAW",
-        "Level": 24
-      },
-      {
-        "Species": "SPECIES_FERALIGATR",
-        "Level": 24
-      },
-      {
-        "Species": "SPECIES_TOTODILE",
-        "Level": 22
-      },
-      {
         "Species": "SPECIES_URSHIFU_RAPID_STRIKE",
         "Level": 0
       }
@@ -298511,15 +298519,11 @@
     "LevelMoves": [
       {
         "Species": "SPECIES_AIPOM",
-        "Level": 18
-      },
-      {
-        "Species": "SPECIES_AIPOM",
-        "Level": 48
+        "Level": 45
       },
       {
         "Species": "SPECIES_AMBIPOM",
-        "Level": 48
+        "Level": 49
       },
       {
         "Species": "SPECIES_CINCCINO",

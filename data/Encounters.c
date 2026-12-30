@@ -976,8 +976,8 @@ const EncounterData __data[] =
             { 30, 35, SPECIES_POLIWHIRL },
         },
         .rockSmashSlots = {
-            { 10, 11, SPECIES_SHUCKLE },
-            { 12, 15, SPECIES_SHUCKLE },
+            { 10, 11, SPECIES_OMANYTE },
+            { 12, 15, SPECIES_OMANYTE },
         },
         .oldRodSlots = {
             { 10, 15, SPECIES_QWILFISH },
@@ -1415,7 +1415,7 @@ const EncounterData __data[] =
         .rateSuperRod = 75,
         .landSlots = {
             .levels = {
-                8, 8, 8, 8, 7, 7, 8, 8, 9, 6, 9, 6
+                8, 8, 8, 8, 7, 7, 8, 8, 9, 7, 9, 7
             },
             .speciesMorning = {
                 SPECIES_LARVITAR,
@@ -1476,8 +1476,8 @@ const EncounterData __data[] =
             { 30, 35, SPECIES_LANTURN },
         },
         .rockSmashSlots = {
-            { 10, 11, SPECIES_NONE },
-            { 12, 15, SPECIES_NONE },
+            { 10, 11, SPECIES_KABUTO },
+            { 12, 15, SPECIES_KABUTO },
         },
         .oldRodSlots = {
             { 10, 15, SPECIES_CHINCHOU },
@@ -1515,7 +1515,7 @@ const EncounterData __data[] =
         .rateSuperRod = 75,
         .landSlots = {
             .levels = {
-                8, 8, 8, 8, 7, 7, 8, 8, 9, 6, 9, 6
+                8, 8, 8, 8, 7, 7, 8, 8, 9, 7, 9, 7
             },
             .speciesMorning = {
                 SPECIES_LARVITAR,
@@ -6976,8 +6976,8 @@ const EncounterData __data[] =
             { 30, 35, SPECIES_LANTURN },
         },
         .rockSmashSlots = {
-            { 10, 11, SPECIES_DUNSPARCE },
-            { 12, 15, SPECIES_DUNSPARCE },
+            { 10, 11, SPECIES_OMANYTE },
+            { 12, 15, SPECIES_OMANYTE },
         },
         .oldRodSlots = {
             { 10, 15, SPECIES_CHINCHOU },
@@ -7076,8 +7076,8 @@ const EncounterData __data[] =
             { 30, 35, SPECIES_LANTURN },
         },
         .rockSmashSlots = {
-            { 10, 11, SPECIES_NONE },
-            { 12, 15, SPECIES_NONE },
+            { 10, 11, SPECIES_OMANYTE },
+            { 12, 15, SPECIES_OMANYTE },
         },
         .oldRodSlots = {
             { 10, 15, SPECIES_CHINCHOU },

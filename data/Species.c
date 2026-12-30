@@ -12437,11 +12437,11 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
         },
         .speciesData = {
             .baseStats = {
-                .hp = 40,
-                .attack = 40,
-                .defense = 40,
-                .spAttack = 70,
-                .spDefense = 40,
+                .hp = 55,
+                .attack = 35,
+                .defense = 70,
+                .spAttack = 85,
+                .spDefense = 60,
                 .speed = 20,
             },
             .types = { TYPE_FIRE, TYPE_FIRE },
@@ -12494,11 +12494,11 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
         },
         .speciesData = {
             .baseStats = {
-                .hp = 60,
-                .attack = 50,
-                .defense = 120,
-                .spAttack = 90,
-                .spDefense = 80,
+                .hp = 80,
+                .attack = 40,
+                .defense = 130,
+                .spAttack = 120,
+                .spDefense = 100,
                 .speed = 30,
             },
             .types = { TYPE_FIRE, TYPE_ROCK },
