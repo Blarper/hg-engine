@@ -391,7 +391,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -3480,7 +3480,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -13989,7 +13989,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -16350,7 +16350,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -16412,7 +16412,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -17636,7 +17636,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -18018,7 +18018,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -18079,7 +18079,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -21112,7 +21112,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -22795,7 +22795,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_DOUBLE_TEAM,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EVALUATE_ATTACKS | F_EXPERT_ATTACKS,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -22988,7 +22988,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -23165,7 +23165,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_USE_WEATHER,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -23280,7 +23280,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -23688,7 +23688,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -24879,7 +24879,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -26545,7 +26545,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -26584,7 +26584,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -26623,7 +26623,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -26881,7 +26881,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -26918,7 +26918,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -26957,7 +26957,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -28266,7 +28266,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_DOUBLE_TEAM,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EVALUATE_ATTACKS | F_EXPERT_ATTACKS,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -30804,7 +30804,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_YOUNG_COUPLE,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
@@ -30865,7 +30865,7 @@ const TrainerData sTrainerData[] = {
             .trainerClass = TRAINERCLASS_DOUBLE_TEAM,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EVALUATE_ATTACKS | F_EXPERT_ATTACKS,
-            .battleType = NO_PARTNER_DOUBLE_BATTLE,
+            .battleType = DOUBLE_BATTLE,
         },
         .party = {
             {
